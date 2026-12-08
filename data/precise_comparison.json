@@ -1,426 +1,213 @@
 {
   "version": 1,
   "status": "PARTIAL",
-  "source_generated_at": "2026-12-08T02:06:44+00:00",
-  "generated_at": "2026-12-08T02:07:14.753272+00:00",
+  "source_generated_at": "2026-12-08T18:35:49+00:00",
+  "generated_at": "2026-12-08T18:36:17.046105+00:00",
   "request_budget": 12,
   "requests": 12,
   "planned_queries": 12,
-  "successful_queries": 8,
-  "failed_queries": 4,
+  "successful_queries": 9,
+  "failed_queries": 3,
   "query_results": [
     {
       "key": [
         "jan",
-        "4904710437681"
+        "4549995519860"
       ],
-      "total_available": 32,
-      "returned": 32,
+      "total_available": 21,
+      "returned": 21,
       "truncated": false,
       "offers": [
         {
-          "id": "yahoo:townmallneo_y-jpi-x100-kx",
-          "title": "JPI-X100(KX) 炊飯器 5.5合 タイガー ご泡火炊き 圧力IH 炊飯ジャー 炊きたて TIGER フォグブラック JPI-X100-KX",
-          "shop_id": "townmallneo",
-          "shop_name": "タウンモールNEO",
-          "price_jpy": 34470,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/townmallneo/y-jpi-x100-kx.html",
+          "id": "yahoo:serekuto-takagise_a3053",
+          "title": "Apple AirPods 4 アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3053(左耳用)",
+          "shop_id": "serekuto-takagise",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 10390,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3053.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:townmall_y-jpi-x100-kx",
-          "title": "JPI-X100(KX) 炊飯器 5.5合 タイガー ご泡火炊き 圧力IH 炊飯ジャー 炊きたて TIGER フォグブラック JPI-X100-KX",
-          "shop_id": "townmall",
-          "shop_name": "タウンモール TownMall",
-          "price_jpy": 34470,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/townmall/y-jpi-x100-kx.html",
+          "id": "yahoo:serekuto-takagise_a3050",
+          "title": "Apple AirPods 4 アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3050(右耳用)",
+          "shop_id": "serekuto-takagise",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 10980,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3050.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:aprice_4904710437681",
-          "title": "炊飯器 5.5合炊き 一人暮らし用 タイガー 炊きたて 圧力IH JPI-X100-KX フォグブラック 圧力IH炊飯器 日本製 炊飯ジャー 底面泡立ち加工 TIGER 新生活",
-          "shop_id": "aprice",
-          "shop_name": "XPRICE Yahoo!店",
-          "price_jpy": 34700,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/aprice/4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:discount-spirits2_a000000140620",
-          "title": "タイガー 炊飯器 圧力 IH 5合炊き 土鍋 ご泡火炊き 5.5合炊き IH炊飯器 5.5合 タイガー魔法瓶 一人暮らし 炊飯機 圧力IH 土鍋 JPI-X100",
-          "shop_id": "discount-spirits2",
-          "shop_name": "Earth Wing",
-          "price_jpy": 34800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/discount-spirits2/a000000140620.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:emedama_4904710437681",
-          "title": "正規販売店 タイガー 圧力IH炊飯器 炊きたて ご泡火炊き JPI-X100KX フォグブラック [5.5合炊き] TIGER メーカー公認店 新生活",
-          "shop_id": "emedama",
-          "shop_name": "カメラのキタムラヤフー店",
-          "price_jpy": 35100,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/emedama/4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:pc-akindo_jpi-x100-kx",
-          "title": "タイガー 5.5合炊き 圧力IHジャー炊飯器 炊きたて ご泡火炊き JPI-X100-KX フォグブラック",
-          "shop_id": "pc-akindo",
-          "shop_name": "PCあきんど",
-          "price_jpy": 35580,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/pc-akindo/jpi-x100-kx.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:homeshop_5402-toe-0144",
-          "title": "圧力IHジャー炊飯器 タイガー魔法瓶 炊きたて ご泡火炊き 5.5合炊き JPI-X100-KX フォグブラック 圧力IHジャー 圧力炊飯器 IH圧力炊飯器（ラッピング不可）",
-          "shop_id": "homeshop",
-          "shop_name": "ホームショッピング",
-          "price_jpy": 35680,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/homeshop/5402-toe-0144.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:smile-com_4904710437681",
-          "title": "タイガー魔法瓶 炊飯器 5.5合 圧力IH式 JPI-X100(KX)フォグブラック",
-          "shop_id": "smile-com",
-          "shop_name": "住まいるドットコム",
-          "price_jpy": 35800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/smile-com/4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:murauchi3_4904710437681",
-          "title": "TIGER タイガー魔法瓶 JPI-X100-KX フォグブラック 炊きたて ご泡火炊き 圧力IHジャー炊飯器 5.5合炊き",
-          "shop_id": "murauchi3",
-          "shop_name": "NEXT!",
-          "price_jpy": 36800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/murauchi3/4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sake-premoa_4904710437681",
-          "title": "炊飯器 5.5合炊き 一人暮らし用 タイガー 炊きたて 圧力IH JPI-X100-KX フォグブラック 圧力IH炊飯器 日本製 炊飯ジャー 底面泡立ち加工 TIGER 新生活",
-          "shop_id": "sake-premoa",
-          "shop_name": "総合通販PREMOA Yahoo!店",
-          "price_jpy": 36800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:murauchi_4904710437681",
-          "title": "TIGER タイガー魔法瓶 JPI-X100-KX フォグブラック 炊きたて ご泡火炊き 圧力IHジャー炊飯器 5.5合炊き",
-          "shop_id": "murauchi",
-          "shop_name": "murauchi.co.jp",
-          "price_jpy": 36800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/murauchi/4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:kurashiex_5040127712",
-          "title": "タイガー 圧力IHジャー炊飯器 炊きたて ご泡火炊き 5.5合炊き フォグブラック 遠赤9層土鍋かまどコート釜 日本製 極みうま キッチン家電 ごはん お米 JPI-X100KX",
-          "shop_id": "kurashiex",
-          "shop_name": "くらしEX 厳選米と生活家電のお店",
-          "price_jpy": 36800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/kurashiex/5040127712.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:homeshop_s5402-toe-5068",
-          "title": "タイガー魔法瓶 圧力IHジャー炊飯器 炊きたて ご泡火炊き 5.5合炊き JPI-X100-KX フォグブラック（ラッピング不可）",
-          "shop_id": "homeshop",
-          "shop_name": "ホームショッピング",
-          "price_jpy": 36800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/homeshop/s5402-toe-5068.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:veryfast_ok-0004",
-          "title": "タイガー 炊飯器 5.5合 圧力IH式 圧力IH炊飯器 炊飯ジャー 圧力炊飯器 炊きたて ご泡火炊き TIGER 圧力IHジャー炊飯器 炊きたて JPI-X100KX フォグブラック",
-          "shop_id": "veryfast",
-          "shop_name": "べりはやっ!ヤフー店",
-          "price_jpy": 36800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/veryfast/ok-0004.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:recommendo_t2-4904710437681",
-          "title": "タイガー魔法瓶 圧力IHジャー炊飯器 5.5合 炊飯器 炊飯ジャー JPI-X100KX 炊飯 圧力IH炊飯器 ブラック",
-          "shop_id": "recommendo",
-          "shop_name": "リコメン堂",
-          "price_jpy": 36800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/recommendo/t2-4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:homeshop_s5402-toe-6144",
-          "title": "タイガー魔法瓶 圧力IH 炊飯器 5.5合炊き ブラック JPI-X100＆袋のまま米びつ 5kg用 ワームグレー LD-244（ラッピング不可）",
-          "shop_id": "homeshop",
-          "shop_name": "ホームショッピング",
-          "price_jpy": 36880,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/homeshop/s5402-toe-6144.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise2_p000000835454",
-          "title": "★タイガー魔法瓶 炊きたて ご泡火炊き JPI-X100-KX [フォグブラック]【炊飯器】【送料無料】",
+          "id": "yahoo:d-rise2_p000000887018",
+          "title": "★アップル / APPLE AirPods 4 MXP63J/A【イヤホン・ヘッドホン】【送料無料】",
           "shop_id": "d-rise2",
           "shop_name": "ディーライズ2号",
-          "price_jpy": 37260,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000835454.html",
+          "price_jpy": 19220,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000887018.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:usamart_p9000000404939",
-          "title": "タイガー魔法瓶 圧力IHジャー炊飯器 5.5合 JPI-X100 家電 キッチン 炊飯器 土鍋 圧力 5.5合 遠赤外線IH 炊き立て 人気家電",
-          "shop_id": "usamart",
-          "shop_name": "うさマートYahoo!ショッピング店",
-          "price_jpy": 37800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/usamart/p9000000404939.html",
+          "id": "yahoo:ki-zu-na_4549995519860",
+          "title": "【クリスマスプレゼント】【新品未開封】 Apple AirPods 4 MXP63J/A  4549995519860",
+          "shop_id": "ki-zu-na",
+          "shop_name": "KizunaStore",
+          "price_jpy": 19490,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995519860.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:ecjoyecj25_20255815",
-          "title": "TIGER タイガー魔法瓶 JPI-X100KX",
-          "shop_id": "ecjoyecj25",
-          "shop_name": "HJN ヤフー店",
-          "price_jpy": 37914,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/ecjoyecj25/20255815.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:ecj_20255815",
-          "title": "TIGER タイガー魔法瓶 JPI-X100KX",
-          "shop_id": "ecj",
-          "shop_name": "ECJOY!",
-          "price_jpy": 37914,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/ecj/20255815.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:toukaikaden_p000000835454",
-          "title": "タイガー魔法瓶 炊きたて ご泡火炊き JPI-X100-KX [フォグブラック]",
-          "shop_id": "toukaikaden",
-          "shop_name": "東海ドットコム",
-          "price_jpy": 37950,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/toukaikaden/p000000835454.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise_p000000835454",
-          "title": "★タイガー魔法瓶 炊きたて ご泡火炊き JPI-X100-KX [フォグブラック]【炊飯器】【送料無料】",
+          "id": "yahoo:d-rise_p000000887018",
+          "title": "★アップル / APPLE AirPods 4 MXP63J/A【イヤホン・ヘッドホン】【送料無料】",
           "shop_id": "d-rise",
           "shop_name": "ディーライズ",
-          "price_jpy": 38160,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000835454.html",
+          "price_jpy": 19690,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000887018.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:gourd-store_b0c85nz5jg",
-          "title": "タイガー魔法瓶 炊飯器5.5合圧力",
-          "shop_id": "gourd-store",
-          "shop_name": "gourdストア",
-          "price_jpy": 38920,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/gourd-store/b0c85nz5jg.html",
+          "id": "yahoo:digitalisland_4549995519860",
+          "title": "【クリスマスプレゼント】【新品未開封】 Apple AirPods 4 MXP63J/A  4549995519860",
+          "shop_id": "digitalisland",
+          "shop_name": "digitalisland",
+          "price_jpy": 19979,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/digitalisland/4549995519860.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:outletplaza_40001025754",
-          "title": "【新品/取寄品】TIGER 炊きたて ご泡火炊き JPI-X100-KX フォグブラック 5.5合炊き タイガー",
+          "id": "yahoo:aprice_4549995519860",
+          "title": "AirPods 第4世代 エアポッズ Apple アップル MXP63J/A AirPods 4 完全ワイヤレスイヤホン (Bluetooth・マイク対応)",
+          "shop_id": "aprice",
+          "shop_name": "XPRICE Yahoo!店",
+          "price_jpy": 19980,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4549995519860.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:akibasoko_4549995519860",
+          "title": "AirPods (第4世代)(2024) MXP63J/A/apple",
+          "shop_id": "akibasoko",
+          "shop_name": "アキバ倉庫",
+          "price_jpy": 20290,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/akibasoko/4549995519860.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:alljapan-online-shop_4549995519860",
+          "title": "[保証未開始 未開封新品]apple 純正品 AirPods 第4世代 MXP63J/A ワイヤレス(左右分離) /Bluetooth対応 2024年モデル 送料無料",
+          "shop_id": "alljapan-online-shop",
+          "shop_name": "販売一丁目",
+          "price_jpy": 20394,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519860.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digimart-shop_aa00182",
+          "title": "Apple純正品 アップル Apple AirPods 4 第4世代 MXP63J/A Bluetooth イヤホン【国内正規品・新品】",
+          "shop_id": "digimart-shop",
+          "shop_name": "カメラ・レンズ・家電のDigiMart",
+          "price_jpy": 20465,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/digimart-shop/aa00182.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:outletplaza_40001058837",
+          "title": "【新品/取寄品】Apple 完全ワイヤレスイヤホン AirPods 4 MXP63J/A H2チップ搭載 USB-C対応 アップル",
           "shop_id": "outletplaza",
           "shop_name": "秋葉原　アウトレットプラザ",
-          "price_jpy": 40290,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001025754.html",
+          "price_jpy": 20912,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001058837.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:e-zoa_itm0015840691",
-          "title": "TIGER タイガー魔法瓶 圧力IH炊飯ジャー 炊きたて ご泡火炊き 5.5合/フォグブラック JPI-X100-KX(2587271)",
-          "shop_id": "e-zoa",
-          "shop_name": "e-zoa",
-          "price_jpy": 40450,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015840691.html",
+          "id": "yahoo:sake-premoa_4549995519860",
+          "title": "AirPods 第4世代 エアポッズ Apple アップル MXP63J/A AirPods 4 完全ワイヤレスイヤホン (Bluetooth・マイク対応)",
+          "shop_id": "sake-premoa",
+          "shop_name": "総合通販PREMOA Yahoo!店",
+          "price_jpy": 21140,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4549995519860.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:maxzen_4904710437681",
-          "title": "炊飯器 5.5合炊き 一人暮らし用 タイガー 炊きたて 圧力IH JPI-X100-KX フォグブラック 圧力IH炊飯器 日本製 炊飯ジャー 底面泡立ち加工 TIGER 新生活",
+          "id": "yahoo:try3_4549995519860",
+          "title": "Apple AirPods 4 MXP63J/A H2チップ ワイヤレスイヤホン 第4世代 MXP63JA MXP63J AirPods4 アップル 国内正規品 高音質 ワイヤレス イヤホン",
+          "shop_id": "try3",
+          "shop_name": "トライスリー",
+          "price_jpy": 21300,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/try3/4549995519860.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:maxzen_4549995519860",
+          "title": "AirPods 第4世代 エアポッズ Apple アップル MXP63J/A AirPods 4 完全ワイヤレスイヤホン (Bluetooth・マイク対応)",
           "shop_id": "maxzen",
           "shop_name": "MAXZEN Direct Yahoo!店",
-          "price_jpy": 43240,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/maxzen/4904710437681.html",
+          "price_jpy": 21980,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/maxzen/4549995519860.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:pc-akindo-y_jpi-x100-kx",
-          "title": "タイガー 5.5合炊き 圧力IHジャー炊飯器 炊きたて ご泡火炊き JPI-X100-KX フォグブラック",
-          "shop_id": "pc-akindo-y",
-          "shop_name": "PCあきんどデジタル館",
-          "price_jpy": 43480,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/pc-akindo-y/jpi-x100-kx.html",
+          "id": "yahoo:newstar_airpods4",
+          "title": "「新品未開封品、保証未開始」AirPods4 MXP63J アップル純正ワイヤレスイヤホン",
+          "shop_id": "newstar",
+          "shop_name": "new star",
+          "price_jpy": 21980,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/newstar/airpods4.html",
           "in_stock": true,
           "condition": "new",
-          "risk_flags": []
+          "risk_flags": [
+            "extra_sales_condition"
+          ]
         },
         {
-          "id": "yahoo:emon-shop_jpi-x100-kx",
-          "title": "タイガー 5.5合炊き 圧力IHジャー炊飯器 炊きたて ご泡火炊き JPI-X100-KX フォグブラック",
-          "shop_id": "emon-shop",
-          "shop_name": "家電と雑貨のemon(えもん)",
-          "price_jpy": 43480,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/emon-shop/jpi-x100-kx.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:loloefigo_2720250901234435",
-          "title": "タイガー魔法瓶(TIGER) 炊飯器 5.5合 圧力IH式 フォグブラック",
-          "shop_id": "loloefigo",
-          "shop_name": "Loloefigo",
-          "price_jpy": 43910,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/loloefigo/2720250901234435.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:youplan_100006629534",
-          "title": "タイガー魔法瓶 炊飯器 炊きたて ご泡火炊き JPI-X100-KX [フォグブラック]",
-          "shop_id": "youplan",
-          "shop_name": "ユープラン",
-          "price_jpy": 56540,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/youplan/100006629534.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:rcmdhl_t2-4904710437681",
-          "title": "タイガー魔法瓶 圧力IHジャー炊飯器 5.5合炊き 炊飯器 炊飯ジャー ご泡火炊きフォグブラック JPI-X100KX 炊飯 圧力IH炊飯器 ブラック",
-          "shop_id": "rcmdhl",
-          "shop_name": "リコメン堂ホームライフ館",
-          "price_jpy": 79800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/rcmdhl/t2-4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:rcmdse_t2-4904710437681",
-          "title": "タイガー魔法瓶 圧力IHジャー炊飯器 5.5合炊き 炊飯器 炊飯ジャー ご泡火炊きフォグブラック JPI-X100KX 炊飯 圧力IH炊飯器 ブラック",
-          "shop_id": "rcmdse",
-          "shop_name": "リコメン堂生活館",
-          "price_jpy": 79800,
-          "jan_code": "4904710437681",
-          "url": "https://store.shopping.yahoo.co.jp/rcmdse/t2-4904710437681.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        }
-      ]
-    },
-    {
-      "key": [
-        "jan",
-        "4549995725025"
-      ],
-      "total_available": 16,
-      "returned": 16,
-      "truncated": false,
-      "offers": [
-        {
-          "id": "yahoo:light-hikari_4549995725025-yh",
-          "title": "「訳あり品-保証開始済」新品AirPods 第5世代 ワイヤレス充電ケース付き MKFT4J/A 保証期間開始・購入前に商品情報欄をご覧ください。",
-          "shop_id": "light-hikari",
-          "shop_name": "らいぶshop",
-          "price_jpy": 25019,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995725025-yh.html",
+          "id": "yahoo:sokutei_4549995519860-wake",
+          "title": "[訳あり]Apple Apple AirPods 第4世代 MXP63J/A[ラッピング可]",
+          "shop_id": "sokutei",
+          "shop_name": "測定の森 2号店",
+          "price_jpy": 22114,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/sokutei/4549995519860-wake.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": [
@@ -428,190 +215,65 @@
           ]
         },
         {
-          "id": "yahoo:kaikyou_4549995725025",
-          "title": "【新品未開封】Apple AirPods 5 ワイヤレス充電ケース付き MKFT4J/A【日曜日以外即日発送】【送料無料】",
-          "shop_id": "kaikyou",
-          "shop_name": "モバイル販売",
-          "price_jpy": 25199,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995725025.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:light-hikari_4549995725025",
-          "title": "AirPods 第5世代 ワイヤレス充電ケース付き MKFT4J/A　未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "light-hikari",
-          "shop_name": "らいぶshop",
-          "price_jpy": 25297,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995725025.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sokuteikiya_4549995725025",
-          "title": "Apple AirPods 5 ワイヤレス充電ケース付き MKFT4J/A[ラッピング可]",
-          "shop_id": "sokuteikiya",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 25341,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995725025.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:densidonya_4549995725025-a",
-          "title": "【即日発送】【新品 箱不良・シュリンク破れ品】Apple アップル ワイヤレスイヤホン AirPods 5 ワイヤレス充電ケース付き MKFT4J/A",
-          "shop_id": "densidonya",
-          "shop_name": "電子問屋",
-          "price_jpy": 25360,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995725025-a.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise2_p000000992099",
-          "title": "★アップル / APPLE AirPods 5 ワイヤレス充電ケース付き MKFT4J/A【イヤホン・ヘッドホン】【送料無料】",
-          "shop_id": "d-rise2",
-          "shop_name": "ディーライズ2号",
-          "price_jpy": 25380,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000992099.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:live2_4549995725025",
-          "title": "AirPods 第5世代 ワイヤレス充電ケース付き MKFT4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "live2",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 25859,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995725025.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:densidonya_4549995725025",
-          "title": "【ラッピング可】【即日発送】【新品】Apple アップル イヤホン AirPods 5 ワイヤレス充電ケース付き MKFT4J/A",
-          "shop_id": "densidonya",
-          "shop_name": "電子問屋",
-          "price_jpy": 25970,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995725025.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise_p000000992099",
-          "title": "★アップル / APPLE AirPods 5 ワイヤレス充電ケース付き MKFT4J/A【イヤホン・ヘッドホン】【送料無料】",
-          "shop_id": "d-rise",
-          "shop_name": "ディーライズ",
-          "price_jpy": 25990,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000992099.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:panda-mobile_4549995725025-n",
-          "title": "【土日、祝日も発送】新品未開封品【Nランク】AirPods 5 MKFT4J/A ワイヤレス充電ケース付き アクティブノイズキャンセリング 4549995725025",
-          "shop_id": "panda-mobile",
-          "shop_name": "panda mobile",
-          "price_jpy": 26049,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/panda-mobile/4549995725025-n.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition",
-            "extra_sales_condition"
-          ]
-        },
-        {
-          "id": "yahoo:sokutei_4549995725025",
-          "title": "Apple AirPods 5 ワイヤレス充電ケース付き MKFT4J/A[ラッピング可]",
-          "shop_id": "sokutei",
-          "shop_name": "測定の森 2号店",
-          "price_jpy": 26181,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/sokutei/4549995725025.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:digimart-shop_aa00197",
-          "title": "Apple純正品 アップル エアポッズ Apple AirPods 5 MKFT4J/A ワイヤレス充電ケース付き Bluetoothイヤホン【国内正規品・新品】",
-          "shop_id": "digimart-shop",
-          "shop_name": "カメラ・レンズ・家電のDigiMart",
-          "price_jpy": 27580,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/digimart-shop/aa00197.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:newstar_airpods5-wireless",
-          "title": "「新品未開封品、保証未開始」AirPods 5 ワイヤレス充電ケース付き MKFT4J/A  アップル純正ワイヤレスイヤホン",
-          "shop_id": "newstar",
-          "shop_name": "new star",
-          "price_jpy": 27800,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/newstar/airpods5-wireless.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "extra_sales_condition"
-          ]
-        },
-        {
-          "id": "yahoo:try3_4549995725025",
-          "title": "Apple AirPods 5 MKFT4J/A ワイヤレス充電ケース ノイズキャンセリング H2チップ IP57 国内正規品 新品 ワイヤレス イヤホン ワイヤレスイヤホン",
-          "shop_id": "try3",
-          "shop_name": "トライスリー",
-          "price_jpy": 28530,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/try3/4549995725025.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:onemorething_4549995725025",
-          "title": "Apple アップル 純正 AirPods 5 ワイヤレス充電ケース付き アクティブノイズキャンセリング エアポッズ5 エアーポッズ5 MKFT4J/A メーカー保証付き ラッピング可",
+          "id": "yahoo:onemorething_4549995519860",
+          "title": "Apple アップル 純正 AirPods 4 エアポッズ4 エアーポッズ4 MXP63J/A 完全ワイヤレスイヤホン メーカー保証付き ラッピング可",
           "shop_id": "onemorething",
           "shop_name": "AirPodsのワンモアシング",
-          "price_jpy": 30980,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/onemorething/4549995725025.html",
+          "price_jpy": 22980,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/onemorething/4549995519860.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:ai-gr_2100000028449",
-          "title": "ワイヤレス充電ケース付きAirPods 5 MKFT4J/A【お取り寄せ（1週間から10営業日程度）での入荷、発送】（2100000028449）",
-          "shop_id": "ai-gr",
-          "shop_name": "愛グループヤフー店",
-          "price_jpy": 32232,
-          "jan_code": "4549995725025",
-          "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028449.html",
+          "id": "yahoo:refun_mcl2pdbic7s0eau4",
+          "title": "ボーナスストア+5％【新品未開封】Apple AirPods 4 MXP63J/A ノイズキャンセリング非搭載モデル アップル エアポッズ 本体",
+          "shop_id": "refun",
+          "shop_name": "リファン Yahoo!ショップ",
+          "price_jpy": 23320,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/refun/mcl2pdbic7s0eau4.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:brandworthtell_ma-04204",
+          "title": "【新品未開封】Apple アップル AirPods 4 エアーポッズ 第4世代 MXP63J/A ホワイト ワイヤレスイヤホン Bluetooth USB-C充電 左右独立型 両耳イヤホン",
+          "shop_id": "brandworthtell",
+          "shop_name": "BRAND WORTHTELL",
+          "price_jpy": 29980,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/brandworthtell/ma-04204.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:brandworthtell_ma-04205",
+          "title": "【新品未開封】Apple アップル AirPods 4 エアーポッズ 第4世代 MXP63J/A ホワイト ワイヤレスイヤホン Bluetooth USB-C充電 左右独立型 両耳イヤホン",
+          "shop_id": "brandworthtell",
+          "shop_name": "BRAND WORTHTELL",
+          "price_jpy": 29980,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/brandworthtell/ma-04205.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sokuteikiya_4549995519860-wake",
+          "title": "[訳あり]Apple Apple AirPods 第4世代 MXP63J/A[ラッピング可]",
+          "shop_id": "sokuteikiya",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 36502,
+          "jan_code": "4549995519860",
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995519860-wake.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": [
-            "extra_sales_condition"
+            "condition"
           ]
         }
       ]
@@ -621,8 +283,8 @@
         "jan",
         "4549995635232"
       ],
-      "total_available": 35,
-      "returned": 35,
+      "total_available": 36,
+      "returned": 36,
       "truncated": false,
       "offers": [
         {
@@ -662,11 +324,26 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:mobax_apple-airpods-pro3-sw",
+          "title": "◆キャンペーン※訳あり【新品未開封品（未使用）】 2025年版　第３世代 AirPods Pro 3　MFHP4J/A　[ホワイト]　ワイヤレスイヤホン Bluetooth対応 マイク付",
+          "shop_id": "mobax",
+          "shop_name": "モバックス",
+          "price_jpy": 35500,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/mobax/apple-airpods-pro3-sw.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
           "id": "yahoo:noahshoping_4549995635232-hosyou",
           "title": "『新品外箱傷みあり』Apple(アップル)AirPods Pro 第3世代 MFHP4J/A ※アップル1年保証開始済み商品",
           "shop_id": "noahshoping",
           "shop_name": "ノア商社Yahoo!店",
-          "price_jpy": 35990,
+          "price_jpy": 35890,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995635232-hosyou.html",
           "in_stock": true,
@@ -700,6 +377,54 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:jcka-mobile2_4549995635233",
+          "title": "★国内正規品 新品未開封・保証開始 AirPods Pro 3 MFHP4J/A  ワイヤレスイヤホン 本体 2025年発売 第3世代",
+          "shop_id": "jcka-mobile2",
+          "shop_name": "ジェーシカモバイル2号店",
+          "price_jpy": 36450,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995635233.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sokuteikiya_4549995635232",
+          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
+          "shop_id": "sokuteikiya",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 36689,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sokutei_4549995635232",
+          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
+          "shop_id": "sokutei",
+          "shop_name": "測定の森 2号店",
+          "price_jpy": 36689,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/sokutei/4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:densidonya_4549995635232",
+          "title": "【ラッピング可】【即日発送】【新品】Apple アップル AirPods Pro 3 MFHP4J/A",
+          "shop_id": "densidonya",
+          "shop_name": "電子問屋",
+          "price_jpy": 36690,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:noahshoping_4549995635232-wk",
           "title": "『新品外箱傷みあり』Apple(アップル)AirPods Pro 第3世代 MFHP4J/A",
           "shop_id": "noahshoping",
@@ -714,42 +439,6 @@
           ]
         },
         {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "live2",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 36748,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sokuteikiya_4549995635232",
-          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
-          "shop_id": "sokuteikiya",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 36749,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:densidonya_4549995635232",
-          "title": "【ラッピング可】【即日発送】【新品】Apple アップル AirPods Pro 3 MFHP4J/A",
-          "shop_id": "densidonya",
-          "shop_name": "電子問屋",
-          "price_jpy": 36750,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:mobax_apple-airpods-pro3-s",
           "title": "◆キャンペーン【新品未開封品（未使用）】 2025年版　第３世代 AirPods Pro 3　MFHP4J/A　[ホワイト]　ワイヤレスイヤホン Bluetooth対応 マイク付",
           "shop_id": "mobax",
@@ -762,18 +451,6 @@
           "risk_flags": [
             "extra_sales_condition"
           ]
-        },
-        {
-          "id": "yahoo:sokutei_4549995635232",
-          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
-          "shop_id": "sokutei",
-          "shop_name": "測定の森 2号店",
-          "price_jpy": 36978,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/sokutei/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
         },
         {
           "id": "yahoo:akibasoko_4549995635232",
@@ -804,7 +481,7 @@
           "title": "★アップル / APPLE AirPods Pro 3 MFHP4J/A【イヤホン・ヘッドホン】【送料無料】",
           "shop_id": "d-rise2",
           "shop_name": "ディーライズ2号",
-          "price_jpy": 37180,
+          "price_jpy": 37130,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000921698.html",
           "in_stock": true,
@@ -860,6 +537,18 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:d-rise_p000000921698",
+          "title": "★アップル / APPLE AirPods Pro 3 MFHP4J/A【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 38020,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000921698.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:panda-mobile_4549995635232-nw",
           "title": "【土日、祝日も発送】訳あり 新品未開封品【Nランク】国内Appleストア正規品 Apple AirPods Pro 3 第3世代 MFHP4J/A Pro3 4549995635232 ※外箱痛み",
           "shop_id": "panda-mobile",
@@ -875,13 +564,13 @@
           ]
         },
         {
-          "id": "yahoo:d-rise_p000000921698",
-          "title": "★アップル / APPLE AirPods Pro 3 MFHP4J/A【イヤホン・ヘッドホン】【送料無料】",
-          "shop_id": "d-rise",
-          "shop_name": "ディーライズ",
-          "price_jpy": 38080,
+          "id": "yahoo:noahshoping_4549995635232",
+          "title": "『新品』Apple(アップル)AirPods Pro 第3世代 MFHP4J/A",
+          "shop_id": "noahshoping",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 38180,
           "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000921698.html",
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -899,23 +588,11 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:noahshoping_4549995635232",
-          "title": "『新品』Apple(アップル)AirPods Pro 第3世代 MFHP4J/A",
-          "shop_id": "noahshoping",
-          "shop_name": "ノア商社Yahoo!店",
-          "price_jpy": 38580,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:outletplaza_40001095859",
           "title": "【新品/取寄品】Apple 完全ワイヤレスイヤホン AirPods Pro 3 MFHP4J/A アクティブノイズキャンセリング対応 アップル",
           "shop_id": "outletplaza",
           "shop_name": "秋葉原　アウトレットプラザ",
-          "price_jpy": 38651,
+          "price_jpy": 38633,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001095859.html",
           "in_stock": true,
@@ -1022,6 +699,18 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:onemorething_4549995635232",
+          "title": "Apple アップル 純正 AirPods Pro 3 第3世代 USB-C エアポッズプロ3 エアーポッズプロ3 MFHP4J/A ワイヤレスイヤホン bluetooth メーカー保証付き ラッピング可",
+          "shop_id": "onemorething",
+          "shop_name": "AirPodsのワンモアシング",
+          "price_jpy": 41980,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/onemorething/4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:refun_mcl1pdm1i68mmn9c",
           "title": "ボーナスストアPlus【新品未開封/メーカー製品未登録】Apple AirPods Pro 3 MFHP4J/A アクティブノイズキャンセリング搭載 エアポッズ プロ エアーポッズ 本体",
           "shop_id": "refun",
@@ -1034,23 +723,11 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:onemorething_4549995635232",
-          "title": "Apple アップル 純正 AirPods Pro 3 第3世代 USB-C エアポッズプロ3 エアーポッズプロ3 MFHP4J/A ワイヤレスイヤホン bluetooth メーカー保証付き ラッピング可",
-          "shop_id": "onemorething",
-          "shop_name": "AirPodsのワンモアシング",
-          "price_jpy": 42980,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/onemorething/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:ai-gr_2100000017620",
           "title": "Apple AirPods Pro 3 MFHP4J/A【お取り寄せ（２週から３週間程度での入荷、発送）】（2100000017620）",
           "shop_id": "ai-gr",
           "shop_name": "愛グループヤフー店",
-          "price_jpy": 49165,
+          "price_jpy": 47882,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017620.html",
           "in_stock": true,
@@ -1058,6 +735,1078 @@
           "risk_flags": [
             "extra_sales_condition"
           ]
+        }
+      ]
+    },
+    {
+      "key": [
+        "jan",
+        "4549995519921"
+      ],
+      "total_available": 34,
+      "returned": 34,
+      "truncated": false,
+      "offers": [
+        {
+          "id": "yahoo:serekuto-takagise_a3059",
+          "title": "Apple AirPods 4 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3059(充電ケース)",
+          "shop_id": "serekuto-takagise",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 12800,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3059.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:serekuto-takagise_a3055",
+          "title": "Apple AirPods 4 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3055(右耳用)",
+          "shop_id": "serekuto-takagise",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 13800,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3055.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:akibasoko_out-4549995519921",
+          "title": "【訳アリ・apple保証サポート登録済】AirPods (第4世代)(2024) MXP93J/A/apple",
+          "shop_id": "akibasoko",
+          "shop_name": "アキバ倉庫",
+          "price_jpy": 20800,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/akibasoko/out-4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:rcmdin_uw-4549995519921",
+          "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
+          "shop_id": "rcmdin",
+          "shop_name": "リコメン堂インテリア館",
+          "price_jpy": 20999,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/rcmdin/uw-4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:oyama_mxp93ja",
+          "title": "Apple AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載 AirPods 4",
+          "shop_id": "oyama",
+          "shop_name": "おやま質店ヤフーショップ",
+          "price_jpy": 21450,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/oyama/mxp93ja.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:noahshoping_4549995519921-wk",
+          "title": "『新品外箱傷みあり』Apple(アップル) AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
+          "shop_id": "noahshoping",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 21480,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995519921-wk.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:densidonya_4549995519921-d",
+          "title": "【安心！当社1ヶ月保証付き】【整備済品】AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
+          "shop_id": "densidonya",
+          "shop_name": "電子問屋",
+          "price_jpy": 21600,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995519921-d.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:mobax_ap-airpods4-mxp93j-s",
+          "title": "◆キャンペーン【新品未開封品（未使用）】 第４世代 Apple AirPods 4　MXP93J/A アクティブノイズキャンセリング搭載 [ホワイト] イヤホン マイク付 2024年版",
+          "shop_id": "mobax",
+          "shop_name": "モバックス",
+          "price_jpy": 21770,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/mobax/ap-airpods4-mxp93j-s.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:outletplaza_40001059327",
+          "title": "【新品/取寄品】Apple AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A 完全ワイヤレスイヤホン アップル",
+          "shop_id": "outletplaza",
+          "shop_name": "秋葉原　アウトレットプラザ",
+          "price_jpy": 21867,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001059327.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kaikyou_4549995519921",
+          "title": "【新品未開封・保証未開始】APPLE AirPods 第4世代 アクティブノイズキャンセリング搭載モデル MXP93J/A【送料無料】【日曜日以外即日発送】",
+          "shop_id": "kaikyou",
+          "shop_name": "モバイル販売",
+          "price_jpy": 21879,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digitalisland_4549995519921",
+          "title": "【クリスマスプレゼント】【新品未開封】 Apple AirPods 4 MXP93J/A　[ノイズキャンセリング版]  4549995519921",
+          "shop_id": "digitalisland",
+          "shop_name": "digitalisland",
+          "price_jpy": 22000,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/digitalisland/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:akibasoko_4549995519921",
+          "title": "AirPods (第4世代)(2024) MXP93J/A/apple",
+          "shop_id": "akibasoko",
+          "shop_name": "アキバ倉庫",
+          "price_jpy": 22240,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/akibasoko/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:jcka-mobile2_4549995519921",
+          "title": "★国内正規品 新品未開封・保証未開始 Apple AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A ワイヤレスイヤホン 本体",
+          "shop_id": "jcka-mobile2",
+          "shop_name": "ジェーシカモバイル2号店",
+          "price_jpy": 22470,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:noahshoping_4549995519921",
+          "title": "『新品』Apple(アップル) AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
+          "shop_id": "noahshoping",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 22800,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:aprice_4549995519921",
+          "title": "AirPods 第4世代 エアポッズ Apple アップル MXP93J/A AirPods 4 完全ワイヤレスイヤホン (Bluetooth・マイク対応)",
+          "shop_id": "aprice",
+          "shop_name": "XPRICE Yahoo!店",
+          "price_jpy": 22800,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise2_p000000887019",
+          "title": "★アップル / APPLE AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 23110,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000887019.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:try3_4549995519921",
+          "title": "Apple AirPods 4 MXP93J/A アクティブノイズキャンセリング H2チップ ワイヤレスイヤホン 第4世代 ANC MXP93JA MXP93J AirPods4 アップル",
+          "shop_id": "try3",
+          "shop_name": "トライスリー",
+          "price_jpy": 23430,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/try3/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:jcka-mobile_4549995519921",
+          "title": "★国内正規品 新品未開封・保証未開始 Apple AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A ワイヤレスイヤホン",
+          "shop_id": "jcka-mobile",
+          "shop_name": "ジェーシカモバイル",
+          "price_jpy": 23480,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/jcka-mobile/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:cocostore1_mxp93ja-9921",
+          "title": "apple AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
+          "shop_id": "cocostore1",
+          "shop_name": "CocoStore",
+          "price_jpy": 23480,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/cocostore1/mxp93ja-9921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:recommendo_uw-4549995519921",
+          "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
+          "shop_id": "recommendo",
+          "shop_name": "リコメン堂",
+          "price_jpy": 23499,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/recommendo/uw-4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:densidonya_4549995519921",
+          "title": "【ラッピング可】【新品】AirPods4 ホワイト MXP93J/A アクティブノイズキャンセリング搭載",
+          "shop_id": "densidonya",
+          "shop_name": "電子問屋",
+          "price_jpy": 23650,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p000000887019",
+          "title": "★アップル / APPLE AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 23670,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000887019.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sokutei_4549995519921",
+          "title": "Apple アップル AirPods 第4世代 アクティブノイズキャンセリング搭載モデル MXP93J/A[ラッピング可] R-LOGI",
+          "shop_id": "sokutei",
+          "shop_name": "測定の森 2号店",
+          "price_jpy": 24010,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/sokutei/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:live2_4549995519921",
+          "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
+          "shop_id": "live2",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 24115,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/live2/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sake-premoa_4549995519921",
+          "title": "AirPods 第4世代 エアポッズ Apple アップル MXP93J/A AirPods 4 完全ワイヤレスイヤホン (Bluetooth・マイク対応)",
+          "shop_id": "sake-premoa",
+          "shop_name": "総合通販PREMOA Yahoo!店",
+          "price_jpy": 24190,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:light-hikari_4549995519921",
+          "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
+          "shop_id": "light-hikari",
+          "shop_name": "らいぶshop",
+          "price_jpy": 24243,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:maxzen_4549995519921",
+          "title": "AirPods 第4世代 エアポッズ Apple アップル MXP93J/A AirPods 4 完全ワイヤレスイヤホン (Bluetooth・マイク対応)",
+          "shop_id": "maxzen",
+          "shop_name": "MAXZEN Direct Yahoo!店",
+          "price_jpy": 25150,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/maxzen/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digimart-shop_aa00181",
+          "title": "Apple純正品 アップル Apple AirPods 4 第4世代 MXP93J/A アクティブノイズキャンセリング搭載モデル イヤホン【国内正規品・新品】",
+          "shop_id": "digimart-shop",
+          "shop_name": "カメラ・レンズ・家電のDigiMart",
+          "price_jpy": 25300,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/digimart-shop/aa00181.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:alljapan-online-shop_4549995519921",
+          "title": "大特価[保証未開始 未開封新品]AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載AirPods 4 ワイヤレスイヤホン APPLE 純正品",
+          "shop_id": "alljapan-online-shop",
+          "shop_name": "販売一丁目",
+          "price_jpy": 25441,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:seimobile_1045",
+          "title": "セイモバイル★ 国内正規品 未開封 AirPods 第4世代 アクティブノイズキャンセリング搭載モデル MXP93J/A",
+          "shop_id": "seimobile",
+          "shop_name": "セイモバイル",
+          "price_jpy": 26800,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/seimobile/1045.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:onemorething_4549995519921",
+          "title": "Apple アップル 純正 AirPods 4 エアポッズ4 エアーポッズ4 アクティブノイズキャンセリング搭載 MXP93J/A ワイヤレスイヤホン メーカー保証付き ラッピング可",
+          "shop_id": "onemorething",
+          "shop_name": "AirPodsのワンモアシング",
+          "price_jpy": 27980,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/onemorething/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:rcmdse_uw-4549995519921",
+          "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
+          "shop_id": "rcmdse",
+          "shop_name": "リコメン堂生活館",
+          "price_jpy": 30500,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/rcmdse/uw-4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:rcmdhl_uw-4549995519921",
+          "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
+          "shop_id": "rcmdhl",
+          "shop_name": "リコメン堂ホームライフ館",
+          "price_jpy": 30500,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/rcmdhl/uw-4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:newstar_airpods4anc",
+          "title": "「新品未開封品、保証未開始」AirPods4( ANC ) アクティブノイズキャンセリング搭載モデル MXP93J/Aアップル純正ワイヤレスイヤホン",
+          "shop_id": "newstar",
+          "shop_name": "new star",
+          "price_jpy": 30800,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/newstar/airpods4anc.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "extra_sales_condition"
+          ]
+        }
+      ]
+    },
+    {
+      "key": [
+        "jan",
+        "4902370553024"
+      ],
+      "total_available": 65,
+      "returned": 50,
+      "truncated": true,
+      "offers": [
+        {
+          "id": "yahoo:kaikyou_w902370553024",
+          "title": "【新品・箱訳あり】Nintendo Switch 2 国内版 BEE-S-KB6CA【日曜日以外即日発送】【送料無料】",
+          "shop_id": "kaikyou",
+          "shop_name": "モバイル販売",
+          "price_jpy": 59779,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/w902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:sokuteikiya_4902370553024",
+          "title": "任天堂 Nintendo Switch2 日本語 国内専用 [ラッピング可] R-LOGI",
+          "shop_id": "sokuteikiya",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 59838,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:light-hikari_4902370553024",
+          "title": "【新品・在庫あり】Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA 本体 任天堂 スイッチ2 平日14時までのご注文で当日発送 全国送料無料（一部地域を除く）",
+          "shop_id": "light-hikari",
+          "shop_name": "らいぶshop",
+          "price_jpy": 59839,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:llhat_4902370553024",
+          "title": "【新品】Nintendo Switch 2(日本語・国内専用) 【任天堂】",
+          "shop_id": "llhat",
+          "shop_name": "エルエルハット",
+          "price_jpy": 59980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/llhat/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:joshin_4902370553024-54-73608",
+          "title": "任天堂 Nintendo Switch 2 本体 (日本語・国内専用) 返品種別B",
+          "shop_id": "joshin",
+          "shop_name": "Joshin web",
+          "price_jpy": 59980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/joshin/4902370553024-54-73608.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:hhshop_beeskb6ca",
+          "title": "Ｎｉｎｔｅｎｄｏ　Ｓｗｉｔｃｈ　２ 本体（日本語・国内版）",
+          "shop_id": "hhshop",
+          "shop_name": "Holly&Hock",
+          "price_jpy": 59980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/hhshop/beeskb6ca.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise2_p700000023082",
+          "title": "【アウトレット 化粧箱破損品】★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 60270,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023082.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:d-rise2_p700000023325",
+          "title": "【アウトレット 化粧箱破損品】★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 60270,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023325.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:d-rise2_p700000023747",
+          "title": "【アウトレット 化粧箱破損品】★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 60270,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023747.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:halsystem_8016121",
+          "title": "●任天堂 Nintendo Switch 2 BEE-S-KB6CA",
+          "shop_id": "halsystem",
+          "shop_name": "ハルシステムヤフー店",
+          "price_jpy": 60414,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/halsystem/8016121.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:ki-zu-na_4902370553024d",
+          "title": "箱訳あり新品 Nintendo Switch 2(日本語・国内専用) 4902370553024",
+          "shop_id": "ki-zu-na",
+          "shop_name": "KizunaStore",
+          "price_jpy": 60498,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4902370553024d.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:kaikyou_4902370553024",
+          "title": "【新品・在庫あり】Nintendo Switch 2 国内版 BEE-S-KB6CA【日曜日以外即日発送】【送料無料】",
+          "shop_id": "kaikyou",
+          "shop_name": "モバイル販売",
+          "price_jpy": 60970,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:jcka-mobile2_4902370553024",
+          "title": "★任天堂 Nintendo Switch2 国内版 日本語版 BEE-S-KB6CA 新品 本体 任天堂スイッチ 本体 4902370553024",
+          "shop_id": "jcka-mobile2",
+          "shop_name": "ジェーシカモバイル2号店",
+          "price_jpy": 60980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:cocostore1_4902370553024",
+          "title": "Nintendo Switch 2 日本語・国内専用",
+          "shop_id": "cocostore1",
+          "shop_name": "CocoStore",
+          "price_jpy": 60980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/cocostore1/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:ki-zu-na_4902370553024kz",
+          "title": "新品 Nintendo Switch 2(日本語・国内専用) 4902370553024",
+          "shop_id": "ki-zu-na",
+          "shop_name": "KizunaStore",
+          "price_jpy": 60980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4902370553024kz.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:pc-akindo_bee-s-kb6ca",
+          "title": "【新品】任天堂 Nintendo Switch 2 本体 日本語・国内専用 ニンテンドースイッチ2 BEE-S-KB6CA",
+          "shop_id": "pc-akindo",
+          "shop_name": "PCあきんど",
+          "price_jpy": 60980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/pc-akindo/bee-s-kb6ca.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:noahshoping_4902370553024-wk",
+          "title": "『新品外箱傷みあり』Nintendo Switch 2 日本国内専用版",
+          "shop_id": "noahshoping",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 61000,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4902370553024-wk.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:rcmdin_uw-4902370553024",
+          "title": "Nintendo Switch 2 スイッチ2 日本語・国内専用 Switch 2 BEE-S-KB6CA 全年齢対象 任天堂 プレゼント 本体",
+          "shop_id": "rcmdin",
+          "shop_name": "リコメン堂インテリア館",
+          "price_jpy": 61499,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/rcmdin/uw-4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:ecj_21697659",
+          "title": "任天堂 NINTENDO Switch 2(日本語・国内専用)",
+          "shop_id": "ecj",
+          "shop_name": "ECJOY!",
+          "price_jpy": 61678,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/ecj/21697659.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p700000023082",
+          "title": "【アウトレット 化粧箱破損品】★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 61720,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p700000023082.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:d-rise_p700000023325",
+          "title": "【アウトレット 化粧箱破損品】★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 61720,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p700000023325.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:d-rise_p700000023747",
+          "title": "【アウトレット 化粧箱破損品】★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 61720,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p700000023747.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:sokutei_4902370553024",
+          "title": "任天堂 Nintendo Switch2 日本語 国内専用 [ラッピング可] R-LOGI",
+          "shop_id": "sokutei",
+          "shop_name": "測定の森 2号店",
+          "price_jpy": 61722,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/sokutei/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:live2_4902370553024",
+          "title": "Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA ※ 平日14時まで即日発送",
+          "shop_id": "live2",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 61723,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/live2/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:densidonya_4902370553024",
+          "title": "【ラッピング可】【即日発送】【新品】任天堂 Nintendo Switch 2 本体 日本語・国内専用 BEE-S-KB6CA",
+          "shop_id": "densidonya",
+          "shop_name": "電子問屋",
+          "price_jpy": 61800,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:famicom-plaza_971742506",
+          "title": "正規流通品(Switch 2)Nintendo Switch 2本体(日本語・国内専用)(新品)",
+          "shop_id": "famicom-plaza",
+          "shop_name": "ファミコンプラザ本店",
+          "price_jpy": 61900,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/famicom-plaza/971742506.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digitalisland_4902370553024d",
+          "title": "箱訳あり新品 Nintendo Switch 2(日本語・国内専用) 4902370553024",
+          "shop_id": "digitalisland",
+          "shop_name": "digitalisland",
+          "price_jpy": 61980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/digitalisland/4902370553024d.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:wink-digital_270570",
+          "title": "NINTENDO　ゲーム機本体(据置型）　Nintendo Switch 2 BEE-S-KB6CA",
+          "shop_id": "wink-digital",
+          "shop_name": "ウインクデジタル ヤフー店",
+          "price_jpy": 62220,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/wink-digital/270570.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digitalisland_4902370553024",
+          "title": "クリスマスセール　新品 Nintendo Switch 2(日本語・国内専用) 4902370553024",
+          "shop_id": "digitalisland",
+          "shop_name": "digitalisland",
+          "price_jpy": 62220,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/digitalisland/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:alljapan-online-shop_4902370553024",
+          "title": "Nintendo Switch 2 (日本語・国内専用) 日本国内版 2025年6月5日発売",
+          "shop_id": "alljapan-online-shop",
+          "shop_name": "販売一丁目",
+          "price_jpy": 62222,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:hoshigulf-1_4902370553024",
+          "title": "Nintendo Switch 2 スイッチ2（日本語・国内専用) 新品 在庫有り 任天堂",
+          "shop_id": "hoshigulf-1",
+          "shop_name": "HOSHIGULF Yahoo!店",
+          "price_jpy": 62470,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/hoshigulf-1/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:panda-mobile_4902370553024-n",
+          "title": "【土日、祝日発送】新品未開封品【Nランク】Nintendo Switch 2 日本語・国内専用モデル BEE-S-KB6CA ニンテンドースイッチ2 Switch2 スイッチ 2 4902370553024",
+          "shop_id": "panda-mobile",
+          "shop_name": "panda mobile",
+          "price_jpy": 62480,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/panda-mobile/4902370553024-n.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:archholesale_1311686",
+          "title": "ゲーム機 Nintendo Switch 2 (日本語・国内専用) BEE-S-KB6CA",
+          "shop_id": "archholesale",
+          "shop_name": "ア-チホ-ルセ-ル",
+          "price_jpy": 62580,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/archholesale/1311686.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise2_p000000899072",
+          "title": "★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 62640,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000899072.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:primeworldjp_nintendo082",
+          "title": "【当日出荷／新品】Nintendo Switch2（日本語・国内専用）本体 BEE-S-KB6CA ニンテンドースイッチ2 [クリスマス/プレゼント/ラッピング可]",
+          "shop_id": "primeworldjp",
+          "shop_name": "プライムワールド",
+          "price_jpy": 62980,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/primeworldjp/nintendo082.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:game-paani_4902370553024",
+          "title": "Nintendo Switch 2 (日本語・国内専用) 任天堂 BEE-S-KB6CA【新品/ラッピング対応可】",
+          "shop_id": "game-paani",
+          "shop_name": "ゲームショップ・パーニYahoo!店",
+          "price_jpy": 63100,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/game-paani/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:emon-shop_bee-s-kb6ca",
+          "title": "【新品】任天堂 Nintendo Switch 2 本体 日本語・国内専用 ニンテンドースイッチ2 BEE-S-KB6CA",
+          "shop_id": "emon-shop",
+          "shop_name": "家電と雑貨のemon(えもん)",
+          "price_jpy": 63480,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/emon-shop/bee-s-kb6ca.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:pc-akindo-y_bee-s-kb6ca",
+          "title": "【新品】任天堂 Nintendo Switch 2 本体 日本語・国内専用 ニンテンドースイッチ2 BEE-S-KB6CA",
+          "shop_id": "pc-akindo-y",
+          "shop_name": "PCあきんどデジタル館",
+          "price_jpy": 63480,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/pc-akindo-y/bee-s-kb6ca.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:at-field_sw2-h-jls-jpo",
+          "title": "Nintendo Switch 2（日本語・国内専用）【新品】",
+          "shop_id": "at-field",
+          "shop_name": "エーティーフィールド",
+          "price_jpy": 63680,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/at-field/sw2-h-jls-jpo.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:toukaikaden_p000000899072",
+          "title": "Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA",
+          "shop_id": "toukaikaden",
+          "shop_name": "東海ドットコム",
+          "price_jpy": 63800,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/toukaikaden/p000000899072.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:gamedarake-store_4902370553024",
+          "title": "【送料無料・即日出荷・新品】Nintendo Switch 2（日本語・国内専用）本体 140201",
+          "shop_id": "gamedarake-store",
+          "shop_name": "ゲームだらけ",
+          "price_jpy": 63900,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/gamedarake-store/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:noahshoping_4902370553024",
+          "title": "『新品』Nintendo Switch 2 日本国内専用版 BEE-S-KB6CA",
+          "shop_id": "noahshoping",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 64000,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p000000899072",
+          "title": "★Nintendo / 任天堂 Nintendo Switch 2 BEE-S-KB6CA【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 64150,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000899072.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:gamedarake03_4902370553024",
+          "title": "【送料無料(宅配便発送)・即日出荷・新品】Nintendo Switch 2（日本語・国内専用）140201",
+          "shop_id": "gamedarake03",
+          "shop_name": "ゲームだらけ3号店",
+          "price_jpy": 64400,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/gamedarake03/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:newstar_nintendoswitch2",
+          "title": "【新品】Nintendo Switch 2 国内専用 日本語版 BEE-S-KB6CA 新品本体 任天堂スイッチ",
+          "shop_id": "newstar",
+          "shop_name": "new star",
+          "price_jpy": 64800,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/newstar/nintendoswitch2.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digimart-shop_kd0386b",
+          "title": "任天堂 Nintendo Switch 2（日本語・国内専用）[BEE-S-KB6CA]【新品・国内正規品・訳あり：箱潰れ】【返品不可商品】",
+          "shop_id": "digimart-shop",
+          "shop_name": "カメラ・レンズ・家電のDigiMart",
+          "price_jpy": 64816,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/digimart-shop/kd0386b.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
+        },
+        {
+          "id": "yahoo:game-arc_4902370553024",
+          "title": "【新品】Switch2 Nintendo Switch 2(日本語・国内専用)[BEE-S-KB6CA]",
+          "shop_id": "game-arc",
+          "shop_name": "ゲームアーク宝島Yahoo!店",
+          "price_jpy": 64900,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/game-arc/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:recommendo_uw-4902370553024",
+          "title": "Nintendo Switch 2 スイッチ2 日本語・国内専用 Switch 2 BEE-S-KB6CA 全年齢対象 任天堂 プレゼント 本体",
+          "shop_id": "recommendo",
+          "shop_name": "リコメン堂",
+          "price_jpy": 64900,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/recommendo/uw-4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:arc-online_4902370553024",
+          "title": "【新品】Switch2 Nintendo Switch 2(日本語・国内専用)[BEE-S-KB6CA]",
+          "shop_id": "arc-online",
+          "shop_name": "アークオンライン Yahoo!店",
+          "price_jpy": 64962,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/arc-online/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:characterland_4902370553024",
+          "title": "Nintendo Switch 2 (日本語・国内専用)",
+          "shop_id": "characterland",
+          "shop_name": "きゃらくた〜らんど",
+          "price_jpy": 64998,
+          "jan_code": "4902370553024",
+          "url": "https://store.shopping.yahoo.co.jp/characterland/4902370553024.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
         }
       ]
     },
@@ -1102,18 +1851,6 @@
           "price_jpy": 9201,
           "jan_code": "4974019149837",
           "url": "https://store.shopping.yahoo.co.jp/kokomomozu-store/gt90d5ef574c.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:hidacurt_b082nwx2gq",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "hidacurt",
-          "shop_name": "HIdaCURT Yahoo!ショッピング店",
-          "price_jpy": 9312,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/hidacurt/b082nwx2gq.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1167,6 +1904,18 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:hidacurt_b082nwx2gq",
+          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
+          "shop_id": "hidacurt",
+          "shop_name": "HIdaCURT Yahoo!ショッピング店",
+          "price_jpy": 10207,
+          "jan_code": "4974019149837",
+          "url": "https://store.shopping.yahoo.co.jp/hidacurt/b082nwx2gq.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:loloefigo_2720250901233623",
           "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
           "shop_id": "loloefigo",
@@ -1209,8 +1958,8 @@
         "jan",
         "4902370555257"
       ],
-      "total_available": 23,
-      "returned": 23,
+      "total_available": 24,
+      "returned": 24,
       "truncated": false,
       "offers": [
         {
@@ -1218,7 +1967,7 @@
           "title": "Nintendo Switch 2（日本語・国内専用） 選べるソフト セット BEE-S-KB6MA",
           "shop_id": "light-hikari",
           "shop_name": "らいぶshop",
-          "price_jpy": 63939,
+          "price_jpy": 63935,
           "jan_code": "4902370555257",
           "url": "https://store.shopping.yahoo.co.jp/light-hikari/4902370555257.html",
           "in_stock": true,
@@ -1230,9 +1979,21 @@
           "title": "【新品】Nintendo Switch 2（日本語・国内専用）選べるソフト セット【日曜日以外即日発送】【送料無料】",
           "shop_id": "kaikyou",
           "shop_name": "モバイル販売",
-          "price_jpy": 63940,
+          "price_jpy": 63936,
           "jan_code": "4902370555257",
           "url": "https://store.shopping.yahoo.co.jp/kaikyou/4902370555257.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:jcka-mobile2_4902370555257",
+          "title": "★任天堂 Nintendo Switch2 選べるソフト セット 日本語・国内専用 BEE-S-KB6MA 新品 本体",
+          "shop_id": "jcka-mobile2",
+          "shop_name": "ジェーシカモバイル2号店",
+          "price_jpy": 63980,
+          "jan_code": "4902370555257",
+          "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4902370555257.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1494,354 +2255,6 @@
     {
       "key": [
         "jan",
-        "4549995725049"
-      ],
-      "total_available": 27,
-      "returned": 27,
-      "truncated": false,
-      "offers": [
-        {
-          "id": "yahoo:serekuto-takagise_a3530",
-          "title": "Apple AirPods 5 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3530(充電ケース)",
-          "shop_id": "serekuto-takagise",
-          "shop_name": "セレクト高木瀬",
-          "price_jpy": 12800,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3530.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:serekuto-takagise_a3532",
-          "title": "Apple AirPods 5 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3532(左耳用)",
-          "shop_id": "serekuto-takagise",
-          "shop_name": "セレクト高木瀬",
-          "price_jpy": 13800,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3532.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:light-hikari_4549995725049-yh",
-          "title": "「訳あり品-保証開始済」新品AirPods 第5世代 MKFW4J/A 保証期間開始・購入前に商品情報欄をご覧ください。",
-          "shop_id": "light-hikari",
-          "shop_name": "らいぶshop",
-          "price_jpy": 21868,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995725049-yh.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition"
-          ]
-        },
-        {
-          "id": "yahoo:sokuteikiya_4549995725049",
-          "title": "Apple AirPods 5 ノイズキャンセリング ワイヤレス イヤホン MKFW4J/A[ラッピング可]",
-          "shop_id": "sokuteikiya",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 21986,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:light-hikari_4549995725049",
-          "title": "AirPods 第5世代 MKFW4J/A　未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "light-hikari",
-          "shop_name": "らいぶshop",
-          "price_jpy": 21987,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:densidonya_4549995725049",
-          "title": "【ラッピング可】【即日発送】【新品】Apple アップル イヤホン AirPods 5 MKFW4J/A",
-          "shop_id": "densidonya",
-          "shop_name": "電子問屋",
-          "price_jpy": 21990,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:kaikyou_4549995725049",
-          "title": "【新品未開封】Apple AirPods 5 MKFW4J/A【日曜日以外即日発送】【送料無料】",
-          "shop_id": "kaikyou",
-          "shop_name": "モバイル販売",
-          "price_jpy": 22090,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:ki-zu-na_4549995725049",
-          "title": "【新品未開封】Apple（アップル） AirPods 5 MKFW4J/A 4549995725049",
-          "shop_id": "ki-zu-na",
-          "shop_name": "KizunaStore",
-          "price_jpy": 22100,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:digitalisland_4549995725049",
-          "title": "【新品未開封】Apple（アップル） AirPods 5 MKFW4J/A 4549995725049",
-          "shop_id": "digitalisland",
-          "shop_name": "digitalisland",
-          "price_jpy": 22300,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/digitalisland/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sokutei_4549995725049",
-          "title": "Apple AirPods 5 ノイズキャンセリング ワイヤレス イヤホン MKFW4J/A[ラッピング可]",
-          "shop_id": "sokutei",
-          "shop_name": "測定の森 2号店",
-          "price_jpy": 22402,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/sokutei/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise2_p000000992098",
-          "title": "★アップル / APPLE AirPods 5 MKFW4J/A【イヤホン・ヘッドホン】【送料無料】",
-          "shop_id": "d-rise2",
-          "shop_name": "ディーライズ2号",
-          "price_jpy": 22460,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000992098.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:akibasoko_4549995725049",
-          "title": "AirPods (第5世代)(2026) MKFW4J/A/apple",
-          "shop_id": "akibasoko",
-          "shop_name": "アキバ倉庫",
-          "price_jpy": 22480,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/akibasoko/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:noahshoping_4549995725049-wk",
-          "title": "『新品外箱傷みあり』Apple(アップル) AirPods 5 MKFW4J/A",
-          "shop_id": "noahshoping",
-          "shop_name": "ノア商社Yahoo!店",
-          "price_jpy": 22480,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049-wk.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition"
-          ]
-        },
-        {
-          "id": "yahoo:panda-mobile_4549995725049-n",
-          "title": "【土日、祝日も発送】新品未開封品【Nランク】国内Appleストア正規品 AirPods 5 MKFW4J/A アクティブノイズキャンセリング ワイヤレス Bluetooth 4549995725049",
-          "shop_id": "panda-mobile",
-          "shop_name": "panda mobile",
-          "price_jpy": 22744,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/panda-mobile/4549995725049-n.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition",
-            "extra_sales_condition"
-          ]
-        },
-        {
-          "id": "yahoo:systempark_mkfw4ja",
-          "title": "＜新品/在庫あり＞Apple AirPods 5 MKFW4J/A",
-          "shop_id": "systempark",
-          "shop_name": "System Park",
-          "price_jpy": 22780,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/systempark/mkfw4ja.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:outletplaza_40001117655",
-          "title": "【新品/取寄品】Apple 完全ワイヤレスイヤホン AirPods 5 MKFW4J/A アクティブノイズキャンセリング対応 アップル",
-          "shop_id": "outletplaza",
-          "shop_name": "秋葉原　アウトレットプラザ",
-          "price_jpy": 22868,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001117655.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:live2_4549995725049",
-          "title": "AirPods 第5世代 MKFW4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "live2",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 22947,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:noahshoping_4549995725049",
-          "title": "『新品』Apple(アップル) AirPods 5 MKFW4J/A",
-          "shop_id": "noahshoping",
-          "shop_name": "ノア商社Yahoo!店",
-          "price_jpy": 22980,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise_p000000992098",
-          "title": "★アップル / APPLE AirPods 5 MKFW4J/A【イヤホン・ヘッドホン】【送料無料】",
-          "shop_id": "d-rise",
-          "shop_name": "ディーライズ",
-          "price_jpy": 23010,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000992098.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:aprice_4549995725049",
-          "title": "APPLE MKFW4J/A AirPods 5 完全ワイヤレスイヤホン",
-          "shop_id": "aprice",
-          "shop_name": "XPRICE Yahoo!店",
-          "price_jpy": 23800,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/aprice/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:try3_4549995725049",
-          "title": "Apple AirPods 5 MKFW4J/A ノイズキャンセリング H2チップ IP57 国内正規品 新品 ワイヤレス イヤホン ワイヤレスイヤホン 最新 ノイズキャンセル アップル",
-          "shop_id": "try3",
-          "shop_name": "トライスリー",
-          "price_jpy": 24570,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/try3/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sokutei_4549995725049-wake",
-          "title": "[訳あり]Apple AirPods 5 MKFW4J/A[ラッピング可]",
-          "shop_id": "sokutei",
-          "shop_name": "測定の森 2号店",
-          "price_jpy": 25295,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/sokutei/4549995725049-wake.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition"
-          ]
-        },
-        {
-          "id": "yahoo:sake-premoa_4549995725049",
-          "title": "APPLE MKFW4J/A AirPods 5 完全ワイヤレスイヤホン",
-          "shop_id": "sake-premoa",
-          "shop_name": "総合通販PREMOA Yahoo!店",
-          "price_jpy": 25320,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:onemorething_4549995725049",
-          "title": "Apple アップル 純正 AirPods 5 アクティブノイズキャンセリング ワイヤレスヘッドフォン エアポッズ5 エアーポッズ5 MKFW4J/A メーカー保証付き ラッピング可",
-          "shop_id": "onemorething",
-          "shop_name": "AirPodsのワンモアシング",
-          "price_jpy": 25980,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/onemorething/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:maxzen_4549995725049",
-          "title": "APPLE MKFW4J/A AirPods 5 完全ワイヤレスイヤホン",
-          "shop_id": "maxzen",
-          "shop_name": "MAXZEN Direct Yahoo!店",
-          "price_jpy": 26320,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/maxzen/4549995725049.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:ai-gr_2100000028448",
-          "title": "AirPods 5 MKFW4J/A【お取り寄せ（1週間から10営業日程度）での入荷、発送】（2100000028448）",
-          "shop_id": "ai-gr",
-          "shop_name": "愛グループヤフー店",
-          "price_jpy": 27716,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028448.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "extra_sales_condition"
-          ]
-        },
-        {
-          "id": "yahoo:sokuteikiya_4549995725049-wake",
-          "title": "[訳あり]Apple AirPods 5 MKFW4J/A[ラッピング可]",
-          "shop_id": "sokuteikiya",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 39016,
-          "jan_code": "4549995725049",
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995725049-wake.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition"
-          ]
-        }
-      ]
-    },
-    {
-      "key": [
-        "jan",
         "4969929261113"
       ],
       "total_available": 11,
@@ -1849,37 +2262,25 @@
       "truncated": false,
       "offers": [
         {
-          "id": "yahoo:d-rise2_p000000914806",
-          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
-          "shop_id": "d-rise2",
-          "shop_name": "ディーライズ2号",
-          "price_jpy": 29450,
-          "jan_code": "4969929261113",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000914806.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise_p000000914806",
-          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
-          "shop_id": "d-rise",
-          "shop_name": "ディーライズ",
-          "price_jpy": 30150,
-          "jan_code": "4969929261113",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000914806.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:densidonya_4969929261113",
           "title": "【ラッピング可】【即日発送】【新品】Bose ボーズ 完全ワイヤレスイヤホン Quietcomfort Ultra Earbuds 第2世代 ブラック",
           "shop_id": "densidonya",
           "shop_name": "電子問屋",
-          "price_jpy": 30700,
+          "price_jpy": 29239,
           "jan_code": "4969929261113",
           "url": "https://store.shopping.yahoo.co.jp/densidonya/4969929261113.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise2_p000000914806",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 29240,
+          "jan_code": "4969929261113",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000914806.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1889,9 +2290,21 @@
           "title": "ボーズ ヘッドホン・イヤホン QuietComfort Ultra Earbuds 第2世代 ブラック ブラック 2nd ヘッドフォン イヤフォン",
           "shop_id": "a-denki",
           "shop_name": "インボイス対応 アサヒデンキヤフー店",
-          "price_jpy": 30769,
+          "price_jpy": 29670,
           "jan_code": "4969929261113",
           "url": "https://store.shopping.yahoo.co.jp/a-denki/78552.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p000000914806",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 29940,
+          "jan_code": "4969929261113",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000914806.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1909,13 +2322,13 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:yamada-denki_1594419018",
+          "id": "yahoo:tsukumo-y2_1594419018",
           "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ブラック",
-          "shop_id": "yamada-denki",
-          "shop_name": "ヤマダデンキ Yahoo!店",
+          "shop_id": "tsukumo-y2",
+          "shop_name": "ツクモYahoo!店",
           "price_jpy": 33660,
           "jan_code": "4969929261113",
-          "url": "https://store.shopping.yahoo.co.jp/yamada-denki/1594419018.html",
+          "url": "https://store.shopping.yahoo.co.jp/tsukumo-y2/1594419018.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1933,6 +2346,18 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:yamada-denki_1594419018",
+          "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ブラック",
+          "shop_id": "yamada-denki",
+          "shop_name": "ヤマダデンキ Yahoo!店",
+          "price_jpy": 33660,
+          "jan_code": "4969929261113",
+          "url": "https://store.shopping.yahoo.co.jp/yamada-denki/1594419018.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:best-tecc_1594419018",
           "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ブラック",
           "shop_id": "best-tecc",
@@ -1940,18 +2365,6 @@
           "price_jpy": 33660,
           "jan_code": "4969929261113",
           "url": "https://store.shopping.yahoo.co.jp/best-tecc/1594419018.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:tsukumo-y2_1594419018",
-          "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ブラック",
-          "shop_id": "tsukumo-y2",
-          "shop_name": "ツクモYahoo!店",
-          "price_jpy": 33660,
-          "jan_code": "4969929261113",
-          "url": "https://store.shopping.yahoo.co.jp/tsukumo-y2/1594419018.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1976,6 +2389,125 @@
           "price_jpy": 39600,
           "jan_code": "4969929261113",
           "url": "https://store.shopping.yahoo.co.jp/etrend-y/1304147.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        }
+      ]
+    },
+    {
+      "key": [
+        "jan",
+        "4969929261120"
+      ],
+      "total_available": 9,
+      "returned": 9,
+      "truncated": false,
+      "offers": [
+        {
+          "id": "yahoo:d-rise2_p000000914808",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [White Smoke]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 31400,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000914808.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p000000914808",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [White Smoke]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 32160,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000914808.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:best-denki_1594420014",
+          "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ホワイトスモーク",
+          "shop_id": "best-denki",
+          "shop_name": "ベスト電器Yahoo!店",
+          "price_jpy": 33660,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/best-denki/1594420014.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:yamada-denki_1594420014",
+          "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ホワイトスモーク",
+          "shop_id": "yamada-denki",
+          "shop_name": "ヤマダデンキ Yahoo!店",
+          "price_jpy": 33660,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/yamada-denki/1594420014.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:tsukumo-y2_1594420014",
+          "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ホワイトスモーク",
+          "shop_id": "tsukumo-y2",
+          "shop_name": "ツクモYahoo!店",
+          "price_jpy": 33660,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/tsukumo-y2/1594420014.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:best-tecc_1594420014",
+          "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ホワイトスモーク",
+          "shop_id": "best-tecc",
+          "shop_name": "ベストテック ヤフー店",
+          "price_jpy": 33660,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/best-tecc/1594420014.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:y-kojima_4969929261120",
+          "title": "BOSE　完全ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen [ ワイヤレス (左右分離)/ ノイズキャンセリング] WHITE SMOKE　",
+          "shop_id": "y-kojima",
+          "shop_name": "コジマYahoo!店",
+          "price_jpy": 33660,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/y-kojima/4969929261120.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:etrend-y_1304148",
+          "title": "イヤホン BOSE QCULTRAEB2ndWHT [QuietComfort Ultra Earbuds (2nd Gen) ホワイトスモーク]",
+          "shop_id": "etrend-y",
+          "shop_name": "イートレンドヤフー店",
+          "price_jpy": 36000,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/etrend-y/1304148.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:noahshoping_4969929261120",
+          "title": "『新品』BOSE(ボーズ) QuietComfort Ultra Earbuds 第2世代 [ホワイトスモーク]",
+          "shop_id": "noahshoping",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 38903,
+          "jan_code": "4969929261120",
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4969929261120.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -2189,7 +2721,7 @@
           "title": "Crucial P3 Plus 1TB PCIe 4.0 3D NAND NVMe M.2 SSD 最大5000MB/秒 - CT1000P3PSSD8",
           "shop_id": "techno-launcher",
           "shop_name": "テクノランチャー",
-          "price_jpy": 72000,
+          "price_jpy": 72100,
           "jan_code": "",
           "url": "https://store.shopping.yahoo.co.jp/techno-launcher/new-b0b25nxwc7.html",
           "in_stock": true,
@@ -2307,20 +2839,6 @@
     {
       "key": [
         "jan",
-        "4549550415958"
-      ],
-      "code": "INVALID_HIT"
-    },
-    {
-      "key": [
-        "jan",
-        "4902370553024"
-      ],
-      "code": "INVALID_HIT"
-    },
-    {
-      "key": [
-        "jan",
         "4549980869505"
       ],
       "code": "INVALID_HIT"
@@ -2331,136 +2849,56 @@
         "4550556135856"
       ],
       "code": "INVALID_HIT"
+    },
+    {
+      "key": [
+        "jan",
+        "4904710450154"
+      ],
+      "code": "INVALID_HIT"
     }
   ],
   "evidence": {
-    "yahoo:elecom_4549550415958": {
-      "id": "yahoo:elecom_4549550415958",
+    "yahoo:d-rise2_p000000887018": {
+      "id": "yahoo:d-rise2_p000000887018",
       "query_type": "jan",
       "query_key": [
         "jan",
-        "4549550415958"
+        "4549995519860"
       ],
-      "candidate_price_jpy": 19800,
-      "status": "query_error",
-      "error": "INVALID_HIT"
-    },
-    "yahoo:discount-spirits2_a000000140620": {
-      "id": "yahoo:discount-spirits2_a000000140620",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4904710437681"
-      ],
-      "candidate_price_jpy": 34800,
-      "total_available": 32,
-      "returned": 32,
+      "candidate_price_jpy": 19220,
+      "total_available": 21,
+      "returned": 21,
       "truncated": false,
-      "matched_listing_count": 32,
-      "comparison_shop_count": 30,
-      "other_shop_lowest_jpy": 34470,
-      "lowest_observed_jpy": 34470,
+      "matched_listing_count": 18,
+      "comparison_shop_count": 16,
+      "other_shop_lowest_jpy": 10390,
+      "lowest_observed_jpy": 10390,
       "cross_shop_advantage_percent": 0,
       "cheaper_offers": [
         {
-          "id": "yahoo:townmallneo_y-jpi-x100-kx",
-          "title": "JPI-X100(KX) 炊飯器 5.5合 タイガー ご泡火炊き 圧力IH 炊飯ジャー 炊きたて TIGER フォグブラック JPI-X100-KX",
-          "shop_name": "タウンモールNEO",
-          "price_jpy": 34470,
-          "url": "https://store.shopping.yahoo.co.jp/townmallneo/y-jpi-x100-kx.html",
-          "jan_code": "4904710437681",
+          "id": "yahoo:serekuto-takagise_a3053",
+          "title": "Apple AirPods 4 アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3053(左耳用)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 10390,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3053.html",
+          "jan_code": "4549995519860",
           "risk_flags": []
         },
         {
-          "id": "yahoo:townmall_y-jpi-x100-kx",
-          "title": "JPI-X100(KX) 炊飯器 5.5合 タイガー ご泡火炊き 圧力IH 炊飯ジャー 炊きたて TIGER フォグブラック JPI-X100-KX",
-          "shop_name": "タウンモール TownMall",
-          "price_jpy": 34470,
-          "url": "https://store.shopping.yahoo.co.jp/townmall/y-jpi-x100-kx.html",
-          "jan_code": "4904710437681",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:aprice_4904710437681",
-          "title": "炊飯器 5.5合炊き 一人暮らし用 タイガー 炊きたて 圧力IH JPI-X100-KX フォグブラック 圧力IH炊飯器 日本製 炊飯ジャー 底面泡立ち加工 TIGER 新生活",
-          "shop_name": "XPRICE Yahoo!店",
-          "price_jpy": 34700,
-          "url": "https://store.shopping.yahoo.co.jp/aprice/4904710437681.html",
-          "jan_code": "4904710437681",
-          "risk_flags": []
-        }
-      ],
-      "own_confirmed": true,
-      "status": "cheaper_found",
-      "excluded": {}
-    },
-    "yahoo:densidonya_4549995725025": {
-      "id": "yahoo:densidonya_4549995725025",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4549995725025"
-      ],
-      "candidate_price_jpy": 25970,
-      "total_available": 16,
-      "returned": 16,
-      "truncated": false,
-      "matched_listing_count": 12,
-      "comparison_shop_count": 11,
-      "other_shop_lowest_jpy": 25199,
-      "lowest_observed_jpy": 25199,
-      "cross_shop_advantage_percent": 0,
-      "cheaper_offers": [
-        {
-          "id": "yahoo:kaikyou_4549995725025",
-          "title": "【新品未開封】Apple AirPods 5 ワイヤレス充電ケース付き MKFT4J/A【日曜日以外即日発送】【送料無料】",
-          "shop_name": "モバイル販売",
-          "price_jpy": 25199,
-          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995725025.html",
-          "jan_code": "4549995725025",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:light-hikari_4549995725025",
-          "title": "AirPods 第5世代 ワイヤレス充電ケース付き MKFT4J/A　未開封・購入前に商品情報欄をご覧ください。",
-          "shop_name": "らいぶshop",
-          "price_jpy": 25297,
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995725025.html",
-          "jan_code": "4549995725025",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sokuteikiya_4549995725025",
-          "title": "Apple AirPods 5 ワイヤレス充電ケース付き MKFT4J/A[ラッピング可]",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 25341,
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995725025.html",
-          "jan_code": "4549995725025",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:densidonya_4549995725025-a",
-          "title": "【即日発送】【新品 箱不良・シュリンク破れ品】Apple アップル ワイヤレスイヤホン AirPods 5 ワイヤレス充電ケース付き MKFT4J/A",
-          "shop_name": "電子問屋",
-          "price_jpy": 25360,
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995725025-a.html",
-          "jan_code": "4549995725025",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise2_p000000992099",
-          "title": "★アップル / APPLE AirPods 5 ワイヤレス充電ケース付き MKFT4J/A【イヤホン・ヘッドホン】【送料無料】",
-          "shop_name": "ディーライズ2号",
-          "price_jpy": 25380,
-          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000992099.html",
-          "jan_code": "4549995725025",
+          "id": "yahoo:serekuto-takagise_a3050",
+          "title": "Apple AirPods 4 アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3050(右耳用)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 10980,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3050.html",
+          "jan_code": "4549995519860",
           "risk_flags": []
         }
       ],
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 4
+        "risk_or_spec_conflict": 3
       }
     },
     "yahoo:densidonya_4549995635232": {
@@ -2470,12 +2908,12 @@
         "jan",
         "4549995635232"
       ],
-      "candidate_price_jpy": 36750,
-      "total_available": 35,
-      "returned": 35,
+      "candidate_price_jpy": 36690,
+      "total_available": 36,
+      "returned": 36,
       "truncated": false,
       "matched_listing_count": 29,
-      "comparison_shop_count": 26,
+      "comparison_shop_count": 25,
       "other_shop_lowest_jpy": 12900,
       "lowest_observed_jpy": 12900,
       "cross_shop_advantage_percent": 0,
@@ -2529,7 +2967,76 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 6
+        "risk_or_spec_conflict": 7
+      }
+    },
+    "yahoo:onemorething_4549995635232": {
+      "id": "yahoo:onemorething_4549995635232",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4549995635232"
+      ],
+      "candidate_price_jpy": 41980,
+      "total_available": 36,
+      "returned": 36,
+      "truncated": false,
+      "matched_listing_count": 29,
+      "comparison_shop_count": 25,
+      "other_shop_lowest_jpy": 12900,
+      "lowest_observed_jpy": 12900,
+      "cross_shop_advantage_percent": 0,
+      "cheaper_offers": [
+        {
+          "id": "yahoo:serekuto-takagise_a3122",
+          "title": "Apple AirPods Pro 3 アップル エアーポッズ エアーポッツ ノイズキャンセリング ライブ翻訳 心拍センサー 国内正規品 純正 新品 バラ売り A3122(充電ケース)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 12900,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3122.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:serekuto-takagise_a3064",
+          "title": "Apple AirPods Pro 3 アップル エアーポッズ エアーポッツ ノイズキャンセリング ライブ翻訳 心拍センサー 国内正規品 純正 新品 バラ売り A3064(左耳用)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 19800,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3064.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:serekuto-takagise_a3063",
+          "title": "Apple AirPods Pro 3 アップル エアーポッズ エアーポッツ ノイズキャンセリング ライブ翻訳 心拍センサー 国内正規品 純正 新品 バラ売り A3063(右耳用)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 21600,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3063.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:alljapan-online-shop_4549995635232-h",
+          "title": "【保証開始 未開封新品】Apple AirPods Pro 3 MFHP4J/A ワイヤレスイヤホン アクティブノイズキャンセリング 補聴機能 保証期間：2027年9月まで",
+          "shop_name": "販売一丁目",
+          "price_jpy": 36000,
+          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995635232-h.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:oyama_mfhp4ja",
+          "title": "Apple AirPods Pro3 MFHP4J/A ノイズキャンセリング対応ワイヤレスイヤホン",
+          "shop_name": "おやま質店ヤフーショップ",
+          "price_jpy": 36300,
+          "url": "https://store.shopping.yahoo.co.jp/oyama/mfhp4ja.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        }
+      ],
+      "own_confirmed": true,
+      "status": "cheaper_found",
+      "excluded": {
+        "risk_or_spec_conflict": 7
       }
     },
     "yahoo:jcka-mobile2_4549995635232": {
@@ -2540,11 +3047,11 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 37500,
-      "total_available": 35,
-      "returned": 35,
+      "total_available": 36,
+      "returned": 36,
       "truncated": false,
       "matched_listing_count": 29,
-      "comparison_shop_count": 26,
+      "comparison_shop_count": 25,
       "other_shop_lowest_jpy": 12900,
       "lowest_observed_jpy": 12900,
       "cross_shop_advantage_percent": 0,
@@ -2598,7 +3105,76 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 6
+        "risk_or_spec_conflict": 7
+      }
+    },
+    "yahoo:densidonya_4549995519921": {
+      "id": "yahoo:densidonya_4549995519921",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4549995519921"
+      ],
+      "candidate_price_jpy": 23650,
+      "total_available": 34,
+      "returned": 34,
+      "truncated": false,
+      "matched_listing_count": 29,
+      "comparison_shop_count": 28,
+      "other_shop_lowest_jpy": 12800,
+      "lowest_observed_jpy": 12800,
+      "cross_shop_advantage_percent": 0,
+      "cheaper_offers": [
+        {
+          "id": "yahoo:serekuto-takagise_a3059",
+          "title": "Apple AirPods 4 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3059(充電ケース)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 12800,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3059.html",
+          "jan_code": "4549995519921",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:serekuto-takagise_a3055",
+          "title": "Apple AirPods 4 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3055(右耳用)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 13800,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3055.html",
+          "jan_code": "4549995519921",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:rcmdin_uw-4549995519921",
+          "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
+          "shop_name": "リコメン堂インテリア館",
+          "price_jpy": 20999,
+          "url": "https://store.shopping.yahoo.co.jp/rcmdin/uw-4549995519921.html",
+          "jan_code": "4549995519921",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:oyama_mxp93ja",
+          "title": "Apple AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載 AirPods 4",
+          "shop_name": "おやま質店ヤフーショップ",
+          "price_jpy": 21450,
+          "url": "https://store.shopping.yahoo.co.jp/oyama/mxp93ja.html",
+          "jan_code": "4549995519921",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:outletplaza_40001059327",
+          "title": "【新品/取寄品】Apple AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A 完全ワイヤレスイヤホン アップル",
+          "shop_name": "秋葉原　アウトレットプラザ",
+          "price_jpy": 21867,
+          "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001059327.html",
+          "jan_code": "4549995519921",
+          "risk_flags": []
+        }
+      ],
+      "own_confirmed": true,
+      "status": "cheaper_found",
+      "excluded": {
+        "risk_or_spec_conflict": 5
       }
     },
     "yahoo:digitalisland_4902370553024": {
@@ -2609,8 +3185,66 @@
         "4902370553024"
       ],
       "candidate_price_jpy": 62220,
-      "status": "query_error",
-      "error": "INVALID_HIT"
+      "total_available": 65,
+      "returned": 50,
+      "truncated": true,
+      "matched_listing_count": 38,
+      "comparison_shop_count": 38,
+      "other_shop_lowest_jpy": 59838,
+      "lowest_observed_jpy": 59838,
+      "cross_shop_advantage_percent": 0,
+      "cheaper_offers": [
+        {
+          "id": "yahoo:sokuteikiya_4902370553024",
+          "title": "任天堂 Nintendo Switch2 日本語 国内専用 [ラッピング可] R-LOGI",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 59838,
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4902370553024.html",
+          "jan_code": "4902370553024",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:light-hikari_4902370553024",
+          "title": "【新品・在庫あり】Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA 本体 任天堂 スイッチ2 平日14時までのご注文で当日発送 全国送料無料（一部地域を除く）",
+          "shop_name": "らいぶshop",
+          "price_jpy": 59839,
+          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4902370553024.html",
+          "jan_code": "4902370553024",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:llhat_4902370553024",
+          "title": "【新品】Nintendo Switch 2(日本語・国内専用) 【任天堂】",
+          "shop_name": "エルエルハット",
+          "price_jpy": 59980,
+          "url": "https://store.shopping.yahoo.co.jp/llhat/4902370553024.html",
+          "jan_code": "4902370553024",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:joshin_4902370553024-54-73608",
+          "title": "任天堂 Nintendo Switch 2 本体 (日本語・国内専用) 返品種別B",
+          "shop_name": "Joshin web",
+          "price_jpy": 59980,
+          "url": "https://store.shopping.yahoo.co.jp/joshin/4902370553024-54-73608.html",
+          "jan_code": "4902370553024",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:hhshop_beeskb6ca",
+          "title": "Ｎｉｎｔｅｎｄｏ　Ｓｗｉｔｃｈ　２ 本体（日本語・国内版）",
+          "shop_name": "Holly&Hock",
+          "price_jpy": 59980,
+          "url": "https://store.shopping.yahoo.co.jp/hhshop/beeskb6ca.html",
+          "jan_code": "4902370553024",
+          "risk_flags": []
+        }
+      ],
+      "own_confirmed": true,
+      "status": "cheaper_found",
+      "excluded": {
+        "risk_or_spec_conflict": 12
+      }
     },
     "yahoo:joshin_4549980869505-24-46091": {
       "id": "yahoo:joshin_4549980869505-24-46091",
@@ -2620,6 +3254,17 @@
         "4549980869505"
       ],
       "candidate_price_jpy": 21979,
+      "status": "query_error",
+      "error": "INVALID_HIT"
+    },
+    "yahoo:sake-premoa_2980000205811": {
+      "id": "yahoo:sake-premoa_2980000205811",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4550556135856"
+      ],
+      "candidate_price_jpy": 20980,
       "status": "query_error",
       "error": "INVALID_HIT"
     },
@@ -2644,17 +3289,6 @@
       "status": "confirmed_advantage",
       "excluded": {}
     },
-    "yahoo:sake-premoa_2980000205811": {
-      "id": "yahoo:sake-premoa_2980000205811",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4550556135856"
-      ],
-      "candidate_price_jpy": 20980,
-      "status": "query_error",
-      "error": "INVALID_HIT"
-    },
     "yahoo:light-hikari_4902370555257": {
       "id": "yahoo:light-hikari_4902370555257",
       "query_type": "jan",
@@ -2662,79 +3296,19 @@
         "jan",
         "4902370555257"
       ],
-      "candidate_price_jpy": 63939,
-      "total_available": 23,
-      "returned": 23,
+      "candidate_price_jpy": 63935,
+      "total_available": 24,
+      "returned": 24,
       "truncated": false,
-      "matched_listing_count": 23,
-      "comparison_shop_count": 23,
-      "other_shop_lowest_jpy": 63940,
-      "lowest_observed_jpy": 63939,
+      "matched_listing_count": 24,
+      "comparison_shop_count": 24,
+      "other_shop_lowest_jpy": 63936,
+      "lowest_observed_jpy": 63935,
       "cross_shop_advantage_percent": 0.0,
       "cheaper_offers": [],
       "own_confirmed": true,
       "status": "insufficient_advantage",
       "excluded": {}
-    },
-    "yahoo:densidonya_4549995725049": {
-      "id": "yahoo:densidonya_4549995725049",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4549995725049"
-      ],
-      "candidate_price_jpy": 21990,
-      "total_available": 27,
-      "returned": 27,
-      "truncated": false,
-      "matched_listing_count": 21,
-      "comparison_shop_count": 20,
-      "other_shop_lowest_jpy": 12800,
-      "lowest_observed_jpy": 12800,
-      "cross_shop_advantage_percent": 0,
-      "cheaper_offers": [
-        {
-          "id": "yahoo:serekuto-takagise_a3530",
-          "title": "Apple AirPods 5 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3530(充電ケース)",
-          "shop_name": "セレクト高木瀬",
-          "price_jpy": 12800,
-          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3530.html",
-          "jan_code": "4549995725049",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:serekuto-takagise_a3532",
-          "title": "Apple AirPods 5 (アクティブノイズ キャンセリング搭載) アップル エアーポッズ エアーポッツ 国内正規品 純正 新品 バラ売り A3532(左耳用)",
-          "shop_name": "セレクト高木瀬",
-          "price_jpy": 13800,
-          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3532.html",
-          "jan_code": "4549995725049",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sokuteikiya_4549995725049",
-          "title": "Apple AirPods 5 ノイズキャンセリング ワイヤレス イヤホン MKFW4J/A[ラッピング可]",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 21986,
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995725049.html",
-          "jan_code": "4549995725049",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:light-hikari_4549995725049",
-          "title": "AirPods 第5世代 MKFW4J/A　未開封・購入前に商品情報欄をご覧ください。",
-          "shop_name": "らいぶshop",
-          "price_jpy": 21987,
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995725049.html",
-          "jan_code": "4549995725049",
-          "risk_flags": []
-        }
-      ],
-      "own_confirmed": true,
-      "status": "cheaper_found",
-      "excluded": {
-        "risk_or_spec_conflict": 6
-      }
     },
     "yahoo:yamada-denki_1594419018": {
       "id": "yahoo:yamada-denki_1594419018",
@@ -2749,34 +3323,25 @@
       "truncated": false,
       "matched_listing_count": 11,
       "comparison_shop_count": 11,
-      "other_shop_lowest_jpy": 29450,
-      "lowest_observed_jpy": 29450,
+      "other_shop_lowest_jpy": 29239,
+      "lowest_observed_jpy": 29239,
       "cross_shop_advantage_percent": 0,
       "cheaper_offers": [
-        {
-          "id": "yahoo:d-rise2_p000000914806",
-          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
-          "shop_name": "ディーライズ2号",
-          "price_jpy": 29450,
-          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000914806.html",
-          "jan_code": "4969929261113",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise_p000000914806",
-          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
-          "shop_name": "ディーライズ",
-          "price_jpy": 30150,
-          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000914806.html",
-          "jan_code": "4969929261113",
-          "risk_flags": []
-        },
         {
           "id": "yahoo:densidonya_4969929261113",
           "title": "【ラッピング可】【即日発送】【新品】Bose ボーズ 完全ワイヤレスイヤホン Quietcomfort Ultra Earbuds 第2世代 ブラック",
           "shop_name": "電子問屋",
-          "price_jpy": 30700,
+          "price_jpy": 29239,
           "url": "https://store.shopping.yahoo.co.jp/densidonya/4969929261113.html",
+          "jan_code": "4969929261113",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise2_p000000914806",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 29240,
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000914806.html",
           "jan_code": "4969929261113",
           "risk_flags": []
         },
@@ -2784,8 +3349,17 @@
           "id": "yahoo:a-denki_78552",
           "title": "ボーズ ヘッドホン・イヤホン QuietComfort Ultra Earbuds 第2世代 ブラック ブラック 2nd ヘッドフォン イヤフォン",
           "shop_name": "インボイス対応 アサヒデンキヤフー店",
-          "price_jpy": 30769,
+          "price_jpy": 29670,
           "url": "https://store.shopping.yahoo.co.jp/a-denki/78552.html",
+          "jan_code": "4969929261113",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p000000914806",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [Black]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_name": "ディーライズ",
+          "price_jpy": 29940,
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000914806.html",
           "jan_code": "4969929261113",
           "risk_flags": []
         },
@@ -2802,6 +3376,57 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {}
+    },
+    "yahoo:yamada-denki_1594420014": {
+      "id": "yahoo:yamada-denki_1594420014",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4969929261120"
+      ],
+      "candidate_price_jpy": 33660,
+      "total_available": 9,
+      "returned": 9,
+      "truncated": false,
+      "matched_listing_count": 9,
+      "comparison_shop_count": 9,
+      "other_shop_lowest_jpy": 31400,
+      "lowest_observed_jpy": 31400,
+      "cross_shop_advantage_percent": 0,
+      "cheaper_offers": [
+        {
+          "id": "yahoo:d-rise2_p000000914808",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [White Smoke]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 31400,
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000914808.html",
+          "jan_code": "4969929261120",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p000000914808",
+          "title": "★ボーズ / Bose QuietComfort Ultra Earbuds 第2世代 [White Smoke]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_name": "ディーライズ",
+          "price_jpy": 32160,
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000914808.html",
+          "jan_code": "4969929261120",
+          "risk_flags": []
+        }
+      ],
+      "own_confirmed": true,
+      "status": "cheaper_found",
+      "excluded": {}
+    },
+    "yahoo:y-kojima_4904710450154": {
+      "id": "yahoo:y-kojima_4904710450154",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4904710450154"
+      ],
+      "candidate_price_jpy": 7050,
+      "status": "query_error",
+      "error": "INVALID_HIT"
     },
     "yahoo:jnh_mc8013p3p-b": {
       "id": "yahoo:jnh_mc8013p3p-b",
