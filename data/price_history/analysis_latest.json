@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:52:31+00:00",
+  "generated_at": "2026-12-18T22:03:11+00:00",
   "count": 235,
   "items": [
     {
@@ -30,7 +30,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 2990
     },
@@ -62,7 +62,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 1390
     },
@@ -94,41 +94,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 7990
-    },
-    {
-      "id": "yahoo:ankerdirect_a121e",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 1990,
-        "low_jpy": null,
-        "estimated_average_jpy": 2487.15,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 1990,
-        "low_jpy": null,
-        "estimated_average_jpy": 2349.29,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 1990,
-      "historical_high_jpy": 2990,
-      "price_change_points": 4,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T05:28:56+00:00",
-      "current_price_jpy": 1990
     },
     {
       "id": "yahoo:ankerdirect_a8060",
@@ -158,9 +126,41 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 1090
+    },
+    {
+      "id": "yahoo:ankerdirect_a121e",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 1990,
+        "low_jpy": null,
+        "estimated_average_jpy": 2487.15,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 1990,
+        "low_jpy": null,
+        "estimated_average_jpy": 2349.29,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 1990,
+      "historical_high_jpy": 2990,
+      "price_change_points": 4,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T05:28:56+00:00",
+      "current_price_jpy": 1990
     },
     {
       "id": "yahoo:ankerdirect_a1653",
@@ -190,7 +190,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-29T20:35:47+00:00",
       "current_price_jpy": 3990
     },
@@ -222,41 +222,9 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 5390
-    },
-    {
-      "id": "yahoo:ankerdirect_a1637",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 6490,
-        "low_jpy": null,
-        "estimated_average_jpy": 7316.06,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 6490,
-        "low_jpy": null,
-        "estimated_average_jpy": 7087.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 6490,
-      "historical_high_jpy": 8990,
-      "price_change_points": 3,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T22:08:52+00:00",
-      "current_price_jpy": 6490
     },
     {
       "id": "yahoo:ankerdirect_t8404",
@@ -286,9 +254,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-28T07:54:33+00:00",
       "current_price_jpy": 9990
+    },
+    {
+      "id": "yahoo:ankerdirect_a1637",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 6490,
+        "low_jpy": null,
+        "estimated_average_jpy": 7316.06,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 6490,
+        "low_jpy": null,
+        "estimated_average_jpy": 7087.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 6490,
+      "historical_high_jpy": 8990,
+      "price_change_points": 3,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T22:08:52+00:00",
+      "current_price_jpy": 6490
     },
     {
       "id": "yahoo:ankerdirect_a2738",
@@ -318,7 +318,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 2990
     },
@@ -350,7 +350,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 6190
     },
@@ -382,7 +382,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 6390
     },
@@ -414,41 +414,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-24T14:02:38+00:00",
       "current_price_jpy": 16990
-    },
-    {
-      "id": "yahoo:ankerdirect_a121c",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 4490,
-        "low_jpy": null,
-        "estimated_average_jpy": 5150.85,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 4490,
-        "low_jpy": null,
-        "estimated_average_jpy": 4967.6,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 4490,
-      "historical_high_jpy": 6490,
-      "price_change_points": 3,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T22:08:52+00:00",
-      "current_price_jpy": 4490
     },
     {
       "id": "yahoo:ankerdirect_a1695",
@@ -478,12 +446,12 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 11990
     },
     {
-      "id": "yahoo:ankerdirect_a1689-1",
+      "id": "yahoo:ankerdirect_a121c",
       "history_7d": {
         "window_days": 7,
         "covered_hours": 22.0,
@@ -491,7 +459,7 @@
         "complete": false,
         "observed_low_jpy": 4490,
         "low_jpy": null,
-        "estimated_average_jpy": 4985.64,
+        "estimated_average_jpy": 5150.85,
         "average_jpy": null
       },
       "history_30d": {
@@ -501,16 +469,16 @@
         "complete": false,
         "observed_low_jpy": 4490,
         "low_jpy": null,
-        "estimated_average_jpy": 4986.85,
+        "estimated_average_jpy": 4967.6,
         "average_jpy": null
       },
       "historical_low_jpy": 4490,
-      "historical_high_jpy": 5990,
+      "historical_high_jpy": 6490,
       "price_change_points": 3,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 4490
     },
@@ -542,9 +510,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 3190
+    },
+    {
+      "id": "yahoo:ankerdirect_a1689-1",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 4490,
+        "low_jpy": null,
+        "estimated_average_jpy": 4985.64,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 4490,
+        "low_jpy": null,
+        "estimated_average_jpy": 4986.85,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 4490,
+      "historical_high_jpy": 5990,
+      "price_change_points": 3,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T22:08:52+00:00",
+      "current_price_jpy": 4490
     },
     {
       "id": "yahoo:ankerdirect_a1664",
@@ -574,7 +574,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 7090
     },
@@ -606,7 +606,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 1290
     },
@@ -638,41 +638,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 14990
-    },
-    {
-      "id": "yahoo:densidonya_4549995725049",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
-        "complete": false,
-        "observed_low_jpy": 22100,
-        "low_jpy": null,
-        "estimated_average_jpy": null,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 8.44,
-        "coverage_percent": 1.17,
-        "complete": false,
-        "observed_low_jpy": 21990,
-        "low_jpy": null,
-        "estimated_average_jpy": 22750.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 21990,
-      "historical_high_jpy": 22750,
-      "price_change_points": 8,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T13:13:31+00:00",
-      "current_price_jpy": 22650
     },
     {
       "id": "yahoo:densidonya_4549995519860",
@@ -702,7 +670,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 19670
     },
@@ -734,7 +702,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-14T14:15:52+00:00",
       "current_price_jpy": 36460
     },
@@ -766,7 +734,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 40980
     },
@@ -798,7 +766,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 21980
     },
@@ -830,7 +798,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 26099
     },
@@ -862,41 +830,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 24980
-    },
-    {
-      "id": "yahoo:akibasoko_4549995725049",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 7.27,
-        "coverage_percent": 4.33,
-        "complete": false,
-        "observed_low_jpy": 22240,
-        "low_jpy": null,
-        "estimated_average_jpy": 23080.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 7.27,
-        "coverage_percent": 1.01,
-        "complete": false,
-        "observed_low_jpy": 21790,
-        "low_jpy": null,
-        "estimated_average_jpy": 23080.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 21790,
-      "historical_high_jpy": 23080,
-      "price_change_points": 4,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T05:57:27+00:00",
-      "current_price_jpy": 23080
     },
     {
       "id": "yahoo:akibasoko_4549995519860",
@@ -926,7 +862,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-09T11:32:02+00:00",
       "current_price_jpy": 19970
     },
@@ -958,41 +894,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T18:35:49+00:00",
       "current_price_jpy": 440
-    },
-    {
-      "id": "yahoo:alljapan-online-shop_4549995635232",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 35925,
-        "low_jpy": null,
-        "estimated_average_jpy": 35940.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 35925,
-        "low_jpy": null,
-        "estimated_average_jpy": 35940.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 35925,
-      "historical_high_jpy": 37620,
-      "price_change_points": 3,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T12:52:31+00:00",
-      "current_price_jpy": 35925
     },
     {
       "id": "yahoo:akibasoko_4549995635232",
@@ -1022,20 +926,20 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 35910
     },
     {
-      "id": "yahoo:onemorething_4549995725049",
+      "id": "yahoo:alljapan-online-shop_4549995635232",
       "history_7d": {
         "window_days": 7,
         "covered_hours": 22.0,
         "coverage_percent": 13.09,
         "complete": false,
-        "observed_low_jpy": 24980,
+        "observed_low_jpy": 35925,
         "low_jpy": null,
-        "estimated_average_jpy": 25310.42,
+        "estimated_average_jpy": 35940.0,
         "average_jpy": null
       },
       "history_30d": {
@@ -1043,116 +947,20 @@
         "covered_hours": 22.0,
         "coverage_percent": 3.05,
         "complete": false,
-        "observed_low_jpy": 24980,
+        "observed_low_jpy": 35925,
         "low_jpy": null,
-        "estimated_average_jpy": 25310.42,
+        "estimated_average_jpy": 35940.0,
         "average_jpy": null
       },
-      "historical_low_jpy": 24980,
-      "historical_high_jpy": 25980,
-      "price_change_points": 6,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T13:13:31+00:00",
-      "current_price_jpy": 24980
-    },
-    {
-      "id": "yahoo:jcka-mobile2_4549995635232",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 35630,
-        "low_jpy": null,
-        "estimated_average_jpy": 36247.89,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 35630,
-        "low_jpy": null,
-        "estimated_average_jpy": 36247.89,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 35630,
-      "historical_high_jpy": 37800,
+      "historical_low_jpy": 35925,
+      "historical_high_jpy": 37620,
       "price_change_points": 3,
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T22:08:52+00:00",
-      "current_price_jpy": 35630
-    },
-    {
-      "id": "yahoo:light-hikari_4549995519860",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
-        "complete": false,
-        "observed_low_jpy": 18456,
-        "low_jpy": null,
-        "estimated_average_jpy": null,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
-        "complete": false,
-        "observed_low_jpy": 18456,
-        "low_jpy": null,
-        "estimated_average_jpy": null,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 18456,
-      "historical_high_jpy": 18480,
-      "price_change_points": 4,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-16T08:37:55+00:00",
-      "current_price_jpy": 18456
-    },
-    {
-      "id": "yahoo:densidonya_4549995725025",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
-        "complete": false,
-        "observed_low_jpy": 25750,
-        "low_jpy": null,
-        "estimated_average_jpy": null,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
-        "complete": false,
-        "observed_low_jpy": 25750,
-        "low_jpy": null,
-        "estimated_average_jpy": null,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 25750,
-      "historical_high_jpy": 26740,
-      "price_change_points": 4,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T13:13:31+00:00",
-      "current_price_jpy": 26740
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T12:52:31+00:00",
+      "current_price_jpy": 35925
     },
     {
       "id": "yahoo:try3_4549995635232",
@@ -1182,41 +990,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 41709
-    },
-    {
-      "id": "yahoo:soalso_airpods-pro-3",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 14.73,
-        "coverage_percent": 8.77,
-        "complete": false,
-        "observed_low_jpy": 38800,
-        "low_jpy": null,
-        "estimated_average_jpy": 38800.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 23.17,
-        "coverage_percent": 3.22,
-        "complete": false,
-        "observed_low_jpy": 37800,
-        "low_jpy": null,
-        "estimated_average_jpy": 38800.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 37800,
-      "historical_high_jpy": 38800,
-      "price_change_points": 2,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-24T09:58:26+00:00",
-      "current_price_jpy": 38800
     },
     {
       "id": "yahoo:onemorething_4549995725025",
@@ -1246,9 +1022,137 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 30000
+    },
+    {
+      "id": "yahoo:jcka-mobile2_4549995635232",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 35630,
+        "low_jpy": null,
+        "estimated_average_jpy": 36247.89,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
+        "complete": false,
+        "observed_low_jpy": 35630,
+        "low_jpy": null,
+        "estimated_average_jpy": 36247.89,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 35630,
+      "historical_high_jpy": 37800,
+      "price_change_points": 3,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T22:08:52+00:00",
+      "current_price_jpy": 35630
+    },
+    {
+      "id": "yahoo:onemorething_4549995725049",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 24980,
+        "low_jpy": null,
+        "estimated_average_jpy": 25310.42,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
+        "complete": false,
+        "observed_low_jpy": 24980,
+        "low_jpy": null,
+        "estimated_average_jpy": 25310.42,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 24980,
+      "historical_high_jpy": 25980,
+      "price_change_points": 6,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T13:13:31+00:00",
+      "current_price_jpy": 24980
+    },
+    {
+      "id": "yahoo:densidonya_4549995725025",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 25750,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 25750,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 25750,
+      "historical_high_jpy": 26740,
+      "price_change_points": 4,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T13:13:31+00:00",
+      "current_price_jpy": 26740
+    },
+    {
+      "id": "yahoo:soalso_airpods-pro-3",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 14.73,
+        "coverage_percent": 8.77,
+        "complete": false,
+        "observed_low_jpy": 38800,
+        "low_jpy": null,
+        "estimated_average_jpy": 38800.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 23.17,
+        "coverage_percent": 3.22,
+        "complete": false,
+        "observed_low_jpy": 37800,
+        "low_jpy": null,
+        "estimated_average_jpy": 38800.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 37800,
+      "historical_high_jpy": 38800,
+      "price_change_points": 2,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-24T09:58:26+00:00",
+      "current_price_jpy": 38800
     },
     {
       "id": "yahoo:densidonya_4549995519921",
@@ -1278,9 +1182,105 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 22100
+    },
+    {
+      "id": "yahoo:akibasoko_4549995725025",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 25850,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 25320,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 25320,
+      "historical_high_jpy": 26280,
+      "price_change_points": 5,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-16T08:37:55+00:00",
+      "current_price_jpy": 26280
+    },
+    {
+      "id": "yahoo:digitalisland_4549995635232",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 7.33,
+        "coverage_percent": 4.37,
+        "complete": false,
+        "observed_low_jpy": 35800,
+        "low_jpy": null,
+        "estimated_average_jpy": 35800.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 8.29,
+        "coverage_percent": 1.15,
+        "complete": false,
+        "observed_low_jpy": 35800,
+        "low_jpy": null,
+        "estimated_average_jpy": 36147.22,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 35800,
+      "historical_high_jpy": 38800,
+      "price_change_points": 2,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-15T13:59:55+00:00",
+      "current_price_jpy": 35800
+    },
+    {
+      "id": "yahoo:kaikyou_4549995635232",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 35624,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 0.05,
+        "coverage_percent": 0.01,
+        "complete": false,
+        "observed_low_jpy": 35624,
+        "low_jpy": null,
+        "estimated_average_jpy": 37900.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 35624,
+      "historical_high_jpy": 37900,
+      "price_change_points": 3,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T22:03:11+00:00",
+      "current_price_jpy": 35624
     },
     {
       "id": "yahoo:belando_cdb-va01",
@@ -1310,7 +1310,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 1699
     },
@@ -1342,41 +1342,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 2180
-    },
-    {
-      "id": "yahoo:kousyoustore_cdb00p60",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 2480,
-        "low_jpy": null,
-        "estimated_average_jpy": 2645.21,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 2480,
-        "low_jpy": null,
-        "estimated_average_jpy": 2599.4,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 2480,
-      "historical_high_jpy": 2980,
-      "price_change_points": 3,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T22:08:52+00:00",
-      "current_price_jpy": 2480
     },
     {
       "id": "yahoo:arakawa5656_fiprinktjdall",
@@ -1406,20 +1374,20 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 1399
     },
     {
-      "id": "yahoo:meipy-store_q",
+      "id": "yahoo:kousyoustore_cdb00p60",
       "history_7d": {
         "window_days": 7,
         "covered_hours": 22.0,
         "coverage_percent": 13.09,
         "complete": false,
-        "observed_low_jpy": 999,
+        "observed_low_jpy": 2480,
         "low_jpy": null,
-        "estimated_average_jpy": 999.0,
+        "estimated_average_jpy": 2645.21,
         "average_jpy": null
       },
       "history_30d": {
@@ -1427,20 +1395,20 @@
         "covered_hours": 30.43,
         "coverage_percent": 4.23,
         "complete": false,
-        "observed_low_jpy": 999,
+        "observed_low_jpy": 2480,
         "low_jpy": null,
-        "estimated_average_jpy": 1040.87,
+        "estimated_average_jpy": 2599.4,
         "average_jpy": null
       },
-      "historical_low_jpy": 999,
-      "historical_high_jpy": 1150,
-      "price_change_points": 2,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-04T07:58:15+00:00",
-      "current_price_jpy": 999
+      "historical_low_jpy": 2480,
+      "historical_high_jpy": 2980,
+      "price_change_points": 3,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T22:08:52+00:00",
+      "current_price_jpy": 2480
     },
     {
       "id": "yahoo:sofar-shop_008-cdb-005-c1",
@@ -1470,8 +1438,40 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
+      "current_price_jpy": 999
+    },
+    {
+      "id": "yahoo:meipy-store_q",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 999,
+        "low_jpy": null,
+        "estimated_average_jpy": 999.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 999,
+        "low_jpy": null,
+        "estimated_average_jpy": 1040.87,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 999,
+      "historical_high_jpy": 1150,
+      "price_change_points": 2,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-04T07:58:15+00:00",
       "current_price_jpy": 999
     },
     {
@@ -1502,7 +1502,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-03T07:32:13+00:00",
       "current_price_jpy": 1096
     },
@@ -1534,7 +1534,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 1450
     },
@@ -1566,7 +1566,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 2580
     },
@@ -1598,7 +1598,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 1150
     },
@@ -1630,41 +1630,9 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 9480
-    },
-    {
-      "id": "yahoo:tk-factory07_6791051595686110976",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 2180,
-        "low_jpy": null,
-        "estimated_average_jpy": 2180.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 2180,
-        "low_jpy": null,
-        "estimated_average_jpy": 2180.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 2180,
-      "historical_high_jpy": 2180,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 2180
     },
     {
       "id": "yahoo:extendstore_k13",
@@ -1694,41 +1662,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 1580
-    },
-    {
-      "id": "yahoo:aum-shop_008-cdb-006",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 999,
-        "low_jpy": null,
-        "estimated_average_jpy": 999.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 399,
-        "low_jpy": null,
-        "estimated_average_jpy": 999.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 399,
-      "historical_high_jpy": 2999,
-      "price_change_points": 5,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-14T14:15:52+00:00",
-      "current_price_jpy": 999
     },
     {
       "id": "yahoo:onetoothshop_6349all",
@@ -1758,9 +1694,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-24T14:02:38+00:00",
       "current_price_jpy": 3080
+    },
+    {
+      "id": "yahoo:tk-factory07_6791051595686110976",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 2180,
+        "low_jpy": null,
+        "estimated_average_jpy": 2180.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
+        "complete": false,
+        "observed_low_jpy": 2180,
+        "low_jpy": null,
+        "estimated_average_jpy": 2180.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 2180,
+      "historical_high_jpy": 2180,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 2180
     },
     {
       "id": "yahoo:case-by-case1_3017",
@@ -1790,9 +1758,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 1760
+    },
+    {
+      "id": "yahoo:aum-shop_008-cdb-006",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 999,
+        "low_jpy": null,
+        "estimated_average_jpy": 999.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
+        "complete": false,
+        "observed_low_jpy": 399,
+        "low_jpy": null,
+        "estimated_average_jpy": 999.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 399,
+      "historical_high_jpy": 2999,
+      "price_change_points": 5,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-14T14:15:52+00:00",
+      "current_price_jpy": 999
     },
     {
       "id": "yahoo:pai-kea_zy100",
@@ -1822,7 +1822,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 3480
     },
@@ -1854,7 +1854,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 3280
     },
@@ -1886,7 +1886,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 1480
     },
@@ -1918,41 +1918,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 1970
-    },
-    {
-      "id": "yahoo:case-by-case1_6000",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 2360,
-        "low_jpy": null,
-        "estimated_average_jpy": 2360.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 2360,
-        "low_jpy": null,
-        "estimated_average_jpy": 2360.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 2360,
-      "historical_high_jpy": 2360,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 2360
     },
     {
       "id": "yahoo:jblstore_wave-beam2",
@@ -1982,9 +1950,41 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 4400
+    },
+    {
+      "id": "yahoo:case-by-case1_6000",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 2360,
+        "low_jpy": null,
+        "estimated_average_jpy": 2360.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 2360,
+        "low_jpy": null,
+        "estimated_average_jpy": 2360.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 2360,
+      "historical_high_jpy": 2360,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 2360
     },
     {
       "id": "yahoo:seinan_r5",
@@ -2014,7 +2014,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 999
     },
@@ -2046,41 +2046,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 1199
-    },
-    {
-      "id": "yahoo:extendstore_t8",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 2380,
-        "low_jpy": null,
-        "estimated_average_jpy": 2380.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 2280,
-        "low_jpy": null,
-        "estimated_average_jpy": 2380.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 2280,
-      "historical_high_jpy": 2380,
-      "price_change_points": 3,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-06T20:36:15+00:00",
-      "current_price_jpy": 2380
     },
     {
       "id": "yahoo:yamada-denki_1593567017",
@@ -2110,9 +2078,41 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 7880
+    },
+    {
+      "id": "yahoo:extendstore_t8",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 2380,
+        "low_jpy": null,
+        "estimated_average_jpy": 2380.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 2280,
+        "low_jpy": null,
+        "estimated_average_jpy": 2380.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 2280,
+      "historical_high_jpy": 2380,
+      "price_change_points": 3,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-06T20:36:15+00:00",
+      "current_price_jpy": 2380
     },
     {
       "id": "yahoo:alicemall_5dank5010",
@@ -2142,7 +2142,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-13T04:32:27+00:00",
       "current_price_jpy": 11660
     },
@@ -2174,41 +2174,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 899
-    },
-    {
-      "id": "yahoo:ksdenki_4549980797297",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 32670,
-        "low_jpy": null,
-        "estimated_average_jpy": 32670.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 32670,
-        "low_jpy": null,
-        "estimated_average_jpy": 32670.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 32670,
-      "historical_high_jpy": 34572,
-      "price_change_points": 2,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-04T07:58:15+00:00",
-      "current_price_jpy": 32670
     },
     {
       "id": "yahoo:yamada-denki_1594420014",
@@ -2238,9 +2206,41 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 33660
+    },
+    {
+      "id": "yahoo:ksdenki_4549980797297",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 32670,
+        "low_jpy": null,
+        "estimated_average_jpy": 32670.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
+        "complete": false,
+        "observed_low_jpy": 32670,
+        "low_jpy": null,
+        "estimated_average_jpy": 32670.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 32670,
+      "historical_high_jpy": 34572,
+      "price_change_points": 2,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-04T07:58:15+00:00",
+      "current_price_jpy": 32670
     },
     {
       "id": "yahoo:yamada-denki_1594419018",
@@ -2270,7 +2270,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 33660
     },
@@ -2302,7 +2302,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-29T20:35:47+00:00",
       "current_price_jpy": 9990
     },
@@ -2334,7 +2334,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-04T07:58:15+00:00",
       "current_price_jpy": 32670
     },
@@ -2366,7 +2366,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 34427
     },
@@ -2398,7 +2398,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 17600
     },
@@ -2430,7 +2430,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 19800
     },
@@ -2462,7 +2462,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-04T07:58:15+00:00",
       "current_price_jpy": 15280
     },
@@ -2494,7 +2494,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 19800
     },
@@ -2526,41 +2526,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 32988
-    },
-    {
-      "id": "yahoo:jnh_mc8013p3p-b",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 23581,
-        "low_jpy": null,
-        "estimated_average_jpy": 23581.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 22981,
-        "low_jpy": null,
-        "estimated_average_jpy": 23693.86,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 22981,
-      "historical_high_jpy": 23988,
-      "price_change_points": 6,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-10T22:53:07+00:00",
-      "current_price_jpy": 23581
     },
     {
       "id": "yahoo:jnh_sa8013ssde10-1t-g25",
@@ -2590,9 +2558,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-16T08:37:55+00:00",
       "current_price_jpy": 22980
+    },
+    {
+      "id": "yahoo:jnh_mc8013p3p-b",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 23581,
+        "low_jpy": null,
+        "estimated_average_jpy": 23581.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 22981,
+        "low_jpy": null,
+        "estimated_average_jpy": 23693.86,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 22981,
+      "historical_high_jpy": 23988,
+      "price_change_points": 6,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-10T22:53:07+00:00",
+      "current_price_jpy": 23581
     },
     {
       "id": "yahoo:jnh_sa8013ssde61-1t",
@@ -2622,7 +2622,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 33588
     },
@@ -2654,7 +2654,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-24T09:58:26+00:00",
       "current_price_jpy": 40391
     },
@@ -2686,7 +2686,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-28T20:10:04+00:00",
       "current_price_jpy": 21780
     },
@@ -2718,7 +2718,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 3580
     },
@@ -2750,7 +2750,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 32988
     },
@@ -2782,7 +2782,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-14T14:15:52+00:00",
       "current_price_jpy": 15288
     },
@@ -2814,20 +2814,20 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-01T02:16:21+00:00",
       "current_price_jpy": 22800
     },
     {
-      "id": "yahoo:sanreishop_7013-00036a343206",
+      "id": "yahoo:yamada-denki_7156443019",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 7.39,
-        "coverage_percent": 4.4,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
         "complete": false,
-        "observed_low_jpy": 42980,
+        "observed_low_jpy": 21780,
         "low_jpy": null,
-        "estimated_average_jpy": 42980.0,
+        "estimated_average_jpy": null,
         "average_jpy": null
       },
       "history_30d": {
@@ -2835,52 +2835,20 @@
         "covered_hours": 7.39,
         "coverage_percent": 1.03,
         "complete": false,
-        "observed_low_jpy": 42980,
+        "observed_low_jpy": 21780,
         "low_jpy": null,
-        "estimated_average_jpy": 42980.0,
+        "estimated_average_jpy": 21780.0,
         "average_jpy": null
       },
-      "historical_low_jpy": 42980,
-      "historical_high_jpy": 42980,
+      "historical_low_jpy": 21780,
+      "historical_high_jpy": 21780,
       "price_change_points": 1,
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T05:28:56+00:00",
-      "current_price_jpy": 42980
-    },
-    {
-      "id": "yahoo:fastonline_se-ps0512g2lo1bg",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 9980,
-        "low_jpy": null,
-        "estimated_average_jpy": 13717.69,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 9980,
-        "low_jpy": null,
-        "estimated_average_jpy": 13717.69,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 9980,
-      "historical_high_jpy": 14800,
-      "price_change_points": 4,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T05:28:56+00:00",
-      "current_price_jpy": 11580
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 21780
     },
     {
       "id": "yahoo:tgc-st_s1974",
@@ -2910,41 +2878,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-24T09:58:26+00:00",
       "current_price_jpy": 3515
     },
     {
-      "id": "yahoo:spd-shop_mcssd1t-p3p",
+      "id": "yahoo:sanreishop_7013-00036a343206",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
+        "covered_hours": 7.39,
+        "coverage_percent": 4.4,
         "complete": false,
-        "observed_low_jpy": 23580,
+        "observed_low_jpy": 42980,
         "low_jpy": null,
-        "estimated_average_jpy": 23580.0,
+        "estimated_average_jpy": 42980.0,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
+        "covered_hours": 7.39,
+        "coverage_percent": 1.03,
         "complete": false,
-        "observed_low_jpy": 23580,
+        "observed_low_jpy": 42980,
         "low_jpy": null,
-        "estimated_average_jpy": 23580.0,
+        "estimated_average_jpy": 42980.0,
         "average_jpy": null
       },
-      "historical_low_jpy": 23580,
-      "historical_high_jpy": 23580,
+      "historical_low_jpy": 42980,
+      "historical_high_jpy": 42980,
       "price_change_points": 1,
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 23580
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T05:28:56+00:00",
+      "current_price_jpy": 42980
     },
     {
       "id": "yahoo:onigirisyouten_yhs-4981254057858-set001",
@@ -2974,9 +2942,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 27350
+    },
+    {
+      "id": "yahoo:spd-shop_mcssd1t-p3p",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 23580,
+        "low_jpy": null,
+        "estimated_average_jpy": 23580.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 23580,
+        "low_jpy": null,
+        "estimated_average_jpy": 23580.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 23580,
+      "historical_high_jpy": 23580,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 23580
     },
     {
       "id": "yahoo:fastonline_se-ps002t2lel1gn",
@@ -3006,41 +3006,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-11T15:13:35+00:00",
       "current_price_jpy": 39800
     },
     {
-      "id": "yahoo:senrakuen_hr-kimcunsung-128",
+      "id": "yahoo:fastonline_se-ps0512g2lo1bg",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
         "complete": false,
-        "observed_low_jpy": 3200,
+        "observed_low_jpy": 9980,
         "low_jpy": null,
-        "estimated_average_jpy": null,
+        "estimated_average_jpy": 13717.69,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
         "complete": false,
-        "observed_low_jpy": 3200,
+        "observed_low_jpy": 9980,
         "low_jpy": null,
-        "estimated_average_jpy": null,
+        "estimated_average_jpy": 13717.69,
         "average_jpy": null
       },
-      "historical_low_jpy": 3200,
-      "historical_high_jpy": 3200,
-      "price_change_points": 1,
+      "historical_low_jpy": 9980,
+      "historical_high_jpy": 14800,
+      "price_change_points": 4,
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-08T18:35:49+00:00",
-      "current_price_jpy": 3200
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T05:28:56+00:00",
+      "current_price_jpy": 11580
     },
     {
       "id": "yahoo:joshin_4902370553321-54-73632",
@@ -3070,7 +3070,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-06T20:36:15+00:00",
       "current_price_jpy": 8110
     },
@@ -3102,7 +3102,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 62380
     },
@@ -3134,7 +3134,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 65999
     },
@@ -3166,7 +3166,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-04T20:54:37+00:00",
       "current_price_jpy": 6170
     },
@@ -3198,7 +3198,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T19:44:24+00:00",
       "current_price_jpy": 7670
     },
@@ -3230,7 +3230,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 60128
     },
@@ -3262,41 +3262,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 65999
-    },
-    {
-      "id": "yahoo:champnet758_4902370554892",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 6000,
-        "low_jpy": null,
-        "estimated_average_jpy": 6000.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 6000,
-        "low_jpy": null,
-        "estimated_average_jpy": 6000.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 6000,
-      "historical_high_jpy": 6000,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-13T04:32:27+00:00",
-      "current_price_jpy": 6000
     },
     {
       "id": "yahoo:noahshoping_4902370545319",
@@ -3326,7 +3294,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-13T04:32:27+00:00",
       "current_price_jpy": 5250
     },
@@ -3358,7 +3326,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 60158
     },
@@ -3390,73 +3358,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-15T13:59:55+00:00",
       "current_price_jpy": 62500
-    },
-    {
-      "id": "yahoo:digitalisland_4902370553024",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 62578,
-        "low_jpy": null,
-        "estimated_average_jpy": 63198.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 62220,
-        "low_jpy": null,
-        "estimated_average_jpy": 63003.89,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 62220,
-      "historical_high_jpy": 63198,
-      "price_change_points": 4,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-14T14:15:52+00:00",
-      "current_price_jpy": 63198
-    },
-    {
-      "id": "yahoo:comgstore_1291-4902370548495",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 7.39,
-        "coverage_percent": 4.4,
-        "complete": false,
-        "observed_low_jpy": 48980,
-        "low_jpy": null,
-        "estimated_average_jpy": 48980.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 7.39,
-        "coverage_percent": 1.03,
-        "complete": false,
-        "observed_low_jpy": 48980,
-        "low_jpy": null,
-        "estimated_average_jpy": 48980.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 48980,
-      "historical_high_jpy": 48980,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-27T21:21:43+00:00",
-      "current_price_jpy": 48980
     },
     {
       "id": "yahoo:light-hikari_4902370554779",
@@ -3486,41 +3390,73 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 63550
     },
     {
-      "id": "yahoo:y-kojima_4902370553260",
+      "id": "yahoo:comgstore_1291-4902370548495",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 14.73,
-        "coverage_percent": 8.77,
+        "covered_hours": 7.39,
+        "coverage_percent": 4.4,
         "complete": false,
-        "observed_low_jpy": 9480,
+        "observed_low_jpy": 48980,
         "low_jpy": null,
-        "estimated_average_jpy": 9480.0,
+        "estimated_average_jpy": 48980.0,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 14.73,
-        "coverage_percent": 2.05,
+        "covered_hours": 7.39,
+        "coverage_percent": 1.03,
         "complete": false,
-        "observed_low_jpy": 9480,
+        "observed_low_jpy": 48980,
         "low_jpy": null,
-        "estimated_average_jpy": 9480.0,
+        "estimated_average_jpy": 48980.0,
         "average_jpy": null
       },
-      "historical_low_jpy": 9480,
-      "historical_high_jpy": 9480,
+      "historical_low_jpy": 48980,
+      "historical_high_jpy": 48980,
       "price_change_points": 1,
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-27T21:21:43+00:00",
+      "current_price_jpy": 48980
+    },
+    {
+      "id": "yahoo:digitalisland_4902370553024",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 62578,
+        "low_jpy": null,
+        "estimated_average_jpy": 63198.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 62220,
+        "low_jpy": null,
+        "estimated_average_jpy": 63003.89,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 62220,
+      "historical_high_jpy": 63198,
+      "price_change_points": 4,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-14T14:15:52+00:00",
-      "current_price_jpy": 9480
+      "current_price_jpy": 63198
     },
     {
       "id": "yahoo:kaikyou_4902370554595",
@@ -3550,7 +3486,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 63269
     },
@@ -3582,7 +3518,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-16T21:07:31+00:00",
       "current_price_jpy": 65200
     },
@@ -3614,7 +3550,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 8170
     },
@@ -3646,9 +3582,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 59890
+    },
+    {
+      "id": "yahoo:hinatainc_who117",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 7909,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 7909,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 7909,
+      "historical_high_jpy": 7909,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T22:03:11+00:00",
+      "current_price_jpy": 7909
     },
     {
       "id": "yahoo:joshin_4902370554892-54-73634",
@@ -3678,9 +3646,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-23T07:44:55+00:00",
       "current_price_jpy": 6350
+    },
+    {
+      "id": "yahoo:fastonline_se-mse512g20z1g",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 17860,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 8.44,
+        "coverage_percent": 1.17,
+        "complete": false,
+        "observed_low_jpy": 16980,
+        "low_jpy": null,
+        "estimated_average_jpy": 17980.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 16980,
+      "historical_high_jpy": 18280,
+      "price_change_points": 4,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T22:03:11+00:00",
+      "current_price_jpy": 18280
     },
     {
       "id": "yahoo:tiger-online_jpw-h100k",
@@ -3710,7 +3710,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 17600
     },
@@ -3742,7 +3742,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 36800
     },
@@ -3774,7 +3774,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-30T08:30:51+00:00",
       "current_price_jpy": 4480
     },
@@ -3806,7 +3806,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 38800
     },
@@ -3838,7 +3838,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-30T08:30:51+00:00",
       "current_price_jpy": 5980
     },
@@ -3870,7 +3870,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 3980
     },
@@ -3902,7 +3902,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 17380
     },
@@ -3934,7 +3934,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 38264
     },
@@ -3966,7 +3966,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 34460
     },
@@ -3998,7 +3998,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T05:57:27+00:00",
       "current_price_jpy": 8680
     },
@@ -4030,7 +4030,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-06T20:36:15+00:00",
       "current_price_jpy": 79800
     },
@@ -4062,7 +4062,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-16T08:37:55+00:00",
       "current_price_jpy": 18666
     },
@@ -4094,41 +4094,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 6780
-    },
-    {
-      "id": "yahoo:e-kurashi_op-x1j16",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 7980,
-        "low_jpy": null,
-        "estimated_average_jpy": 7980.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 6783,
-        "low_jpy": null,
-        "estimated_average_jpy": 7648.08,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 6783,
-      "historical_high_jpy": 7980,
-      "price_change_points": 2,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-29T20:35:47+00:00",
-      "current_price_jpy": 7980
     },
     {
       "id": "yahoo:denkichiweb_4904710441107",
@@ -4158,9 +4126,73 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-02T02:43:32+00:00",
       "current_price_jpy": 79800
+    },
+    {
+      "id": "yahoo:e-kurashi_op-x1j16",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 7980,
+        "low_jpy": null,
+        "estimated_average_jpy": 7980.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 6783,
+        "low_jpy": null,
+        "estimated_average_jpy": 7648.08,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 6783,
+      "historical_high_jpy": 7980,
+      "price_change_points": 2,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-29T20:35:47+00:00",
+      "current_price_jpy": 7980
+    },
+    {
+      "id": "yahoo:e-kurashi_op-77578",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 14.73,
+        "coverage_percent": 8.77,
+        "complete": false,
+        "observed_low_jpy": 15800,
+        "low_jpy": null,
+        "estimated_average_jpy": 15800.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 23.17,
+        "coverage_percent": 3.22,
+        "complete": false,
+        "observed_low_jpy": 15800,
+        "low_jpy": null,
+        "estimated_average_jpy": 16087.79,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 15800,
+      "historical_high_jpy": 16590,
+      "price_change_points": 3,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-02T02:43:32+00:00",
+      "current_price_jpy": 15800
     },
     {
       "id": "yahoo:tiger-online_jpv-n100k",
@@ -4190,7 +4222,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 29700
     },
@@ -4222,41 +4254,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 12980
-    },
-    {
-      "id": "yahoo:e-kurashi_op-77578",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 14.73,
-        "coverage_percent": 8.77,
-        "complete": false,
-        "observed_low_jpy": 15800,
-        "low_jpy": null,
-        "estimated_average_jpy": 15800.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 23.17,
-        "coverage_percent": 3.22,
-        "complete": false,
-        "observed_low_jpy": 15800,
-        "low_jpy": null,
-        "estimated_average_jpy": 16087.79,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 15800,
-      "historical_high_jpy": 16590,
-      "price_change_points": 3,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-02T02:43:32+00:00",
-      "current_price_jpy": 15800
     },
     {
       "id": "yahoo:tiger-online_jpd-g06nk",
@@ -4286,41 +4286,41 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 37800
     },
     {
-      "id": "yahoo:aprice_4974305227232",
+      "id": "yahoo:irisplaza_h516545f",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
         "complete": false,
-        "observed_low_jpy": 16990,
+        "observed_low_jpy": 10980,
         "low_jpy": null,
-        "estimated_average_jpy": 17420.0,
+        "estimated_average_jpy": null,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
         "complete": false,
-        "observed_low_jpy": 16990,
+        "observed_low_jpy": 10980,
         "low_jpy": null,
-        "estimated_average_jpy": 17420.0,
+        "estimated_average_jpy": null,
         "average_jpy": null
       },
-      "historical_low_jpy": 16990,
-      "historical_high_jpy": 17425,
-      "price_change_points": 8,
+      "historical_low_jpy": 10980,
+      "historical_high_jpy": 18800,
+      "price_change_points": 7,
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-16T08:37:55+00:00",
-      "current_price_jpy": 17420
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T22:03:11+00:00",
+      "current_price_jpy": 10980
     },
     {
       "id": "yahoo:tvfusion_cleaner-cordless-rr11",
@@ -4350,7 +4350,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 11250
     },
@@ -4382,7 +4382,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 17600
     },
@@ -4414,7 +4414,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 30000
     },
@@ -4446,41 +4446,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 10980
-    },
-    {
-      "id": "yahoo:risou-shop_rs-035",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 16980,
-        "low_jpy": null,
-        "estimated_average_jpy": 16980.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 16980,
-        "low_jpy": null,
-        "estimated_average_jpy": 16980.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 16980,
-      "historical_high_jpy": 19980,
-      "price_change_points": 5,
-      "history_classification": "恢复原价",
-      "recovered_price": true,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-11T15:13:35+00:00",
-      "current_price_jpy": 16980
     },
     {
       "id": "yahoo:risou-shop_rs-036",
@@ -4510,9 +4478,41 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-11T15:13:35+00:00",
       "current_price_jpy": 9980
+    },
+    {
+      "id": "yahoo:risou-shop_rs-035",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 16980,
+        "low_jpy": null,
+        "estimated_average_jpy": 16980.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 16980,
+        "low_jpy": null,
+        "estimated_average_jpy": 16980.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 16980,
+      "historical_high_jpy": 19980,
+      "price_change_points": 5,
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-11T15:13:35+00:00",
+      "current_price_jpy": 16980
     },
     {
       "id": "yahoo:shopch_4000823236001",
@@ -4542,7 +4542,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 27700
     },
@@ -4574,7 +4574,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-14T14:15:52+00:00",
       "current_price_jpy": 1750
     },
@@ -4606,7 +4606,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T05:57:27+00:00",
       "current_price_jpy": 33880
     },
@@ -4638,7 +4638,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 18000
     },
@@ -4670,41 +4670,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-16T21:07:31+00:00",
       "current_price_jpy": 29800
-    },
-    {
-      "id": "yahoo:wingchokuei_a1pro",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 10980,
-        "low_jpy": null,
-        "estimated_average_jpy": 10980.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 10980,
-        "low_jpy": null,
-        "estimated_average_jpy": 10980.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 10980,
-      "historical_high_jpy": 10980,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 10980
     },
     {
       "id": "yahoo:dyson_637631-01",
@@ -4734,7 +4702,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T18:35:49+00:00",
       "current_price_jpy": 49800
     },
@@ -4766,9 +4734,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T19:44:24+00:00",
       "current_price_jpy": 7700
+    },
+    {
+      "id": "yahoo:wingchokuei_a1pro",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 10980,
+        "low_jpy": null,
+        "estimated_average_jpy": 10980.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 10980,
+        "low_jpy": null,
+        "estimated_average_jpy": 10980.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 10980,
+      "historical_high_jpy": 10980,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 10980
     },
     {
       "id": "yahoo:ankerdirect_t2292",
@@ -4798,7 +4798,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 26990
     },
@@ -4830,7 +4830,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 9980
     },
@@ -4862,7 +4862,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-24T14:02:38+00:00",
       "current_price_jpy": 44800
     },
@@ -4894,9 +4894,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 11980
+    },
+    {
+      "id": "yahoo:ecovacsjapan_ddx57-12ee",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 39800,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 39800,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 39800,
+      "historical_high_jpy": 39800,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T22:08:52+00:00",
+      "current_price_jpy": 39800
     },
     {
       "id": "yahoo:irisplaza_207162f",
@@ -4926,41 +4958,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 13800
-    },
-    {
-      "id": "yahoo:mikirona_s-cy-a5",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
-        "complete": false,
-        "observed_low_jpy": 3220,
-        "low_jpy": null,
-        "estimated_average_jpy": null,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 0.0,
-        "coverage_percent": 0.0,
-        "complete": false,
-        "observed_low_jpy": 3220,
-        "low_jpy": null,
-        "estimated_average_jpy": null,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 3220,
-      "historical_high_jpy": 3580,
-      "price_change_points": 3,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T12:52:31+00:00",
-      "current_price_jpy": 3220
     },
     {
       "id": "yahoo:mikirona_s-cf-03",
@@ -4990,7 +4990,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 5580
     },
@@ -5022,7 +5022,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 4438
     },
@@ -5054,7 +5054,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 14850
     },
@@ -5086,41 +5086,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 5478
-    },
-    {
-      "id": "yahoo:mtgec_1850320109",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 39600,
-        "low_jpy": null,
-        "estimated_average_jpy": 39600.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 39600,
-        "low_jpy": null,
-        "estimated_average_jpy": 39600.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 39600,
-      "historical_high_jpy": 39600,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 39600
     },
     {
       "id": "yahoo:tescom-shop_td43",
@@ -5150,7 +5118,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 4480
     },
@@ -5182,9 +5150,41 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 9900
+    },
+    {
+      "id": "yahoo:mtgec_1850320109",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 39600,
+        "low_jpy": null,
+        "estimated_average_jpy": 39600.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 39600,
+        "low_jpy": null,
+        "estimated_average_jpy": 39600.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 39600,
+      "historical_high_jpy": 39600,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 39600
     },
     {
       "id": "yahoo:mtgec_2009320109",
@@ -5214,7 +5214,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 33000
     },
@@ -5246,7 +5246,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 16754
     },
@@ -5278,7 +5278,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T02:06:44+00:00",
       "current_price_jpy": 8690
     },
@@ -5310,7 +5310,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 16335
     },
@@ -5342,7 +5342,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-29T20:35:47+00:00",
       "current_price_jpy": 40040
     },
@@ -5374,41 +5374,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T05:57:27+00:00",
       "current_price_jpy": 17226
-    },
-    {
-      "id": "yahoo:yamada-denki_6791076019",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 3850,
-        "low_jpy": null,
-        "estimated_average_jpy": 3850.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 3850,
-        "low_jpy": null,
-        "estimated_average_jpy": 3850.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 3850,
-      "historical_high_jpy": 3850,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 3850
     },
     {
       "id": "yahoo:yamada-denki_6791996010",
@@ -5438,7 +5406,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T02:06:44+00:00",
       "current_price_jpy": 5850
     },
@@ -5470,7 +5438,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 7980
     },
@@ -5502,7 +5470,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-12T09:39:37+00:00",
       "current_price_jpy": 8690
     },
@@ -5534,7 +5502,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T02:06:44+00:00",
       "current_price_jpy": 8690
     },
@@ -5566,9 +5534,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 990
+    },
+    {
+      "id": "yahoo:yamada-denki_6791076019",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 3850,
+        "low_jpy": null,
+        "estimated_average_jpy": 3850.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 3850,
+        "low_jpy": null,
+        "estimated_average_jpy": 3850.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 3850,
+      "historical_high_jpy": 3850,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 3850
     },
     {
       "id": "yahoo:queensshop_sal020",
@@ -5598,7 +5598,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 6526
     },
@@ -5630,7 +5630,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 4732
     },
@@ -5662,7 +5662,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 4790
     },
@@ -5694,7 +5694,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 8980
     },
@@ -5726,7 +5726,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 19780
     },
@@ -5758,7 +5758,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 6444
     },
@@ -5790,7 +5790,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 5980
     },
@@ -5822,7 +5822,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-12T09:39:37+00:00",
       "current_price_jpy": 8980
     },
@@ -5854,7 +5854,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-03T07:32:13+00:00",
       "current_price_jpy": 10978
     },
@@ -5886,7 +5886,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 15400
     },
@@ -5918,7 +5918,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 3980
     },
@@ -5950,41 +5950,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 780
-    },
-    {
-      "id": "yahoo:elshaddai1020_p211566832722",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 14.73,
-        "coverage_percent": 8.77,
-        "complete": false,
-        "observed_low_jpy": 3216,
-        "low_jpy": null,
-        "estimated_average_jpy": 3216.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 14.73,
-        "coverage_percent": 2.05,
-        "complete": false,
-        "observed_low_jpy": 3216,
-        "low_jpy": null,
-        "estimated_average_jpy": 3216.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 3216,
-      "historical_high_jpy": 3216,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-13T21:44:28+00:00",
-      "current_price_jpy": 3216
     },
     {
       "id": "yahoo:maaicca-shop_27-1",
@@ -6014,9 +5982,73 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-15T13:59:55+00:00",
       "current_price_jpy": 1399
+    },
+    {
+      "id": "yahoo:aoyama-market-store_2578-009728",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 996,
+        "low_jpy": null,
+        "estimated_average_jpy": 996.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
+        "complete": false,
+        "observed_low_jpy": 996,
+        "low_jpy": null,
+        "estimated_average_jpy": 996.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 996,
+      "historical_high_jpy": 996,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-12T09:39:37+00:00",
+      "current_price_jpy": 996
+    },
+    {
+      "id": "yahoo:elshaddai1020_p211566832722",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 14.73,
+        "coverage_percent": 8.77,
+        "complete": false,
+        "observed_low_jpy": 3216,
+        "low_jpy": null,
+        "estimated_average_jpy": 3216.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 14.73,
+        "coverage_percent": 2.05,
+        "complete": false,
+        "observed_low_jpy": 3216,
+        "low_jpy": null,
+        "estimated_average_jpy": 3216.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 3216,
+      "historical_high_jpy": 3216,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-13T21:44:28+00:00",
+      "current_price_jpy": 3216
     },
     {
       "id": "yahoo:townmallneo_y-ht-b304-w",
@@ -6046,7 +6078,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 3498
     },
@@ -6078,41 +6110,41 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-10T03:10:51+00:00",
       "current_price_jpy": 14727
     },
     {
-      "id": "yahoo:aoyama-market-store_2578-009728",
+      "id": "yahoo:y-kojima_8720689002714",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
+        "covered_hours": 7.39,
+        "coverage_percent": 4.4,
         "complete": false,
-        "observed_low_jpy": 996,
+        "observed_low_jpy": 22800,
         "low_jpy": null,
-        "estimated_average_jpy": 996.0,
+        "estimated_average_jpy": 22800.0,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
+        "covered_hours": 7.39,
+        "coverage_percent": 1.03,
         "complete": false,
-        "observed_low_jpy": 996,
+        "observed_low_jpy": 22800,
         "low_jpy": null,
-        "estimated_average_jpy": 996.0,
+        "estimated_average_jpy": 22800.0,
         "average_jpy": null
       },
-      "historical_low_jpy": 996,
-      "historical_high_jpy": 996,
+      "historical_low_jpy": 22800,
+      "historical_high_jpy": 22800,
       "price_change_points": 1,
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-12T09:39:37+00:00",
-      "current_price_jpy": 996
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T05:28:56+00:00",
+      "current_price_jpy": 22800
     },
     {
       "id": "yahoo:y-kojima_8720689002707",
@@ -6142,7 +6174,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 22800
     },
@@ -6174,41 +6206,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 3270
-    },
-    {
-      "id": "yahoo:y-kojima_8720689002714",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 7.39,
-        "coverage_percent": 4.4,
-        "complete": false,
-        "observed_low_jpy": 22800,
-        "low_jpy": null,
-        "estimated_average_jpy": 22800.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 7.39,
-        "coverage_percent": 1.03,
-        "complete": false,
-        "observed_low_jpy": 22800,
-        "low_jpy": null,
-        "estimated_average_jpy": 22800.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 22800,
-      "historical_high_jpy": 22800,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T05:28:56+00:00",
-      "current_price_jpy": 22800
     },
     {
       "id": "yahoo:yokohamastore_ycs0023",
@@ -6238,7 +6238,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T05:28:56+00:00",
       "current_price_jpy": 980
     },
@@ -6270,7 +6270,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 6980
     },
@@ -6302,7 +6302,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 5890
     },
@@ -6334,7 +6334,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 3580
     },
@@ -6366,7 +6366,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 14800
     },
@@ -6398,41 +6398,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 6980
-    },
-    {
-      "id": "yahoo:tradevoxj_sl175",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 2580,
-        "low_jpy": null,
-        "estimated_average_jpy": 2580.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 2580,
-        "low_jpy": null,
-        "estimated_average_jpy": 2580.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 2580,
-      "historical_high_jpy": 2580,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 2580
     },
     {
       "id": "yahoo:top1-price_20261205-kstu-c",
@@ -6462,9 +6430,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T05:57:27+00:00",
       "current_price_jpy": 1990
+    },
+    {
+      "id": "yahoo:tradevoxj_sl175",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 2580,
+        "low_jpy": null,
+        "estimated_average_jpy": 2580.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 2580,
+        "low_jpy": null,
+        "estimated_average_jpy": 2580.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 2580,
+      "historical_high_jpy": 2580,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 2580
     },
     {
       "id": "yahoo:hanwha_hg-asl008",
@@ -6494,7 +6494,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 3980
     },
@@ -6526,9 +6526,41 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 1190
+    },
+    {
+      "id": "yahoo:irisplaza_7137656f",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 5980,
+        "low_jpy": null,
+        "estimated_average_jpy": 6112.78,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 5980,
+        "low_jpy": null,
+        "estimated_average_jpy": 6131.42,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 5980,
+      "historical_high_jpy": 6180,
+      "price_change_points": 2,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T05:28:56+00:00",
+      "current_price_jpy": 5980
     },
     {
       "id": "yahoo:sake-premoa_2980000205811",
@@ -6558,7 +6590,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-11T15:13:35+00:00",
       "current_price_jpy": 24980
     },
@@ -6590,41 +6622,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 15980
-    },
-    {
-      "id": "yahoo:irisplaza_7137656f",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 5980,
-        "low_jpy": null,
-        "estimated_average_jpy": 6112.78,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 5980,
-        "low_jpy": null,
-        "estimated_average_jpy": 6131.42,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 5980,
-      "historical_high_jpy": 6180,
-      "price_change_points": 2,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T05:28:56+00:00",
-      "current_price_jpy": 5980
     },
     {
       "id": "yahoo:coerlife_jsq-2402-wh",
@@ -6654,41 +6654,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-15T13:59:55+00:00",
       "current_price_jpy": 4580
-    },
-    {
-      "id": "yahoo:aranet_byh045b-2",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 5980,
-        "low_jpy": null,
-        "estimated_average_jpy": 5980.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 5980,
-        "low_jpy": null,
-        "estimated_average_jpy": 5980.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 5980,
-      "historical_high_jpy": 5980,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 5980
     },
     {
       "id": "yahoo:tutuyo_jsqaqum1ba",
@@ -6718,7 +6686,39 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 5980
+    },
+    {
+      "id": "yahoo:aranet_byh045b-2",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 5980,
+        "low_jpy": null,
+        "estimated_average_jpy": 5980.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 5980,
+        "low_jpy": null,
+        "estimated_average_jpy": 5980.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 5980,
+      "historical_high_jpy": 5980,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 5980
     },
@@ -6750,41 +6750,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-23T07:44:55+00:00",
       "current_price_jpy": 11980
-    },
-    {
-      "id": "yahoo:nissoplus_nl-ur26w",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 14.73,
-        "coverage_percent": 8.77,
-        "complete": false,
-        "observed_low_jpy": 16016,
-        "low_jpy": null,
-        "estimated_average_jpy": 16016.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 14.73,
-        "coverage_percent": 2.05,
-        "complete": false,
-        "observed_low_jpy": 16016,
-        "low_jpy": null,
-        "estimated_average_jpy": 16016.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 16016,
-      "historical_high_jpy": 22880,
-      "price_change_points": 2,
-      "history_classification": "监测期新低",
-      "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-17T22:08:52+00:00",
-      "current_price_jpy": 16016
     },
     {
       "id": "yahoo:hurry-up_hu-01268",
@@ -6814,9 +6782,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-16T08:37:55+00:00",
       "current_price_jpy": 1480
+    },
+    {
+      "id": "yahoo:nissoplus_nl-ur26w",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 14.73,
+        "coverage_percent": 8.77,
+        "complete": false,
+        "observed_low_jpy": 16016,
+        "low_jpy": null,
+        "estimated_average_jpy": 16016.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 14.73,
+        "coverage_percent": 2.05,
+        "complete": false,
+        "observed_low_jpy": 16016,
+        "low_jpy": null,
+        "estimated_average_jpy": 16016.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 16016,
+      "historical_high_jpy": 22880,
+      "price_change_points": 2,
+      "history_classification": "监测期新低",
+      "recovered_price": false,
+      "new_observed_low": true,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-17T22:08:52+00:00",
+      "current_price_jpy": 16016
     },
     {
       "id": "yahoo:lucifer_p21840705ca14",
@@ -6846,41 +6846,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-15T13:59:55+00:00",
       "current_price_jpy": 4930
     },
     {
-      "id": "yahoo:sake-premoa_2980000491108",
+      "id": "yahoo:yamada-denki_7345607024",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 14.66,
-        "coverage_percent": 8.73,
+        "covered_hours": 7.33,
+        "coverage_percent": 4.37,
         "complete": false,
-        "observed_low_jpy": 16980,
+        "observed_low_jpy": 27280,
         "low_jpy": null,
-        "estimated_average_jpy": 16980.0,
+        "estimated_average_jpy": 27280.0,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 14.66,
-        "coverage_percent": 2.04,
+        "covered_hours": 7.33,
+        "coverage_percent": 1.02,
         "complete": false,
-        "observed_low_jpy": 16980,
+        "observed_low_jpy": 27280,
         "low_jpy": null,
-        "estimated_average_jpy": 16980.0,
+        "estimated_average_jpy": 27280.0,
         "average_jpy": null
       },
-      "historical_low_jpy": 16980,
-      "historical_high_jpy": 16980,
+      "historical_low_jpy": 27280,
+      "historical_high_jpy": 27280,
       "price_change_points": 1,
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-16T21:07:31+00:00",
-      "current_price_jpy": 16980
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-09T11:32:02+00:00",
+      "current_price_jpy": 27280
     },
     {
       "id": "yahoo:tiger-online_adc-n060k",
@@ -6910,7 +6910,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 6280
     },
@@ -6942,7 +6942,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 23036
     },
@@ -6974,7 +6974,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 6971
     },
@@ -7006,7 +7006,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T18:35:49+00:00",
       "current_price_jpy": 66460
     },
@@ -7038,7 +7038,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T18:35:49+00:00",
       "current_price_jpy": 66460
     },
@@ -7070,7 +7070,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T22:08:52+00:00",
       "current_price_jpy": 77580
     },
@@ -7102,7 +7102,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T18:35:49+00:00",
       "current_price_jpy": 6980
     },
@@ -7134,7 +7134,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 6468
     },
@@ -7166,41 +7166,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-11-22T11:43:50+00:00",
       "current_price_jpy": 4400
-    },
-    {
-      "id": "yahoo:somurie_t-fal-119",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 5279,
-        "low_jpy": null,
-        "estimated_average_jpy": 5279.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 5279,
-        "low_jpy": null,
-        "estimated_average_jpy": 5279.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 5279,
-      "historical_high_jpy": 5279,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 5279
     },
     {
       "id": "yahoo:joshin_4549980869505-24-46091",
@@ -7230,9 +7198,41 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-17T13:13:31+00:00",
       "current_price_jpy": 22817
+    },
+    {
+      "id": "yahoo:somurie_t-fal-119",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 5279,
+        "low_jpy": null,
+        "estimated_average_jpy": 5279.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 30.43,
+        "coverage_percent": 4.23,
+        "complete": false,
+        "observed_low_jpy": 5279,
+        "low_jpy": null,
+        "estimated_average_jpy": 5279.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 5279,
+      "historical_high_jpy": 5279,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 5279
     },
     {
       "id": "yahoo:e-kurashi_xm039",
@@ -7262,41 +7262,9 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-02T02:43:32+00:00",
       "current_price_jpy": 3480
-    },
-    {
-      "id": "yahoo:petkan_569276",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 2780,
-        "low_jpy": null,
-        "estimated_average_jpy": 2780.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
-        "complete": false,
-        "observed_low_jpy": 2780,
-        "low_jpy": null,
-        "estimated_average_jpy": 2780.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 2780,
-      "historical_high_jpy": 2780,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-22T11:43:50+00:00",
-      "current_price_jpy": 2780
     },
     {
       "id": "yahoo:panasonic-store_y-nc-a58-k",
@@ -7326,41 +7294,73 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-08T02:06:44+00:00",
       "current_price_jpy": 21979
     },
     {
-      "id": "yahoo:plusmart_4549980869505",
+      "id": "yahoo:petkan_569276",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 14.66,
-        "coverage_percent": 8.73,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
         "complete": false,
-        "observed_low_jpy": 20592,
+        "observed_low_jpy": 2780,
         "low_jpy": null,
-        "estimated_average_jpy": 20625.0,
+        "estimated_average_jpy": 2780.0,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 14.66,
-        "coverage_percent": 2.04,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
         "complete": false,
-        "observed_low_jpy": 20592,
+        "observed_low_jpy": 2780,
         "low_jpy": null,
-        "estimated_average_jpy": 20625.0,
+        "estimated_average_jpy": 2780.0,
         "average_jpy": null
       },
-      "historical_low_jpy": 20592,
-      "historical_high_jpy": 20625,
-      "price_change_points": 2,
-      "history_classification": "监测期新低",
+      "historical_low_jpy": 2780,
+      "historical_high_jpy": 2780,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
       "recovered_price": false,
-      "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-18T12:52:31+00:00",
-      "current_price_jpy": 20592
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-22T11:43:50+00:00",
+      "current_price_jpy": 2780
+    },
+    {
+      "id": "yahoo:delonghi_0w13211037",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 22.0,
+        "coverage_percent": 13.09,
+        "complete": false,
+        "observed_low_jpy": 16800,
+        "low_jpy": null,
+        "estimated_average_jpy": 16800.0,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 22.0,
+        "coverage_percent": 3.05,
+        "complete": false,
+        "observed_low_jpy": 16800,
+        "low_jpy": null,
+        "estimated_average_jpy": 16800.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 16800,
+      "historical_high_jpy": 16800,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-16T21:07:31+00:00",
+      "current_price_jpy": 16800
     },
     {
       "id": "yahoo:murauchi_4967576353236",
@@ -7390,41 +7390,9 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-10T22:53:07+00:00",
       "current_price_jpy": 3980
-    },
-    {
-      "id": "yahoo:delonghi_0132301113",
-      "history_7d": {
-        "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
-        "complete": false,
-        "observed_low_jpy": 6980,
-        "low_jpy": null,
-        "estimated_average_jpy": 6980.0,
-        "average_jpy": null
-      },
-      "history_30d": {
-        "window_days": 30,
-        "covered_hours": 30.43,
-        "coverage_percent": 4.23,
-        "complete": false,
-        "observed_low_jpy": 6980,
-        "low_jpy": null,
-        "estimated_average_jpy": 6980.0,
-        "average_jpy": null
-      },
-      "historical_low_jpy": 6980,
-      "historical_high_jpy": 6980,
-      "price_change_points": 1,
-      "history_classification": "数据不足",
-      "recovered_price": false,
-      "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-11-24T14:02:38+00:00",
-      "current_price_jpy": 6980
     },
     {
       "id": "yahoo:y-kojima_4904710450161",
@@ -7454,7 +7422,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-18T12:52:31+00:00",
       "current_price_jpy": 6540
     },
@@ -7486,41 +7454,73 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
       "price_changed_at": "2026-12-02T02:43:32+00:00",
       "current_price_jpy": 8250
     },
     {
-      "id": "yahoo:delonghi_0w13211037",
+      "id": "yahoo:y-kojima_4562344370066",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 22.0,
-        "coverage_percent": 13.09,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
         "complete": false,
-        "observed_low_jpy": 16800,
+        "observed_low_jpy": 14130,
         "low_jpy": null,
-        "estimated_average_jpy": 16800.0,
+        "estimated_average_jpy": null,
         "average_jpy": null
       },
       "history_30d": {
         "window_days": 30,
-        "covered_hours": 22.0,
-        "coverage_percent": 3.05,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
         "complete": false,
-        "observed_low_jpy": 16800,
+        "observed_low_jpy": 14130,
         "low_jpy": null,
-        "estimated_average_jpy": 16800.0,
+        "estimated_average_jpy": null,
         "average_jpy": null
       },
-      "historical_low_jpy": 16800,
-      "historical_high_jpy": 16800,
+      "historical_low_jpy": 14130,
+      "historical_high_jpy": 14130,
       "price_change_points": 1,
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-18T12:52:31+00:00",
-      "price_changed_at": "2026-12-16T21:07:31+00:00",
-      "current_price_jpy": 16800
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-12-18T22:03:11+00:00",
+      "current_price_jpy": 14130
+    },
+    {
+      "id": "yahoo:galleria-store_rhb00044",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 29700,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 8.44,
+        "coverage_percent": 1.17,
+        "complete": false,
+        "observed_low_jpy": 29700,
+        "low_jpy": null,
+        "estimated_average_jpy": 29700.0,
+        "average_jpy": null
+      },
+      "historical_low_jpy": 29700,
+      "historical_high_jpy": 29700,
+      "price_change_points": 1,
+      "history_classification": "数据不足",
+      "recovered_price": false,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-18T22:03:11+00:00",
+      "price_changed_at": "2026-11-24T09:58:26+00:00",
+      "current_price_jpy": 29700
     }
   ]
 }
