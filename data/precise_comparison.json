@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "PARTIAL",
-  "source_generated_at": "2026-12-23T13:54:21+00:00",
-  "generated_at": "2026-12-23T13:54:47.575731+00:00",
+  "source_generated_at": "2026-12-23T23:01:40+00:00",
+  "generated_at": "2026-12-23T23:02:08.685022+00:00",
   "request_budget": 12,
   "requests": 12,
   "planned_queries": 12,
@@ -14,8 +14,8 @@
         "jan",
         "4549995635232"
       ],
-      "total_available": 40,
-      "returned": 40,
+      "total_available": 38,
+      "returned": 38,
       "truncated": false,
       "offers": [
         {
@@ -129,21 +129,9 @@
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_id": "sokuteikiya",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35578,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "live2",
-          "shop_name": "らいぶshop2号店",
           "price_jpy": 35579,
           "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -204,18 +192,6 @@
           "price_jpy": 35800,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/digitalisland/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:akibasoko_4549995635232",
-          "title": "AirPods Pro (第3世代) USB-C(2025) MFHP4J/A/apple",
-          "shop_id": "akibasoko",
-          "shop_name": "アキバ倉庫",
-          "price_jpy": 35800,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/akibasoko/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -527,10 +503,301 @@
     {
       "key": [
         "jan",
+        "4549980797280"
+      ],
+      "total_available": 23,
+      "returned": 23,
+      "truncated": false,
+      "offers": [
+        {
+          "id": "yahoo:densidonya_4549980797280-ca",
+          "title": "【中古美品】Panasonic パナソニック 完全ワイヤレスイヤホン Technics EAH-AZ100-K ブラック",
+          "shop_id": "densidonya",
+          "shop_name": "電子問屋",
+          "price_jpy": 26500,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549980797280-ca.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:kaikyou_4549980797280",
+          "title": "【新品】パナソニック Technics EAH-AZ100-K [ブラック]【日曜日以外即日発送】【送料無料】",
+          "shop_id": "kaikyou",
+          "shop_name": "モバイル販売",
+          "price_jpy": 28050,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise2_p000000898508",
+          "title": "★Panasonic / パナソニック 完全ワイヤレスイヤホン Technics EAH-AZ100-K [ブラック]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise2",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 28070,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000898508.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:n-chacha_eah-az100-k",
+          "title": "【今なら5年延長保証加入が無料】EAH-AZ100-K パナソニック ワイヤレスステレオインサイドホン ブラック Technics テクニクス 完全ワイヤレスイヤホン",
+          "shop_id": "n-chacha",
+          "shop_name": "日本橋CHACHA!ヤフー店",
+          "price_jpy": 28200,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/n-chacha/eah-az100-k.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kaden-sakura_eah-az100-k",
+          "title": "【今なら5年延長保証加入が無料】EAH-AZ100-K パナソニック ワイヤレスステレオインサイドホン ブラック Technics テクニクス 完全ワイヤレスイヤホン",
+          "shop_id": "kaden-sakura",
+          "shop_name": "家電のSAKURA",
+          "price_jpy": 28200,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/kaden-sakura/eah-az100-k.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:l-nana_eah-az100-k",
+          "title": "【今なら5年延長保証加入が無料】EAH-AZ100-K パナソニック ワイヤレスステレオインサイドホン ブラック Technics テクニクス 完全ワイヤレスイヤホン",
+          "shop_id": "l-nana",
+          "shop_name": "LifeStage Nana! Yahoo!店",
+          "price_jpy": 28200,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/l-nana/eah-az100-k.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:light-hikari_4549980797280",
+          "title": "イヤホン・ヘッドホン Technics EAH-AZ100-K [ブラック]",
+          "shop_id": "light-hikari",
+          "shop_name": "らいぶshop",
+          "price_jpy": 28391,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise_p000000898508",
+          "title": "★Panasonic / パナソニック 完全ワイヤレスイヤホン Technics EAH-AZ100-K [ブラック]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_id": "d-rise",
+          "shop_name": "ディーライズ",
+          "price_jpy": 28750,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000898508.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:live2_4549980797280",
+          "title": "イヤホン・ヘッドホン Technics EAH-AZ100-K [ブラック]",
+          "shop_id": "live2",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 29244,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/live2/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:densidonya_4549980797280",
+          "title": "【新品】Panasonic パナソニック Technics ワイヤレスイヤホン EAH-AZ100-K ブラック",
+          "shop_id": "densidonya",
+          "shop_name": "電子問屋",
+          "price_jpy": 29300,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:noahshoping_4549980797280",
+          "title": "『新品』Panasonic(パナソニック)Technics EAH-AZ100-K [ブラック]",
+          "shop_id": "noahshoping",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 29740,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:murauchi_4549980797280",
+          "title": "Technics テクニクス EAH-AZ100-K ブラック ワイヤレスステレオインサイドホン",
+          "shop_id": "murauchi",
+          "shop_name": "murauchi.co.jp",
+          "price_jpy": 30001,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/murauchi/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:light-hikari_4549980797280-y",
+          "title": "「訳あり品-外箱傷あり」新品  イヤホン・ヘッドホン Technics EAH-AZ100-K [ブラック]",
+          "shop_id": "light-hikari",
+          "shop_name": "らいぶshop",
+          "price_jpy": 30218,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549980797280-y.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition"
+          ]
+        },
+        {
+          "id": "yahoo:outletplaza_40001103650",
+          "title": "【新品/取寄品】Technics ワイヤレスステレオインサイドホン EAH-AZ100-K ブラック テクニクス",
+          "shop_id": "outletplaza",
+          "shop_name": "秋葉原　アウトレットプラザ",
+          "price_jpy": 30240,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001103650.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:cocostore1_eah-az100k-7280",
+          "title": "Panasonic Technics EAH-AZ100-K [ブラック]",
+          "shop_id": "cocostore1",
+          "shop_name": "CocoStore",
+          "price_jpy": 31000,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/cocostore1/eah-az100k-7280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:aprice_4549980797280",
+          "title": "PANASONIC Technics EAH-AZ100-K ブラック 全ワイヤレスイヤホン",
+          "shop_id": "aprice",
+          "shop_name": "XPRICE Yahoo!店",
+          "price_jpy": 31700,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:ksdenki_4549980797280",
+          "title": "Technics（テクニクス） EAH-AZ100-K 完全ワイヤレスイヤホン",
+          "shop_id": "ksdenki",
+          "shop_name": "ケーズデンキ Yahoo!ショップ",
+          "price_jpy": 32670,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/ksdenki/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sake-premoa_4549980797280",
+          "title": "PANASONIC Technics EAH-AZ100-K ブラック 全ワイヤレスイヤホン",
+          "shop_id": "sake-premoa",
+          "shop_name": "総合通販PREMOA Yahoo!店",
+          "price_jpy": 33230,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:alljapan-online-shop_4549980797280",
+          "title": "パナソニック EAH-AZ100-K ワイヤレスステレオインサイドホン Bluetooth対応 ブラック EAHAZ100K",
+          "shop_id": "alljapan-online-shop",
+          "shop_name": "販売一丁目",
+          "price_jpy": 33350,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:denkichiweb_4549980797280",
+          "title": "テクニクス Technics 完全ワイヤレスイヤホン ブラック EAH-AZ100-K〈EAHAZ100-K〉",
+          "shop_id": "denkichiweb",
+          "shop_name": "デンキチWeb Yahoo!店",
+          "price_jpy": 34226,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digimart-shop_hp00296",
+          "title": "テクニクス Technics EAH-AZ100-K [ブラック] 完全ワイヤレスイヤホン【新品・国内正規品】",
+          "shop_id": "digimart-shop",
+          "shop_name": "カメラ・レンズ・家電のDigiMart",
+          "price_jpy": 34353,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/digimart-shop/hp00296.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:maxzen_4549980797280",
+          "title": "PANASONIC Technics EAH-AZ100-K ブラック 全ワイヤレスイヤホン",
+          "shop_id": "maxzen",
+          "shop_name": "MAXZEN Direct Yahoo!店",
+          "price_jpy": 34550,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/maxzen/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:digitalisland_4549980797280",
+          "title": "【新品未開封】Technics EAH-AZ100-K(ブラック)  Bluetooth5.3 IPX4 磁性流体ドライバー搭載4549980797280",
+          "shop_id": "digitalisland",
+          "shop_name": "digitalisland",
+          "price_jpy": 35000,
+          "jan_code": "4549980797280",
+          "url": "https://store.shopping.yahoo.co.jp/digitalisland/4549980797280.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        }
+      ]
+    },
+    {
+      "key": [
+        "jan",
         "4549995519921"
       ],
-      "total_available": 31,
-      "returned": 31,
+      "total_available": 30,
+      "returned": 30,
       "truncated": false,
       "offers": [
         {
@@ -586,26 +853,12 @@
           "title": "【年末年始プレゼント】【新品未開封】 Apple AirPods 4 MXP93J/A　[ノイズキャンセリング版]  4549995519921",
           "shop_id": "digitalisland",
           "shop_name": "digitalisland",
-          "price_jpy": 20579,
+          "price_jpy": 20779,
           "jan_code": "4549995519921",
           "url": "https://store.shopping.yahoo.co.jp/digitalisland/4549995519921.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
-        },
-        {
-          "id": "yahoo:noahshoping_4549995519921-wk",
-          "title": "『新品外箱傷みあり』Apple(アップル) AirPods 4 アクティブノイズキャンセリング搭載モデル MXP93J/A",
-          "shop_id": "noahshoping",
-          "shop_name": "ノア商社Yahoo!店",
-          "price_jpy": 20580,
-          "jan_code": "4549995519921",
-          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995519921-wk.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition"
-          ]
         },
         {
           "id": "yahoo:noahshoping_4549995519921",
@@ -668,18 +921,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:light-hikari_4549995519921",
-          "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "light-hikari",
-          "shop_name": "らいぶshop",
-          "price_jpy": 21500,
-          "jan_code": "4549995519921",
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995519921.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:alljapan-online-shop_4549995519921",
           "title": "大特価[保証未開始 未開封新品]AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載AirPods 4 ワイヤレスイヤホン APPLE 純正品",
           "shop_id": "alljapan-online-shop",
@@ -687,6 +928,18 @@
           "price_jpy": 21500,
           "jan_code": "4549995519921",
           "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:light-hikari_4549995519921",
+          "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
+          "shop_id": "light-hikari",
+          "shop_name": "らいぶshop",
+          "price_jpy": 21500,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995519921.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -860,18 +1113,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:rcmdse_uw-4549995519921",
-          "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
-          "shop_id": "rcmdse",
-          "shop_name": "リコメン堂生活館",
-          "price_jpy": 30500,
-          "jan_code": "4549995519921",
-          "url": "https://store.shopping.yahoo.co.jp/rcmdse/uw-4549995519921.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:rcmdhl_uw-4549995519921",
           "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
           "shop_id": "rcmdhl",
@@ -879,6 +1120,18 @@
           "price_jpy": 30500,
           "jan_code": "4549995519921",
           "url": "https://store.shopping.yahoo.co.jp/rcmdhl/uw-4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:rcmdse_uw-4549995519921",
+          "title": "AirPods 4 アップル Apple ワイヤレスイヤホン MXP93J/A 第4世代 アクティブノイズキャンセリング H2チップ 国内正規品 新品 ワイヤレス イヤホン",
+          "shop_id": "rcmdse",
+          "shop_name": "リコメン堂生活館",
+          "price_jpy": 30500,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/rcmdse/uw-4549995519921.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -947,54 +1200,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:kodawari-y_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "kodawari-y",
-          "shop_name": "暮らし健康ネット館 Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/kodawari-y/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:unidy-y_m7137656",
-          "title": "加湿器 おしゃれ ハイブリッド アロマ ハイブリッド式 アイリスオーヤマ コンパクト 卓上 大容量 一人暮らし 加湿 PH-UH35",
-          "shop_id": "unidy-y",
-          "shop_name": "ゆにでのこづち Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/unidy-y/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sofort_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "sofort",
-          "shop_name": "家具インテリア館Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/sofort/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:takuhaibin_m7137656",
-          "title": "加湿器 ハイブリッド式 4.5L アイリスオーヤマ アロマ 卓上 大容量 タイマー タイマー おしゃれ PH-UH35-W",
-          "shop_id": "takuhaibin",
-          "shop_name": "ラクチーナ Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/takuhaibin/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:petkan_m7137656",
           "title": "加湿器 卓上 4.5L 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
           "shop_id": "petkan",
@@ -1002,18 +1207,6 @@
           "price_jpy": 6980,
           "jan_code": "4967576406321",
           "url": "https://store.shopping.yahoo.co.jp/petkan/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sukusuku_m7137656",
-          "title": "加湿器  おしゃれ  アロマ  卓上  オフィス  ハイブリッド式  一人暮らし  加湿  乾燥  ハイブリッド加湿器  PH-UH35  アイリスオーヤマ(D)  新生活",
-          "shop_id": "sukusuku",
-          "shop_name": "収納宅配館 Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/sukusuku/m7137656.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1031,13 +1224,61 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:insdenki-y_p7137656",
-          "title": "加湿器 スチーム式 超音波式 ハイブリッド式 おしゃれ 小型 アロマ 大容量 省エネ 節電 4.5L アイリスオーヤマ PH-UH35-W おすすめ",
-          "shop_id": "insdenki-y",
-          "shop_name": "ウエノ電器 Yahoo!店",
+          "id": "yahoo:sofort_m7137656",
+          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
+          "shop_id": "sofort",
+          "shop_name": "家具インテリア館Yahoo!店",
           "price_jpy": 6980,
           "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/insdenki-y/p7137656.html",
+          "url": "https://store.shopping.yahoo.co.jp/sofort/m7137656.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:unidy-y_m7137656",
+          "title": "加湿器 おしゃれ ハイブリッド アロマ ハイブリッド式 アイリスオーヤマ コンパクト 卓上 大容量 一人暮らし 加湿 PH-UH35",
+          "shop_id": "unidy-y",
+          "shop_name": "ゆにでのこづち Yahoo!店",
+          "price_jpy": 6980,
+          "jan_code": "4967576406321",
+          "url": "https://store.shopping.yahoo.co.jp/unidy-y/m7137656.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:takuhaibin_m7137656",
+          "title": "加湿器 ハイブリッド式 4.5L アイリスオーヤマ アロマ 卓上 大容量 タイマー タイマー おしゃれ PH-UH35-W",
+          "shop_id": "takuhaibin",
+          "shop_name": "ラクチーナ Yahoo!店",
+          "price_jpy": 6980,
+          "jan_code": "4967576406321",
+          "url": "https://store.shopping.yahoo.co.jp/takuhaibin/m7137656.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kodawari-y_m7137656",
+          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
+          "shop_id": "kodawari-y",
+          "shop_name": "暮らし健康ネット館 Yahoo!店",
+          "price_jpy": 6980,
+          "jan_code": "4967576406321",
+          "url": "https://store.shopping.yahoo.co.jp/kodawari-y/m7137656.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sukusuku_m7137656",
+          "title": "加湿器  おしゃれ  アロマ  卓上  オフィス  ハイブリッド式  一人暮らし  加湿  乾燥  ハイブリッド加湿器  PH-UH35  アイリスオーヤマ(D)  新生活",
+          "shop_id": "sukusuku",
+          "shop_name": "収納宅配館 Yahoo!店",
+          "price_jpy": 6980,
+          "jan_code": "4967576406321",
+          "url": "https://store.shopping.yahoo.co.jp/sukusuku/m7137656.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1050,6 +1291,18 @@
           "price_jpy": 6980,
           "jan_code": "4967576406321",
           "url": "https://store.shopping.yahoo.co.jp/bestexcel/p7137656.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:insdenki-y_p7137656",
+          "title": "加湿器 スチーム式 超音波式 ハイブリッド式 おしゃれ 小型 アロマ 大容量 省エネ 節電 4.5L アイリスオーヤマ PH-UH35-W おすすめ",
+          "shop_id": "insdenki-y",
+          "shop_name": "ウエノ電器 Yahoo!店",
+          "price_jpy": 6980,
+          "jan_code": "4967576406321",
+          "url": "https://store.shopping.yahoo.co.jp/insdenki-y/p7137656.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1102,18 +1355,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:ecjoyecj30_21813170",
-          "title": "PHILIPPS フィリップス ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト(HX7110/04)",
-          "shop_id": "ecjoyecj30",
-          "shop_name": "エクセレントショップ",
-          "price_jpy": 13753,
-          "jan_code": "8720689046473",
-          "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21813170.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:ecjoyecj28_21813170",
           "title": "PHILIPPS フィリップス ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト(HX7110/04)",
           "shop_id": "ecjoyecj28",
@@ -1121,6 +1362,18 @@
           "price_jpy": 13753,
           "jan_code": "8720689046473",
           "url": "https://store.shopping.yahoo.co.jp/ecjoyecj28/21813170.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:ecjoyecj30_21813170",
+          "title": "PHILIPPS フィリップス ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト(HX7110/04)",
+          "shop_id": "ecjoyecj30",
+          "shop_name": "エクセレントショップ",
+          "price_jpy": 13753,
+          "jan_code": "8720689046473",
+          "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21813170.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1150,6 +1403,18 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:best-tecc_3467233011",
+          "title": "フィリップス HX7110／04 ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト",
+          "shop_id": "best-tecc",
+          "shop_name": "ベストテック ヤフー店",
+          "price_jpy": 14727,
+          "jan_code": "8720689046473",
+          "url": "https://store.shopping.yahoo.co.jp/best-tecc/3467233011.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:kimuraya-select_3467233011",
           "title": "フィリップス HX7110／04 ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト",
           "shop_id": "kimuraya-select",
@@ -1157,18 +1422,6 @@
           "price_jpy": 14727,
           "jan_code": "8720689046473",
           "url": "https://store.shopping.yahoo.co.jp/kimuraya-select/3467233011.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:yamada-denki_3467233011",
-          "title": "フィリップス HX7110／04 ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト",
-          "shop_id": "yamada-denki",
-          "shop_name": "ヤマダデンキ Yahoo!店",
-          "price_jpy": 14727,
-          "jan_code": "8720689046473",
-          "url": "https://store.shopping.yahoo.co.jp/yamada-denki/3467233011.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1186,6 +1439,18 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:yamada-denki_3467233011",
+          "title": "フィリップス HX7110／04 ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト",
+          "shop_id": "yamada-denki",
+          "shop_name": "ヤマダデンキ Yahoo!店",
+          "price_jpy": 14727,
+          "jan_code": "8720689046473",
+          "url": "https://store.shopping.yahoo.co.jp/yamada-denki/3467233011.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:best-denki_3467233011",
           "title": "フィリップス HX7110／04 ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト",
           "shop_id": "best-denki",
@@ -1193,18 +1458,6 @@
           "price_jpy": 14727,
           "jan_code": "8720689046473",
           "url": "https://store.shopping.yahoo.co.jp/best-denki/3467233011.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:best-tecc_3467233011",
-          "title": "フィリップス HX7110／04 ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト",
-          "shop_id": "best-tecc",
-          "shop_name": "ベストテック ヤフー店",
-          "price_jpy": 14727,
-          "jan_code": "8720689046473",
-          "url": "https://store.shopping.yahoo.co.jp/best-tecc/3467233011.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1454,332 +1707,608 @@
     {
       "key": [
         "jan",
-        "4967576831123"
+        "4550719176146"
       ],
-      "total_available": 23,
-      "returned": 23,
-      "truncated": false,
+      "total_available": 53,
+      "returned": 50,
+      "truncated": true,
       "offers": [
         {
-          "id": "yahoo:emedama_4967576831123",
-          "title": "アイリスオーヤマ SCD-124PD-NH クリーナー ゴミ収集ドック 新生活 コンパクト 軽量 小型 軽い",
-          "shop_id": "emedama",
-          "shop_name": "カメラのキタムラヤフー店",
-          "price_jpy": 29190,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/emedama/4967576831123.html",
+          "id": "yahoo:osharecafe_1216730",
+          "title": "パナソニック EH-NE7P-H ストーングレー イオニティ[ionity][ヘアドライヤー ヘアケア][Panasonic][別途延長保証契約可能][別途延長保証契約可能][送料無料]",
+          "shop_id": "osharecafe",
+          "shop_name": "おしゃれcafe",
+          "price_jpy": 7703,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/osharecafe/1216730.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:murauchi3_4967576831123",
-          "title": "IRIS OHYAMA アイリスオーヤマ ■掃除機 コードレス 充電式サイクロンスティッククリーナ SCD-124PD NH ノルディックグレー",
+          "id": "yahoo:wink-digital_277547",
+          "title": "Panasonic　ドライヤー・ヘアアイロン　イオニティ EH-NE7P-H [ストーングレー]",
+          "shop_id": "wink-digital",
+          "shop_name": "ウインクデジタル ヤフー店",
+          "price_jpy": 7754,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/wink-digital/277547.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:life-marketkyoto_eh-ne7p-h",
+          "title": "Panasonic パナソニック EH-NE7P-H ヘアードライヤー イオニティ ionity ストーングレー",
+          "shop_id": "life-marketkyoto",
+          "shop_name": "ライフマーケットYahoo!店",
+          "price_jpy": 7848,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/life-marketkyoto/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-price_eh-ne7p-h",
+          "title": "ヘアードライヤー Wミネラル＆マイナスイオン 大風量 パナソニック ionity(イオニティ) ストーングレー EH-NE7P-H Panasonic",
+          "shop_id": "d-price",
+          "shop_name": "生活家電ディープライス",
+          "price_jpy": 7848,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/d-price/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:life-ma_eh-ne7p-h",
+          "title": "Panasonic パナソニック EH-NE7P-H ヘアードライヤー イオニティ ionity ストーングレー",
+          "shop_id": "life-ma",
+          "shop_name": "ライフマーケットPLUS Yahoo!店",
+          "price_jpy": 7848,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/life-ma/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-price-ys_eh-ne7p-h",
+          "title": "EH-NE7P-H Panasonic パナソニック ionity(イオニティ) ヘアードライヤー Wミネラル＆マイナスイオン 大風量 ストーングレー",
+          "shop_id": "d-price-ys",
+          "shop_name": "生活家電ディープライス ヤフーショッピング店",
+          "price_jpy": 7848,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/d-price-ys/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:l-nana_eh-ne7p-h",
+          "title": "EH-NE7P-H パナソニック ヘアードライヤー ストーングレー ionity（イオニティ） Wミネラル＆マイナスイオン Panasonic",
+          "shop_id": "l-nana",
+          "shop_name": "LifeStage Nana! Yahoo!店",
+          "price_jpy": 7850,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/l-nana/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kaden-sakura_eh-ne7p-h",
+          "title": "EH-NE7P-H パナソニック ヘアードライヤー ストーングレー ionity（イオニティ） Wミネラル＆マイナスイオン Panasonic",
+          "shop_id": "kaden-sakura",
+          "shop_name": "家電のSAKURA",
+          "price_jpy": 7850,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/kaden-sakura/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:n-chacha_eh-ne7p-h",
+          "title": "EH-NE7P-H パナソニック ヘアードライヤー ストーングレー ionity（イオニティ） Wミネラル＆マイナスイオン Panasonic",
+          "shop_id": "n-chacha",
+          "shop_name": "日本橋CHACHA!ヤフー店",
+          "price_jpy": 7850,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/n-chacha/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:pc-akindo_eh-ne7p-h",
+          "title": "パナソニック ヘアードライヤー イオニティ EH-NE7P-H ストーングレー Panasonic",
+          "shop_id": "pc-akindo",
+          "shop_name": "PCあきんど",
+          "price_jpy": 7898,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/pc-akindo/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:aprice_4550719176146",
+          "title": "イオニティ ドライヤー EH-NE7P-H パナソニック ミネラル 速乾 大風量 マイナスイオン おしゃれ プレゼント 誕生日 母の日 敬老の日 クリスマス",
+          "shop_id": "aprice",
+          "shop_name": "XPRICE Yahoo!店",
+          "price_jpy": 7899,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:compmoto_4550719176146",
+          "title": "パナソニック(家電) ヘアードライヤー イオニティ(ストーングレー) 目安在庫=○",
+          "shop_id": "compmoto",
+          "shop_name": "いぃべあー ヤフー店",
+          "price_jpy": 8026,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/compmoto/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:compmoto-y_4550719176146",
+          "title": "パナソニック(家電) ヘアードライヤー イオニティ(ストーングレー) 目安在庫=○",
+          "shop_id": "compmoto-y",
+          "shop_name": "コンプモト ヤフー店",
+          "price_jpy": 8046,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/compmoto-y/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:murauchi3_4550719176146",
+          "title": "Panasonic パナソニック EH-NE7P-H ストーングレー ヘアードライヤー イオニティ 風の力で速く乾く",
           "shop_id": "murauchi3",
           "shop_name": "NEXT!",
-          "price_jpy": 29200,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/murauchi3/4967576831123.html",
+          "price_jpy": 8047,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/murauchi3/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:jetprice_b942lb",
-          "title": "アイリスオーヤマ 充電式サイクロンスティッククリーナー コードレス ゴミ回収ドック付き SCD-124PD-NH",
-          "shop_id": "jetprice",
-          "shop_name": "JetPrice",
-          "price_jpy": 32679,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/jetprice/b942lb.html",
+          "id": "yahoo:excellar-plus_1100067843",
+          "title": "Panasonic イオニティ ヘアードライヤー EH-NE7P-H ストーングレー",
+          "shop_id": "excellar-plus",
+          "shop_name": "エクセラープラス",
+          "price_jpy": 8050,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/excellar-plus/1100067843.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:cocodecow_y957lj",
-          "title": "アイリスオーヤマ 充電式サイクロンスティッククリーナー コードレス ゴミ回収ドック付き SCD-124PD-NH",
-          "shop_id": "cocodecow",
-          "shop_name": "ココデカウ",
-          "price_jpy": 32780,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/cocodecow/y957lj.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:irisplaza_212764",
-          "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド スティッククリーナー SCD-124PD-NH * 安心延長保証対象",
-          "shop_id": "irisplaza",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 32800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/212764.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:murauchi_4967576831123",
-          "title": "IRIS OHYAMA アイリスオーヤマ ■掃除機 コードレス 充電式サイクロンスティッククリーナ SCD-124PD NH ノルディックグレー",
+          "id": "yahoo:murauchi_4550719176146",
+          "title": "Panasonic パナソニック EH-NE7P-H ストーングレー ヘアードライヤー イオニティ 風の力で速く乾く",
           "shop_id": "murauchi",
           "shop_name": "murauchi.co.jp",
-          "price_jpy": 34800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/murauchi/4967576831123.html",
+          "price_jpy": 8142,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/murauchi/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:akibaoo_4967576831123",
-          "title": "アイリスオーヤマ SCD-124PD-NH 212764 充電式サイクロンスティッククリーナー ゴミ回収ドック付 メーカー直送 代引不可 北海道沖縄離島不可",
-          "shop_id": "akibaoo",
-          "shop_name": "あきばおー ヤフーショップ",
-          "price_jpy": 37520,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/akibaoo/4967576831123.html",
+          "id": "yahoo:ebest_4550719176146",
+          "title": "パナソニック(Panasonic) EH-NE7P-H ストーングレー  ヘアードライヤー イオニティ",
+          "shop_id": "ebest",
+          "shop_name": "イーベスト",
+          "price_jpy": 8331,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/ebest/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:gioncard_scd-124pd-nh",
-          "title": "掃除機 アイリスオーヤマ サイクロン コードレス スティッククリーナー ゴミ回収ドック付き SCD-124PD-NH ノルディックグレー /srm",
-          "shop_id": "gioncard",
-          "shop_name": "スーパーぎおん ヤフーショップ",
-          "price_jpy": 38500,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/gioncard/scd-124pd-nh.html",
+          "id": "yahoo:onesmart_4550719176146",
+          "title": "パナソニック(Panasonic) EH-NE7P-H ストーングレー  ヘアードライヤー イオニティ",
+          "shop_id": "onesmart",
+          "shop_name": "ワンズマートYahoo!ショッピング店",
+          "price_jpy": 8331,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/onesmart/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:gion_scd-124pd-nh",
-          "title": "掃除機 アイリスオーヤマ サイクロン コードレス スティッククリーナー ゴミ回収ドック付き SCD-124PD-NH ノルディックグレー",
+          "id": "yahoo:tokka_4550719176146",
+          "title": "パナソニック(Panasonic) EH-NE7P-H ストーングレー  ヘアードライヤー イオニティ",
+          "shop_id": "tokka",
+          "shop_name": "特価COM",
+          "price_jpy": 8331,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/tokka/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:eccurrent_4550719176146",
+          "title": "パナソニック(Panasonic) EH-NE7P-H ストーングレー  ヘアードライヤー イオニティ",
+          "shop_id": "eccurrent",
+          "shop_name": "ECカレント",
+          "price_jpy": 8331,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/eccurrent/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:pc-akindo-y_eh-ne7p-h",
+          "title": "パナソニック ヘアードライヤー イオニティ EH-NE7P-H ストーングレー Panasonic",
+          "shop_id": "pc-akindo-y",
+          "shop_name": "PCあきんどデジタル館",
+          "price_jpy": 8338,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/pc-akindo-y/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:emon-shop_eh-ne7p-h",
+          "title": "パナソニック ヘアードライヤー イオニティ EH-NE7P-H ストーングレー Panasonic",
+          "shop_id": "emon-shop",
+          "shop_name": "家電と雑貨のemon(えもん)",
+          "price_jpy": 8338,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/emon-shop/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:bestone1_yk10168-a2611",
+          "title": "パナソニック ドライヤー EH-NE7P-H ストーングレー イオニティ Wミネラル＆マイナスイオン搭載 速乾 大風量",
+          "shop_id": "bestone1",
+          "shop_name": "ベストワン",
+          "price_jpy": 8340,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/bestone1/yk10168-a2611.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:esco-lightec_ehne7ph",
+          "title": "パナソニック EH-NE7P-H ヘアードライヤー イオニティ ダブルミネラル&amp;マイナスイオン 3段階モード切替 ストーングレー EHNE7PH 「送料無料」",
+          "shop_id": "esco-lightec",
+          "shop_name": "イーライン",
+          "price_jpy": 8475,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/esco-lightec/ehne7ph.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:gion_eh-ne7p-h",
+          "title": "パナソニック EH-NE7P-H イオニティ ドライヤー Wミネラル UVケア 大風量 速乾 低温ケア 軽量 ストーングレー",
           "shop_id": "gion",
           "shop_name": "ぎおん",
-          "price_jpy": 38500,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/gion/scd-124pd-nh.html",
+          "price_jpy": 8476,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/gion/eh-ne7p-h.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:sofort_212764",
-          "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド スティッククリーナー SCD-124PD-NH *",
-          "shop_id": "sofort",
-          "shop_name": "家具インテリア館Yahoo!店",
-          "price_jpy": 39800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/sofort/212764.html",
+          "id": "yahoo:sake-premoa_4550719176146",
+          "title": "イオニティ ドライヤー EH-NE7P-H パナソニック ミネラル 速乾 大風量 マイナスイオン おしゃれ プレゼント 誕生日 母の日 敬老の日 クリスマス",
+          "shop_id": "sake-premoa",
+          "shop_name": "総合通販PREMOA Yahoo!店",
+          "price_jpy": 8510,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:vivashop_60028578",
-          "title": "アイリスオーヤマ 充電式サイクロンスティッククリーナー　SCD-124PD-NH 幅237mm×奥行195mm×高さ970mm ノルディックグレー ビバホーム",
-          "shop_id": "vivashop",
-          "shop_name": "ビバホーム オンライン ヤフー店",
-          "price_jpy": 40194,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/vivashop/60028578.html",
+          "id": "yahoo:largo1991_fk10168-a2611",
+          "title": "パナソニック ドライヤー EH-NE7P-H ストーングレー イオニティ Wミネラル＆マイナスイオン搭載 速乾 大風量",
+          "shop_id": "largo1991",
+          "shop_name": "LARGO Yahoo!店",
+          "price_jpy": 8524,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/largo1991/fk10168-a2611.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:plusyu_4967576831123",
-          "title": "アイリスオーヤマ SCD-124PD-NH 充電式サイクロンスティッククリーナー ゴミ収集ドック付き ノルディックグレー…",
+          "id": "yahoo:etrend-y_1304211",
+          "title": "ヘアードライヤー パナソニック EH-NE7P-H [ヘアードライヤー イオニティ(ストーングレー)]",
+          "shop_id": "etrend-y",
+          "shop_name": "イートレンドヤフー店",
+          "price_jpy": 8550,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/etrend-y/1304211.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:nanos_4550719176146",
+          "title": "ヘアードライヤー イオニティ(ストーングレー) 目安在庫=○",
+          "shop_id": "nanos",
+          "shop_name": "ナノズ ヤフー店",
+          "price_jpy": 8594,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/nanos/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:i-shop-sakura_eh-ne7p-h",
+          "title": "パナソニック ヘアドライヤー イオニティ 大風量 EH-NE7P-H ストーングレー ダブルミネラル＆マイナスイオン",
+          "shop_id": "i-shop-sakura",
+          "shop_name": "i-shopさくら Yahoo!店",
+          "price_jpy": 8600,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/i-shop-sakura/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:excellar_1100067843",
+          "title": "Panasonic イオニティ ヘアードライヤー EH-NE7P-H ストーングレー",
+          "shop_id": "excellar",
+          "shop_name": "エクセラー",
+          "price_jpy": 8650,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/excellar/1100067843.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:y-sofmap_4550719176146",
+          "title": "Panasonic(パナソニック) ヘアードライヤー ionity（イオニティ） ストーングレー EH-NE7P-H",
+          "shop_id": "y-sofmap",
+          "shop_name": "ソフマップ Yahoo!店",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/y-sofmap/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:ksdenki_4550719176146",
+          "title": "Panasonic（パナソニック） EH-NE7P-H ヘアードライヤー　イオニティ ストーングレー",
+          "shop_id": "ksdenki",
+          "shop_name": "ケーズデンキ Yahoo!ショップ",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/ksdenki/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:y-kojima_4550719176146",
+          "title": "パナソニック　Panasonic　ヘアードライヤー ionity(イオニティ) ストーングレー　EH-NE7P-H",
+          "shop_id": "y-kojima",
+          "shop_name": "コジマYahoo!店",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/y-kojima/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:joshin_4550719176146-23-7079",
+          "title": "パナソニック ヘアドライヤー(ストーングレー) Panasonic Beauty ionity EH-NE7P-H 返品種別A",
+          "shop_id": "joshin",
+          "shop_name": "Joshin web",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/joshin/4550719176146-23-7079.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:yamada-denki_6791999011",
+          "title": "パナソニック EH-NE7P-H ヘアードライヤー イオニティ ダブルミネラル＆マイナスイオン 3段階モード切替 ストーングレー",
+          "shop_id": "yamada-denki",
+          "shop_name": "ヤマダデンキ Yahoo!店",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/yamada-denki/6791999011.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:best-denki_6791999011",
+          "title": "パナソニック EH-NE7P-H ヘアードライヤー イオニティ ダブルミネラル＆マイナスイオン 3段階モード切替 ストーングレー",
+          "shop_id": "best-denki",
+          "shop_name": "ベスト電器Yahoo!店",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/best-denki/6791999011.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:best-tecc_6791999011",
+          "title": "パナソニック EH-NE7P-H ヘアードライヤー イオニティ ダブルミネラル＆マイナスイオン 3段階モード切替 ストーングレー",
+          "shop_id": "best-tecc",
+          "shop_name": "ベストテック ヤフー店",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/best-tecc/6791999011.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kimuraya-select_6791999011",
+          "title": "パナソニック EH-NE7P-H ヘアードライヤー イオニティ ダブルミネラル＆マイナスイオン 3段階モード切替 ストーングレー",
+          "shop_id": "kimuraya-select",
+          "shop_name": "キムラヤYahoo!店",
+          "price_jpy": 8690,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/kimuraya-select/6791999011.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:maxzen_4550719176146",
+          "title": "イオニティ ドライヤー EH-NE7P-H パナソニック ミネラル 速乾 大風量 マイナスイオン おしゃれ プレゼント 誕生日 母の日 敬老の日 クリスマス",
+          "shop_id": "maxzen",
+          "shop_name": "MAXZEN Direct Yahoo!店",
+          "price_jpy": 8840,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/maxzen/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:masanidenki_panasonic-eh-ne7p-h",
+          "title": "パナソニックEH-NE7P-Hヘアードライヤー イオニティ",
+          "shop_id": "masanidenki",
+          "shop_name": "マサニ電気株式会社 Yahoo!店",
+          "price_jpy": 9180,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/masanidenki/panasonic-eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:gioncard_eh-ne7p-h",
+          "title": "パナソニック EH-NE7P-H イオニティ ドライヤー Wミネラル UVケア 大風量 速乾 低温ケア 軽量 ストーングレー/srm",
+          "shop_id": "gioncard",
+          "shop_name": "スーパーぎおん ヤフーショップ",
+          "price_jpy": 9247,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/gioncard/eh-ne7p-h.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:cuticle_4550719176146",
+          "title": "パナソニック(Panasonic) ヘアードライヤー イオニティ EH-NE7P-H ストーングレー",
+          "shop_id": "cuticle",
+          "shop_name": "キューティクルスタイル",
+          "price_jpy": 9299,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/cuticle/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:beisiadenki_4550719176146",
+          "title": "パナソニック ヘアドライヤー イオニティ EH-NE7P-H ストーングレー 大風量 速乾 マイナスイオン 美容家電",
+          "shop_id": "beisiadenki",
+          "shop_name": "Bサプライズ(ベイシア電器)",
+          "price_jpy": 9480,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/beisiadenki/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:b-surprisep_4550719176146",
+          "title": "パナソニック ヘアドライヤー イオニティ EH-NE7P-H ストーングレー 大風量 速乾 マイナスイオン 美容家電",
+          "shop_id": "b-surprisep",
+          "shop_name": "B-サプライズ",
+          "price_jpy": 9480,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/b-surprisep/4550719176146.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:plusyu_4550719176146",
+          "title": "Panasonic EH-NE7P-H ヘアードライヤー イオニティ（ストーングレー）",
           "shop_id": "plusyu",
           "shop_name": "PLUS YU",
-          "price_jpy": 44800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/plusyu/4967576831123.html",
+          "price_jpy": 9620,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/plusyu/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:hc7_4967576831123",
-          "title": "充電式サイクロンスティッククリーナー ゴミ回収ドック付き ノルディックグレー SCD-124PD-NH (コードレス掃除機 超軽量 アイリスオーヤマ) 爆買",
-          "shop_id": "hc7",
-          "shop_name": "DIY.com",
-          "price_jpy": 44800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/hc7/4967576831123.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:pc-express_4967576831123",
-          "title": "アイリスオーヤマ SCD-124PD-NH 充電式サイクロンスティッククリーナー ゴミ収集ドック付き ノルディックグレー…",
+          "id": "yahoo:pc-express_4550719176146",
+          "title": "Panasonic EH-NE7P-H ヘアードライヤー イオニティ（ストーングレー）",
           "shop_id": "pc-express",
           "shop_name": "PC&家電CaravanYU Yahoo!店",
-          "price_jpy": 44800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/pc-express/4967576831123.html",
+          "price_jpy": 9620,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/pc-express/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:insair-y_212764",
-          "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド SCD-124PD-NH スティッククリーナー *",
-          "shop_id": "insair-y",
-          "shop_name": "照明とエアコン イエプロYahoo!店",
-          "price_jpy": 49800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/insair-y/212764.html",
+          "id": "yahoo:wazaayi-store_eh-ne7p",
+          "title": "パナソニック ヘアードライヤー イオニティ EH-NE7P 交流式 大風量 速乾 ツヤのある髪 マイナスイオン ドライアー  温風 ビューティ パワフル",
+          "shop_id": "wazaayi-store",
+          "shop_name": "ワザあり買い物大事典",
+          "price_jpy": 9790,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/wazaayi-store/eh-ne7p.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:gardenliving-y_212764",
-          "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド スティッククリーナー SCD-124PD-NH *",
-          "shop_id": "gardenliving-y",
-          "shop_name": "DENDEN Yahoo!店",
-          "price_jpy": 49800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/gardenliving-y/212764.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:inskagu-y_212764",
-          "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド SCD-124PD-NH スティッククリーナー *",
-          "shop_id": "inskagu-y",
-          "shop_name": "快適インテリアYahoo!店",
-          "price_jpy": 49800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/inskagu-y/212764.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:insdenki-y_212764",
-          "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド SCD-124PD-NH スティッククリーナー *",
-          "shop_id": "insdenki-y",
-          "shop_name": "ウエノ電器 Yahoo!店",
-          "price_jpy": 49800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/insdenki-y/212764.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:joylight_212764",
-          "title": "【新発売】掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 スティッククリーナー SCD-124PD-NH *",
-          "shop_id": "joylight",
-          "shop_name": "マイルーム Yahoo!店",
-          "price_jpy": 49800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/joylight/212764.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:petkan_212764",
-          "title": "掃除機 コードレス 軽量 クリーナー アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式  スティッククリーナー SCD-124PD-NH *",
-          "shop_id": "petkan",
-          "shop_name": "メガストア Yahoo!店",
-          "price_jpy": 49800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/petkan/212764.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:bestexcel_212764",
-          "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド SCD-124PD-NH スティッククリーナー *",
-          "shop_id": "bestexcel",
-          "shop_name": "快適ホームライフ Yahoo!店",
-          "price_jpy": 49800,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/bestexcel/212764.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:podpark_4967576831123",
-          "title": "アイリスオーヤマ SCD-124PD-NH 充電式サイクロンスティッククリーナー ゴミ収集ドック付き ノルディックグレー…",
-          "shop_id": "podpark",
-          "shop_name": "PodPark Yahoo!店",
-          "price_jpy": 52705,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/podpark/4967576831123.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:diy-tool_i14-23444",
-          "title": "アイリスオーヤマ 212764 充電式サイクロンスティッククリーナー ゴミ回収ドック付 SCD-124PD-NH 1台",
+          "id": "yahoo:diy-tool_p407-0019",
+          "title": "パナソニック ヘアードライヤー イオニティ ストーングレー 高さ21.8×幅18.4×奥行8.5cm EH-NE7P-H 1点",
           "shop_id": "diy-tool",
           "shop_name": "DIY FACTORY ONLINE SHOP",
-          "price_jpy": 54890,
-          "jan_code": "4967576831123",
-          "url": "https://store.shopping.yahoo.co.jp/diy-tool/i14-23444.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        }
-      ]
-    },
-    {
-      "key": [
-        "model",
-        "delonghi",
-        "ecam22062b"
-      ],
-      "total_available": 3,
-      "returned": 3,
-      "truncated": false,
-      "offers": [
-        {
-          "id": "yahoo:delonghi_0132250203",
-          "title": "コーヒーメーカー デロンギ マグニフィカ スタート 全自動コーヒーマシン ECAM22062B delonghi 公式 全自動 豆 コーヒーマシーン ミルク",
-          "shop_id": "delonghi",
-          "shop_name": "デロンギ公式Yahoo!ショッピング店",
-          "price_jpy": 94280,
-          "jan_code": "",
-          "url": "https://store.shopping.yahoo.co.jp/delonghi/0132250203.html",
+          "price_jpy": 10197,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/diy-tool/p407-0019.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
         },
         {
-          "id": "yahoo:d-rise2_p000000894243",
-          "title": "★DeLonghi / デロンギ マグニフィカ スタート ECAM22062B [ブラック]【コーヒーメーカー】【送料無料】",
-          "shop_id": "d-rise2",
-          "shop_name": "ディーライズ2号",
-          "price_jpy": 106920,
-          "jan_code": "4988371024831",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000894243.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:d-rise_p000000894243",
-          "title": "★DeLonghi / デロンギ マグニフィカ スタート ECAM22062B [ブラック]【コーヒーメーカー】【送料無料】",
-          "shop_id": "d-rise",
-          "shop_name": "ディーライズ",
-          "price_jpy": 109500,
-          "jan_code": "4988371024831",
-          "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000894243.html",
+          "id": "yahoo:hitline_4550719176146",
+          "title": "パナソニック ヘアードライヤー イオニティ(ストーングレー) EH-NE7P-H",
+          "shop_id": "hitline",
+          "shop_name": "ヒットライン",
+          "price_jpy": 10467,
+          "jan_code": "4550719176146",
+          "url": "https://store.shopping.yahoo.co.jp/hitline/4550719176146.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1816,13 +2345,6 @@
     {
       "key": [
         "jan",
-        "4550719010105"
-      ],
-      "code": "INVALID_HIT"
-    },
-    {
-      "key": [
-        "jan",
         "4904710450154"
       ],
       "code": "INVALID_HIT"
@@ -1831,6 +2353,13 @@
       "key": [
         "jan",
         "4550719176153"
+      ],
+      "code": "INVALID_HIT"
+    },
+    {
+      "key": [
+        "jan",
+        "4550719176177"
       ],
       "code": "INVALID_HIT"
     }
@@ -1858,41 +2387,19 @@
       "status": "query_error",
       "error": "INVALID_HIT"
     },
-    "yahoo:joshin_4550719010105-23-5907": {
-      "id": "yahoo:joshin_4550719010105-23-5907",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4550719010105"
-      ],
-      "candidate_price_jpy": 26975,
-      "status": "query_error",
-      "error": "INVALID_HIT"
-    },
-    "yahoo:denkichiweb_4550719010105": {
-      "id": "yahoo:denkichiweb_4550719010105",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4550719010105"
-      ],
-      "candidate_price_jpy": 28003,
-      "status": "query_error",
-      "error": "INVALID_HIT"
-    },
-    "yahoo:akibasoko_4549995635232": {
-      "id": "yahoo:akibasoko_4549995635232",
+    "yahoo:digitalisland_4549995635232": {
+      "id": "yahoo:digitalisland_4549995635232",
       "query_type": "jan",
       "query_key": [
         "jan",
         "4549995635232"
       ],
       "candidate_price_jpy": 35800,
-      "total_available": 40,
-      "returned": 40,
+      "total_available": 38,
+      "returned": 38,
       "truncated": false,
-      "matched_listing_count": 29,
-      "comparison_shop_count": 26,
+      "matched_listing_count": 27,
+      "comparison_shop_count": 24,
       "other_shop_lowest_jpy": 12900,
       "lowest_observed_jpy": 12900,
       "cross_shop_advantage_percent": 0,
@@ -1928,17 +2435,17 @@
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35578,
+          "price_jpy": 35579,
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
         {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 35579,
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "id": "yahoo:noahshoping_4549995635232",
+          "title": "『新品』Apple(アップル)AirPods Pro 第3世代 MFHP4J/A",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 35580,
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         }
@@ -1957,11 +2464,11 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35925,
-      "total_available": 40,
-      "returned": 40,
+      "total_available": 38,
+      "returned": 38,
       "truncated": false,
-      "matched_listing_count": 29,
-      "comparison_shop_count": 26,
+      "matched_listing_count": 27,
+      "comparison_shop_count": 24,
       "other_shop_lowest_jpy": 12900,
       "lowest_observed_jpy": 12900,
       "cross_shop_advantage_percent": 0,
@@ -1997,17 +2504,17 @@
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35578,
+          "price_jpy": 35579,
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
         {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 35579,
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "id": "yahoo:noahshoping_4549995635232",
+          "title": "『新品』Apple(アップル)AirPods Pro 第3世代 MFHP4J/A",
+          "shop_name": "ノア商社Yahoo!店",
+          "price_jpy": 35580,
+          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         }
@@ -2018,6 +2525,75 @@
         "risk_or_spec_conflict": 11
       }
     },
+    "yahoo:denkichiweb_4549980797280": {
+      "id": "yahoo:denkichiweb_4549980797280",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4549980797280"
+      ],
+      "candidate_price_jpy": 34226,
+      "total_available": 23,
+      "returned": 23,
+      "truncated": false,
+      "matched_listing_count": 21,
+      "comparison_shop_count": 21,
+      "other_shop_lowest_jpy": 28050,
+      "lowest_observed_jpy": 28050,
+      "cross_shop_advantage_percent": 0,
+      "cheaper_offers": [
+        {
+          "id": "yahoo:kaikyou_4549980797280",
+          "title": "【新品】パナソニック Technics EAH-AZ100-K [ブラック]【日曜日以外即日発送】【送料無料】",
+          "shop_name": "モバイル販売",
+          "price_jpy": 28050,
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549980797280.html",
+          "jan_code": "4549980797280",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:d-rise2_p000000898508",
+          "title": "★Panasonic / パナソニック 完全ワイヤレスイヤホン Technics EAH-AZ100-K [ブラック]【イヤホン・ヘッドホン】【送料無料】",
+          "shop_name": "ディーライズ2号",
+          "price_jpy": 28070,
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000898508.html",
+          "jan_code": "4549980797280",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:n-chacha_eah-az100-k",
+          "title": "【今なら5年延長保証加入が無料】EAH-AZ100-K パナソニック ワイヤレスステレオインサイドホン ブラック Technics テクニクス 完全ワイヤレスイヤホン",
+          "shop_name": "日本橋CHACHA!ヤフー店",
+          "price_jpy": 28200,
+          "url": "https://store.shopping.yahoo.co.jp/n-chacha/eah-az100-k.html",
+          "jan_code": "4549980797280",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kaden-sakura_eah-az100-k",
+          "title": "【今なら5年延長保証加入が無料】EAH-AZ100-K パナソニック ワイヤレスステレオインサイドホン ブラック Technics テクニクス 完全ワイヤレスイヤホン",
+          "shop_name": "家電のSAKURA",
+          "price_jpy": 28200,
+          "url": "https://store.shopping.yahoo.co.jp/kaden-sakura/eah-az100-k.html",
+          "jan_code": "4549980797280",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:l-nana_eah-az100-k",
+          "title": "【今なら5年延長保証加入が無料】EAH-AZ100-K パナソニック ワイヤレスステレオインサイドホン ブラック Technics テクニクス 完全ワイヤレスイヤホン",
+          "shop_name": "LifeStage Nana! Yahoo!店",
+          "price_jpy": 28200,
+          "url": "https://store.shopping.yahoo.co.jp/l-nana/eah-az100-k.html",
+          "jan_code": "4549980797280",
+          "risk_flags": []
+        }
+      ],
+      "own_confirmed": true,
+      "status": "cheaper_found",
+      "excluded": {
+        "risk_or_spec_conflict": 2
+      }
+    },
     "yahoo:densidonya_4549995519921": {
       "id": "yahoo:densidonya_4549995519921",
       "query_type": "jan",
@@ -2026,8 +2602,8 @@
         "4549995519921"
       ],
       "candidate_price_jpy": 21990,
-      "total_available": 31,
-      "returned": 31,
+      "total_available": 30,
+      "returned": 30,
       "truncated": false,
       "matched_listing_count": 28,
       "comparison_shop_count": 26,
@@ -2075,7 +2651,7 @@
           "id": "yahoo:digitalisland_4549995519921",
           "title": "【年末年始プレゼント】【新品未開封】 Apple AirPods 4 MXP93J/A　[ノイズキャンセリング版]  4549995519921",
           "shop_name": "digitalisland",
-          "price_jpy": 20579,
+          "price_jpy": 20779,
           "url": "https://store.shopping.yahoo.co.jp/digitalisland/4549995519921.html",
           "jan_code": "4549995519921",
           "risk_flags": []
@@ -2084,7 +2660,7 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 3
+        "risk_or_spec_conflict": 2
       }
     },
     "yahoo:irisplaza_7137656f": {
@@ -2165,20 +2741,20 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:ecjoyecj30_21813170",
-          "title": "PHILIPPS フィリップス ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト(HX7110/04)",
-          "shop_name": "エクセレントショップ",
-          "price_jpy": 13753,
-          "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21813170.html",
-          "jan_code": "8720689046473",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:ecjoyecj28_21813170",
           "title": "PHILIPPS フィリップス ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト(HX7110/04)",
           "shop_name": "RING RING",
           "price_jpy": 13753,
           "url": "https://store.shopping.yahoo.co.jp/ecjoyecj28/21813170.html",
+          "jan_code": "8720689046473",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:ecjoyecj30_21813170",
+          "title": "PHILIPPS フィリップス ソニッケアー 電動歯ブラシ 音波水流式 クリーンモード搭載 ホワイト(HX7110/04)",
+          "shop_name": "エクセレントショップ",
+          "price_jpy": 13753,
+          "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21813170.html",
           "jan_code": "8720689046473",
           "risk_flags": []
         },
@@ -2207,57 +2783,66 @@
       "status": "query_error",
       "error": "INVALID_HIT"
     },
-    "yahoo:irisplaza_212764": {
-      "id": "yahoo:irisplaza_212764",
+    "yahoo:yamada-denki_6791999011": {
+      "id": "yahoo:yamada-denki_6791999011",
       "query_type": "jan",
       "query_key": [
         "jan",
-        "4967576831123"
+        "4550719176146"
       ],
-      "candidate_price_jpy": 32800,
-      "total_available": 23,
-      "returned": 23,
-      "truncated": false,
-      "matched_listing_count": 23,
-      "comparison_shop_count": 23,
-      "other_shop_lowest_jpy": 29190,
-      "lowest_observed_jpy": 29190,
+      "candidate_price_jpy": 8690,
+      "total_available": 53,
+      "returned": 50,
+      "truncated": true,
+      "matched_listing_count": 50,
+      "comparison_shop_count": 50,
+      "other_shop_lowest_jpy": 7703,
+      "lowest_observed_jpy": 7703,
       "cross_shop_advantage_percent": 0,
       "cheaper_offers": [
         {
-          "id": "yahoo:emedama_4967576831123",
-          "title": "アイリスオーヤマ SCD-124PD-NH クリーナー ゴミ収集ドック 新生活 コンパクト 軽量 小型 軽い",
-          "shop_name": "カメラのキタムラヤフー店",
-          "price_jpy": 29190,
-          "url": "https://store.shopping.yahoo.co.jp/emedama/4967576831123.html",
-          "jan_code": "4967576831123",
+          "id": "yahoo:osharecafe_1216730",
+          "title": "パナソニック EH-NE7P-H ストーングレー イオニティ[ionity][ヘアドライヤー ヘアケア][Panasonic][別途延長保証契約可能][別途延長保証契約可能][送料無料]",
+          "shop_name": "おしゃれcafe",
+          "price_jpy": 7703,
+          "url": "https://store.shopping.yahoo.co.jp/osharecafe/1216730.html",
+          "jan_code": "4550719176146",
           "risk_flags": []
         },
         {
-          "id": "yahoo:murauchi3_4967576831123",
-          "title": "IRIS OHYAMA アイリスオーヤマ ■掃除機 コードレス 充電式サイクロンスティッククリーナ SCD-124PD NH ノルディックグレー",
-          "shop_name": "NEXT!",
-          "price_jpy": 29200,
-          "url": "https://store.shopping.yahoo.co.jp/murauchi3/4967576831123.html",
-          "jan_code": "4967576831123",
+          "id": "yahoo:wink-digital_277547",
+          "title": "Panasonic　ドライヤー・ヘアアイロン　イオニティ EH-NE7P-H [ストーングレー]",
+          "shop_name": "ウインクデジタル ヤフー店",
+          "price_jpy": 7754,
+          "url": "https://store.shopping.yahoo.co.jp/wink-digital/277547.html",
+          "jan_code": "4550719176146",
           "risk_flags": []
         },
         {
-          "id": "yahoo:jetprice_b942lb",
-          "title": "アイリスオーヤマ 充電式サイクロンスティッククリーナー コードレス ゴミ回収ドック付き SCD-124PD-NH",
-          "shop_name": "JetPrice",
-          "price_jpy": 32679,
-          "url": "https://store.shopping.yahoo.co.jp/jetprice/b942lb.html",
-          "jan_code": "4967576831123",
+          "id": "yahoo:life-marketkyoto_eh-ne7p-h",
+          "title": "Panasonic パナソニック EH-NE7P-H ヘアードライヤー イオニティ ionity ストーングレー",
+          "shop_name": "ライフマーケットYahoo!店",
+          "price_jpy": 7848,
+          "url": "https://store.shopping.yahoo.co.jp/life-marketkyoto/eh-ne7p-h.html",
+          "jan_code": "4550719176146",
           "risk_flags": []
         },
         {
-          "id": "yahoo:cocodecow_y957lj",
-          "title": "アイリスオーヤマ 充電式サイクロンスティッククリーナー コードレス ゴミ回収ドック付き SCD-124PD-NH",
-          "shop_name": "ココデカウ",
-          "price_jpy": 32780,
-          "url": "https://store.shopping.yahoo.co.jp/cocodecow/y957lj.html",
-          "jan_code": "4967576831123",
+          "id": "yahoo:d-price_eh-ne7p-h",
+          "title": "ヘアードライヤー Wミネラル＆マイナスイオン 大風量 パナソニック ionity(イオニティ) ストーングレー EH-NE7P-H Panasonic",
+          "shop_name": "生活家電ディープライス",
+          "price_jpy": 7848,
+          "url": "https://store.shopping.yahoo.co.jp/d-price/eh-ne7p-h.html",
+          "jan_code": "4550719176146",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:life-ma_eh-ne7p-h",
+          "title": "Panasonic パナソニック EH-NE7P-H ヘアードライヤー イオニティ ionity ストーングレー",
+          "shop_name": "ライフマーケットPLUS Yahoo!店",
+          "price_jpy": 7848,
+          "url": "https://store.shopping.yahoo.co.jp/life-ma/eh-ne7p-h.html",
+          "jan_code": "4550719176146",
           "risk_flags": []
         }
       ],
@@ -2265,27 +2850,16 @@
       "status": "cheaper_found",
       "excluded": {}
     },
-    "yahoo:delonghi_0132250203": {
-      "id": "yahoo:delonghi_0132250203",
-      "query_type": "model",
+    "yahoo:yamada-denki_6791996010": {
+      "id": "yahoo:yamada-denki_6791996010",
+      "query_type": "jan",
       "query_key": [
-        "model",
-        "delonghi",
-        "ecam22062b"
+        "jan",
+        "4550719176177"
       ],
-      "candidate_price_jpy": 94280,
-      "total_available": 3,
-      "returned": 3,
-      "truncated": false,
-      "matched_listing_count": 3,
-      "comparison_shop_count": 0,
-      "other_shop_lowest_jpy": null,
-      "lowest_observed_jpy": null,
-      "cross_shop_advantage_percent": null,
-      "cheaper_offers": [],
-      "own_confirmed": false,
-      "status": "model_review_only",
-      "excluded": {}
+      "candidate_price_jpy": 5850,
+      "status": "query_error",
+      "error": "INVALID_HIT"
     },
     "yahoo:nitori-net_2113400069176": {
       "id": "yahoo:nitori-net_2113400069176",
