@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "PARTIAL",
-  "source_generated_at": "2026-12-25T13:54:40+00:00",
-  "generated_at": "2026-12-25T13:55:05.454652+00:00",
+  "source_generated_at": "2026-12-25T22:59:06+00:00",
+  "generated_at": "2026-12-25T22:59:36.246088+00:00",
   "request_budget": 12,
   "requests": 12,
   "planned_queries": 12,
@@ -139,18 +139,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:alljapan-online-shop_4549995519921",
-          "title": "大特価[保証未開始 未開封新品]AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載AirPods 4 ワイヤレスイヤホン APPLE 純正品",
-          "shop_id": "alljapan-online-shop",
-          "shop_name": "販売一丁目",
-          "price_jpy": 21500,
-          "jan_code": "4549995519921",
-          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519921.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:light-hikari_4549995519921",
           "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
           "shop_id": "light-hikari",
@@ -158,6 +146,18 @@
           "price_jpy": 21500,
           "jan_code": "4549995519921",
           "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:alljapan-online-shop_4549995519921",
+          "title": "大特価[保証未開始 未開封新品]AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載AirPods 4 ワイヤレスイヤホン APPLE 純正品",
+          "shop_id": "alljapan-online-shop",
+          "shop_name": "販売一丁目",
+          "price_jpy": 21500,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519921.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -571,18 +571,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:aprice_4549995635232",
-          "title": "APPLE MFHP4J/A AirPods Pro 3 完全ワイヤレスイヤホン",
-          "shop_id": "aprice",
-          "shop_name": "XPRICE Yahoo!店",
-          "price_jpy": 36800,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/aprice/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:densidonya_4549995635232",
           "title": "【新品】AirPods Pro 3 MFHP4J/A",
           "shop_id": "densidonya",
@@ -590,6 +578,18 @@
           "price_jpy": 36800,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:aprice_4549995635232",
+          "title": "APPLE MFHP4J/A AirPods Pro 3 完全ワイヤレスイヤホン",
+          "shop_id": "aprice",
+          "shop_name": "XPRICE Yahoo!店",
+          "price_jpy": 36800,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -855,6 +855,29 @@
     {
       "key": [
         "jan",
+        "4968929222599"
+      ],
+      "total_available": 1,
+      "returned": 1,
+      "truncated": false,
+      "offers": [
+        {
+          "id": "yahoo:jblstore_wave-beam2",
+          "title": "ワイヤレスイヤホン JBL WAVE BEAM 2【公式限定】 | Bluetooth5.3 ノイズキャンセリング 最大40時間 マルチポイント jbl",
+          "shop_id": "jblstore",
+          "shop_name": "JBL公式 Yahoo!店",
+          "price_jpy": 5500,
+          "jan_code": "4968929222599",
+          "url": "https://store.shopping.yahoo.co.jp/jblstore/wave-beam2.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        }
+      ]
+    },
+    {
+      "key": [
+        "jan",
         "4571651014112"
       ],
       "total_available": 5,
@@ -945,6 +968,18 @@
           "risk_flags": []
         },
         {
+          "id": "yahoo:daily-online_20251116160123-01440",
+          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
+          "shop_id": "daily-online",
+          "shop_name": "石田百貨",
+          "price_jpy": 8338,
+          "jan_code": "4974019149837",
+          "url": "https://store.shopping.yahoo.co.jp/daily-online/20251116160123-01440.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
           "id": "yahoo:tenorinta_tr139948c109",
           "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
           "shop_id": "tenorinta",
@@ -988,18 +1023,6 @@
           "price_jpy": 9479,
           "jan_code": "4974019149837",
           "url": "https://store.shopping.yahoo.co.jp/otogizakka/me3ef1501873.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:daily-online_20251116160123-01440",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "daily-online",
-          "shop_name": "石田百貨",
-          "price_jpy": 9548,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/daily-online/20251116160123-01440.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1060,161 +1083,6 @@
           "price_jpy": 15510,
           "jan_code": "4974019149837",
           "url": "https://store.shopping.yahoo.co.jp/youplan/100009139852.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        }
-      ]
-    },
-    {
-      "key": [
-        "jan",
-        "4967576406321"
-      ],
-      "total_available": 12,
-      "returned": 12,
-      "truncated": false,
-      "offers": [
-        {
-          "id": "yahoo:insair-y_p7137656",
-          "title": "加湿器 ハイブリッド式 4.5L アイリスオーヤマ アロマ 卓上 大容量 タイマー タイマー おしゃれ 木目 加湿 PH-UH35-W アイリスオーヤマ",
-          "shop_id": "insair-y",
-          "shop_name": "照明とエアコン イエプロYahoo!店",
-          "price_jpy": 5780,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/insair-y/p7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:irisplaza_7137656f",
-          "title": "加湿器 小型 卓上 超音波式 卓上加湿器 おしゃれ ハイブリッド式 加熱式 アロマ アイリスオーヤマ 大容量 PH-UH35 安心延長保証対象",
-          "shop_id": "irisplaza",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/7137656f.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sukusuku_m7137656",
-          "title": "加湿器  おしゃれ  アロマ  卓上  オフィス  ハイブリッド式  一人暮らし  加湿  乾燥  ハイブリッド加湿器  PH-UH35  アイリスオーヤマ(D)  新生活",
-          "shop_id": "sukusuku",
-          "shop_name": "収納宅配館 Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/sukusuku/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:takuhaibin_m7137656",
-          "title": "加湿器 ハイブリッド式 4.5L アイリスオーヤマ アロマ 卓上 大容量 タイマー タイマー おしゃれ PH-UH35-W",
-          "shop_id": "takuhaibin",
-          "shop_name": "ラクチーナ Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/takuhaibin/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:insdenki-y_p7137656",
-          "title": "加湿器 スチーム式 超音波式 ハイブリッド式 おしゃれ 小型 アロマ 大容量 省エネ 節電 4.5L アイリスオーヤマ PH-UH35-W おすすめ",
-          "shop_id": "insdenki-y",
-          "shop_name": "ウエノ電器 Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/insdenki-y/p7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:petkan_m7137656",
-          "title": "加湿器 卓上 4.5L 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "petkan",
-          "shop_name": "メガストア Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/petkan/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sofort_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "sofort",
-          "shop_name": "家具インテリア館Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/sofort/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:unidy-y_m7137656",
-          "title": "加湿器 おしゃれ ハイブリッド アロマ ハイブリッド式 アイリスオーヤマ コンパクト 卓上 大容量 一人暮らし 加湿 PH-UH35",
-          "shop_id": "unidy-y",
-          "shop_name": "ゆにでのこづち Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/unidy-y/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:kodawari-y_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "kodawari-y",
-          "shop_name": "暮らし健康ネット館 Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/kodawari-y/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:komenokura_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "komenokura",
-          "shop_name": "食福堂",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/komenokura/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:bestexcel_p7137656",
-          "title": "加湿器 スチーム式 超音波式 ハイブリッド式 おしゃれ 小型 アロマ 大容量 省エネ 節電 4.5L アイリスオーヤマ PH-UH35-W おすすめ",
-          "shop_id": "bestexcel",
-          "shop_name": "快適ホームライフ Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/bestexcel/p7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:soukai_4967576406321",
-          "title": "ハイブリッド加湿器 ホワイト PH-UH35-W ( 1個 )",
-          "shop_id": "soukai",
-          "shop_name": "爽快ドラッグ",
-          "price_jpy": 7040,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/soukai/4967576406321.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1598,6 +1466,27 @@
       "status": "query_error",
       "error": "INVALID_HIT"
     },
+    "yahoo:jblstore_wave-beam2": {
+      "id": "yahoo:jblstore_wave-beam2",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4968929222599"
+      ],
+      "candidate_price_jpy": 5500,
+      "total_available": 1,
+      "returned": 1,
+      "truncated": false,
+      "matched_listing_count": 1,
+      "comparison_shop_count": 1,
+      "other_shop_lowest_jpy": null,
+      "lowest_observed_jpy": 5500,
+      "cross_shop_advantage_percent": 0,
+      "cheaper_offers": [],
+      "own_confirmed": true,
+      "status": "no_comparable",
+      "excluded": {}
+    },
     "yahoo:ankerdirect_a91c8": {
       "id": "yahoo:ankerdirect_a91c8",
       "query_type": "jan",
@@ -1643,43 +1532,12 @@
       "truncated": false,
       "matched_listing_count": 11,
       "comparison_shop_count": 11,
-      "other_shop_lowest_jpy": 8427,
+      "other_shop_lowest_jpy": 8338,
       "lowest_observed_jpy": 7580,
-      "cross_shop_advantage_percent": 10.05,
+      "cross_shop_advantage_percent": 9.09,
       "cheaper_offers": [],
       "own_confirmed": true,
       "status": "confirmed_advantage",
-      "excluded": {}
-    },
-    "yahoo:irisplaza_7137656f": {
-      "id": "yahoo:irisplaza_7137656f",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4967576406321"
-      ],
-      "candidate_price_jpy": 5980,
-      "total_available": 12,
-      "returned": 12,
-      "truncated": false,
-      "matched_listing_count": 12,
-      "comparison_shop_count": 12,
-      "other_shop_lowest_jpy": 5780,
-      "lowest_observed_jpy": 5780,
-      "cross_shop_advantage_percent": 0,
-      "cheaper_offers": [
-        {
-          "id": "yahoo:insair-y_p7137656",
-          "title": "加湿器 ハイブリッド式 4.5L アイリスオーヤマ アロマ 卓上 大容量 タイマー タイマー おしゃれ 木目 加湿 PH-UH35-W アイリスオーヤマ",
-          "shop_name": "照明とエアコン イエプロYahoo!店",
-          "price_jpy": 5780,
-          "url": "https://store.shopping.yahoo.co.jp/insair-y/p7137656.html",
-          "jan_code": "4967576406321",
-          "risk_flags": []
-        }
-      ],
-      "own_confirmed": true,
-      "status": "cheaper_found",
       "excluded": {}
     }
   },

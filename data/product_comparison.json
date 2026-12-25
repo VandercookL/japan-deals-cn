@@ -1,42 +1,33 @@
 {
-  "generated_at": "2026-12-25T13:54:40+00:00",
+  "generated_at": "2026-12-25T22:59:06+00:00",
   "matching_method": "JAN exact match",
-  "product_count": 156,
+  "product_count": 155,
   "multi_listing_product_count": 11,
   "products": [
     {
       "jan_code": "4549995725049",
-      "title": "『新品外箱傷みあり』Apple(アップル) AirPods 5 MKFW4J/A ※1年保証開始済み商品",
+      "title": "【訳アリ・apple保証サポート登録済】AirPods (第5世代)(2026) MKFW4J/A/apple",
       "listing_count": 7,
-      "lowest_price_jpy": 21471,
+      "lowest_price_jpy": 21980,
       "highest_price_jpy": 1000000,
-      "price_spread_jpy": 978529,
-      "price_spread_percent": 4557.4,
+      "price_spread_jpy": 978020,
+      "price_spread_percent": 4449.6,
       "best_offer": {
-        "id": "yahoo:noahshoping_4549995725049-hosyou",
+        "id": "yahoo:akibasoko_out-4549995725049",
         "merchant": "Yahoo!ショッピング",
-        "shop_name": "ノア商社Yahoo!店",
-        "price_jpy": 21471,
-        "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049-hosyou.html"
+        "shop_name": "アキバ倉庫",
+        "price_jpy": 21980,
+        "url": "https://store.shopping.yahoo.co.jp/akibasoko/out-4549995725049.html"
       },
       "listings": [
-        {
-          "id": "yahoo:noahshoping_4549995725049-hosyou",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "ノア商社Yahoo!店",
-          "price_jpy": 21471,
-          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049-hosyou.html",
-          "review_rate": 4.75,
-          "review_count": 4
-        },
         {
           "id": "yahoo:akibasoko_out-4549995725049",
           "merchant": "Yahoo!ショッピング",
           "shop_name": "アキバ倉庫",
           "price_jpy": 21980,
           "url": "https://store.shopping.yahoo.co.jp/akibasoko/out-4549995725049.html",
-          "review_rate": 4.8,
-          "review_count": 5
+          "review_rate": 4.5,
+          "review_count": 6
         },
         {
           "id": "yahoo:densidonya_4549995725049",
@@ -48,10 +39,19 @@
           "review_count": 8
         },
         {
+          "id": "yahoo:akibasoko_4549995725049",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "アキバ倉庫",
+          "price_jpy": 23480,
+          "url": "https://store.shopping.yahoo.co.jp/akibasoko/4549995725049.html",
+          "review_rate": 0,
+          "review_count": 1
+        },
+        {
           "id": "yahoo:d-rise_p000000992098",
           "merchant": "Yahoo!ショッピング",
           "shop_name": "ディーライズ",
-          "price_jpy": 23810,
+          "price_jpy": 24180,
           "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000992098.html",
           "review_rate": 0,
           "review_count": 0
@@ -311,6 +311,60 @@
       ]
     },
     {
+      "jan_code": "4549980869505",
+      "title": "パナソニック コーヒーメーカー ブラック Panasonic 全自動コーヒーメーカー NC-A58-K 返品種別A",
+      "listing_count": 4,
+      "lowest_price_jpy": 21979,
+      "highest_price_jpy": 23642,
+      "price_spread_jpy": 1663,
+      "price_spread_percent": 7.6,
+      "best_offer": {
+        "id": "yahoo:joshin_4549980869505-24-46091",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "Joshin web",
+        "price_jpy": 21979,
+        "url": "https://store.shopping.yahoo.co.jp/joshin/4549980869505-24-46091.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:joshin_4549980869505-24-46091",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "Joshin web",
+          "price_jpy": 21979,
+          "url": "https://store.shopping.yahoo.co.jp/joshin/4549980869505-24-46091.html",
+          "review_rate": 4.14,
+          "review_count": 7
+        },
+        {
+          "id": "yahoo:plusmart_4549980869505",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "プラスマート ヤフー店",
+          "price_jpy": 22688,
+          "url": "https://store.shopping.yahoo.co.jp/plusmart/4549980869505.html",
+          "review_rate": 0,
+          "review_count": 1
+        },
+        {
+          "id": "yahoo:ebest_4549980869505",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "イーベスト",
+          "price_jpy": 23036,
+          "url": "https://store.shopping.yahoo.co.jp/ebest/4549980869505.html",
+          "review_rate": 4.63,
+          "review_count": 131
+        },
+        {
+          "id": "yahoo:denkichiweb_4549980869505",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "デンキチWeb Yahoo!店",
+          "price_jpy": 23642,
+          "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4549980869505.html",
+          "review_rate": 4.4,
+          "review_count": 53
+        }
+      ]
+    },
+    {
       "jan_code": "4549995519921",
       "title": "【年末年始プレゼント】【新品未開封】 Apple AirPods 4 MXP93J/A　[ノイズキャンセリング版]  4549995519921",
       "listing_count": 2,
@@ -392,60 +446,6 @@
       ]
     },
     {
-      "jan_code": "4549980869505",
-      "title": "パナソニック コーヒーメーカー ブラック Panasonic 全自動コーヒーメーカー NC-A58-K 返品種別A",
-      "listing_count": 4,
-      "lowest_price_jpy": 21979,
-      "highest_price_jpy": 23036,
-      "price_spread_jpy": 1057,
-      "price_spread_percent": 4.8,
-      "best_offer": {
-        "id": "yahoo:joshin_4549980869505-24-46091",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "Joshin web",
-        "price_jpy": 21979,
-        "url": "https://store.shopping.yahoo.co.jp/joshin/4549980869505-24-46091.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:joshin_4549980869505-24-46091",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "Joshin web",
-          "price_jpy": 21979,
-          "url": "https://store.shopping.yahoo.co.jp/joshin/4549980869505-24-46091.html",
-          "review_rate": 4.14,
-          "review_count": 7
-        },
-        {
-          "id": "yahoo:emedama_4549980869505",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "カメラのキタムラヤフー店",
-          "price_jpy": 21979,
-          "url": "https://store.shopping.yahoo.co.jp/emedama/4549980869505.html",
-          "review_rate": 4.86,
-          "review_count": 7
-        },
-        {
-          "id": "yahoo:plusmart_4549980869505",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "プラスマート ヤフー店",
-          "price_jpy": 22688,
-          "url": "https://store.shopping.yahoo.co.jp/plusmart/4549980869505.html",
-          "review_rate": 0,
-          "review_count": 1
-        },
-        {
-          "id": "yahoo:ebest_4549980869505",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "イーベスト",
-          "price_jpy": 23036,
-          "url": "https://store.shopping.yahoo.co.jp/ebest/4549980869505.html",
-          "review_rate": 4.63,
-          "review_count": 131
-        }
-      ]
-    },
-    {
       "jan_code": "4902370555257",
       "title": "Nintendo Switch 2（日本語・国内専用） 選べるソフト セット BEE-S-KB6MA",
       "listing_count": 3,
@@ -492,29 +492,20 @@
     },
     {
       "jan_code": "4560441097961",
-      "title": "Samsung｜サムスン Samsung SSD 990 PRO 1TB (M.2/ NVMe) 国内正規保証品 MZ-V9P1T0B-IT 返品種別B",
+      "title": "SAMSUNG　内蔵SSD PCIExpress接続 990 PRO ［1TB /M.2］「バルク品」　MZ-V9P1T0B-IT",
       "listing_count": 2,
       "lowest_price_jpy": 35710,
       "highest_price_jpy": 35710,
       "price_spread_jpy": 0,
       "price_spread_percent": 0.0,
       "best_offer": {
-        "id": "yahoo:joshin_4560441097961-44-49580",
+        "id": "yahoo:y-kojima_4560441097961",
         "merchant": "Yahoo!ショッピング",
-        "shop_name": "Joshin web",
+        "shop_name": "コジマYahoo!店",
         "price_jpy": 35710,
-        "url": "https://store.shopping.yahoo.co.jp/joshin/4560441097961-44-49580.html"
+        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4560441097961.html"
       },
       "listings": [
-        {
-          "id": "yahoo:joshin_4560441097961-44-49580",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "Joshin web",
-          "price_jpy": 35710,
-          "url": "https://store.shopping.yahoo.co.jp/joshin/4560441097961-44-49580.html",
-          "review_rate": 4.71,
-          "review_count": 7
-        },
         {
           "id": "yahoo:y-kojima_4560441097961",
           "merchant": "Yahoo!ショッピング",
@@ -523,6 +514,15 @@
           "url": "https://store.shopping.yahoo.co.jp/y-kojima/4560441097961.html",
           "review_rate": 4.67,
           "review_count": 3
+        },
+        {
+          "id": "yahoo:joshin_4560441097961-44-49580",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "Joshin web",
+          "price_jpy": 35710,
+          "url": "https://store.shopping.yahoo.co.jp/joshin/4560441097961-44-49580.html",
+          "review_rate": 4.71,
+          "review_count": 7
         }
       ]
     },
@@ -549,7 +549,7 @@
           "price_jpy": 3290,
           "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html",
           "review_rate": 4.66,
-          "review_count": 1953
+          "review_count": 1955
         }
       ]
     },
@@ -603,7 +603,7 @@
           "price_jpy": 1390,
           "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a855.html",
           "review_rate": 4.78,
-          "review_count": 1381
+          "review_count": 1382
         }
       ]
     },
@@ -657,7 +657,7 @@
           "price_jpy": 2990,
           "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a121e.html",
           "review_rate": 4.72,
-          "review_count": 301
+          "review_count": 302
         }
       ]
     },
@@ -684,34 +684,7 @@
           "price_jpy": 5490,
           "url": "https://store.shopping.yahoo.co.jp/ankerdirect/d1202.html",
           "review_rate": 4.71,
-          "review_count": 768
-        }
-      ]
-    },
-    {
-      "jan_code": "4571411213045",
-      "title": "モバイルバッテリー Anker Nano Power Bank (22.5W, Built-In USB-C Connector) 5000mAh 軽量 小型 コンパクトPowerIQ搭載/USB-C一体型 iPhone 18 アンカー",
-      "listing_count": 1,
-      "lowest_price_jpy": 3490,
-      "highest_price_jpy": 3490,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:ankerdirect_a1653",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "Anker 公式ストア ヤフー店",
-        "price_jpy": 3490,
-        "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1653.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:ankerdirect_a1653",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "Anker 公式ストア ヤフー店",
-          "price_jpy": 3490,
-          "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1653.html",
-          "review_rate": 4.62,
-          "review_count": 1705
+          "review_count": 769
         }
       ]
     },
@@ -743,6 +716,33 @@
       ]
     },
     {
+      "jan_code": "4571411213045",
+      "title": "モバイルバッテリー Anker Nano Power Bank (22.5W, Built-In USB-C Connector) 5000mAh 軽量 小型 コンパクトPowerIQ搭載/USB-C一体型 iPhone 18 アンカー",
+      "listing_count": 1,
+      "lowest_price_jpy": 3490,
+      "highest_price_jpy": 3490,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:ankerdirect_a1653",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "Anker 公式ストア ヤフー店",
+        "price_jpy": 3490,
+        "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1653.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:ankerdirect_a1653",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "Anker 公式ストア ヤフー店",
+          "price_jpy": 3490,
+          "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1653.html",
+          "review_rate": 4.62,
+          "review_count": 1705
+        }
+      ]
+    },
+    {
       "jan_code": "4571411223051",
       "title": "モバイルバッテリー Anker MagGo Power Bank (10000mAh, Slim) 10000mAh Qi2認証 ワイヤレス充電 最大出力15W マグセーフ対応 コンパクト 薄型 アンカー",
       "listing_count": 1,
@@ -766,33 +766,6 @@
           "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1664.html",
           "review_rate": 4.62,
           "review_count": 538
-        }
-      ]
-    },
-    {
-      "jan_code": "4571411190094",
-      "title": "充電器 Anker Nano II 65W USB-C PD独自技術 Anker GaN II採用 PSE技術基準適合 折りたたみ式プラグ MacBook PD対応 Windows PC iPad アンカー",
-      "listing_count": 1,
-      "lowest_price_jpy": 3190,
-      "highest_price_jpy": 3190,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:ankerdirect_a2663",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "Anker 公式ストア ヤフー店",
-        "price_jpy": 3190,
-        "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a2663.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:ankerdirect_a2663",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "Anker 公式ストア ヤフー店",
-          "price_jpy": 3190,
-          "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a2663.html",
-          "review_rate": 4.76,
-          "review_count": 730
         }
       ]
     },
@@ -824,6 +797,33 @@
       ]
     },
     {
+      "jan_code": "4571411190094",
+      "title": "充電器 Anker Nano II 65W USB-C PD独自技術 Anker GaN II採用 PSE技術基準適合 折りたたみ式プラグ MacBook PD対応 Windows PC iPad アンカー",
+      "listing_count": 1,
+      "lowest_price_jpy": 3190,
+      "highest_price_jpy": 3190,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:ankerdirect_a2663",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "Anker 公式ストア ヤフー店",
+        "price_jpy": 3190,
+        "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a2663.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:ankerdirect_a2663",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "Anker 公式ストア ヤフー店",
+          "price_jpy": 3190,
+          "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a2663.html",
+          "review_rate": 4.76,
+          "review_count": 730
+        }
+      ]
+    },
+    {
       "jan_code": "4571411229121",
       "title": "モバイルバッテリー Anker Power Bank (25000mAh, Built-In &amp; 巻取り式USB-Cケーブル) 大容量 PSE技術基準適合 機内持ち込み可 165W アンカー",
       "listing_count": 1,
@@ -851,33 +851,6 @@
       ]
     },
     {
-      "jan_code": "4571411227554",
-      "title": "モバイルバッテリー Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) 10000mAh 10K 45W出力 18 / 17 / 16 / 15シリーズ iPad アンカー",
-      "listing_count": 1,
-      "lowest_price_jpy": 6390,
-      "highest_price_jpy": 6390,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:ankerdirect_a1638",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "Anker 公式ストア ヤフー店",
-        "price_jpy": 6390,
-        "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1638.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:ankerdirect_a1638",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "Anker 公式ストア ヤフー店",
-          "price_jpy": 6390,
-          "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1638.html",
-          "review_rate": 4.72,
-          "review_count": 193
-        }
-      ]
-    },
-    {
       "jan_code": "4571411226731",
       "title": "Anker Nano Car Charger (75W, 巻取り式 USB-Cケーブル) 75W, 巻取り式 USB-C iPhone 18 / 17 / 16 シリーズ Galaxy Android ノートPC アンカー",
       "listing_count": 1,
@@ -901,6 +874,33 @@
           "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a2738.html",
           "review_rate": 4.69,
           "review_count": 144
+        }
+      ]
+    },
+    {
+      "jan_code": "4571411227554",
+      "title": "モバイルバッテリー Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) 10000mAh 10K 45W出力 18 / 17 / 16 / 15シリーズ iPad アンカー",
+      "listing_count": 1,
+      "lowest_price_jpy": 6390,
+      "highest_price_jpy": 6390,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:ankerdirect_a1638",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "Anker 公式ストア ヤフー店",
+        "price_jpy": 6390,
+        "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1638.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:ankerdirect_a1638",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "Anker 公式ストア ヤフー店",
+          "price_jpy": 6390,
+          "url": "https://store.shopping.yahoo.co.jp/ankerdirect/a1638.html",
+          "review_rate": 4.72,
+          "review_count": 193
         }
       ]
     },
@@ -1205,15 +1205,15 @@
       "jan_code": "4968929222599",
       "title": "ワイヤレスイヤホン JBL WAVE BEAM 2【公式限定】 | Bluetooth5.3 ノイズキャンセリング 最大40時間 マルチポイント jbl",
       "listing_count": 1,
-      "lowest_price_jpy": 8030,
-      "highest_price_jpy": 8030,
+      "lowest_price_jpy": 5500,
+      "highest_price_jpy": 5500,
       "price_spread_jpy": 0,
       "price_spread_percent": 0.0,
       "best_offer": {
         "id": "yahoo:jblstore_wave-beam2",
         "merchant": "Yahoo!ショッピング",
         "shop_name": "JBL公式 Yahoo!店",
-        "price_jpy": 8030,
+        "price_jpy": 5500,
         "url": "https://store.shopping.yahoo.co.jp/jblstore/wave-beam2.html"
       },
       "listings": [
@@ -1221,10 +1221,10 @@
           "id": "yahoo:jblstore_wave-beam2",
           "merchant": "Yahoo!ショッピング",
           "shop_name": "JBL公式 Yahoo!店",
-          "price_jpy": 8030,
+          "price_jpy": 5500,
           "url": "https://store.shopping.yahoo.co.jp/jblstore/wave-beam2.html",
           "review_rate": 4.5,
-          "review_count": 530
+          "review_count": 531
         }
       ]
     },
@@ -1337,33 +1337,6 @@
       ]
     },
     {
-      "jan_code": "4961310162696",
-      "title": "オーディオテクニカ ワイヤレス イヤホン ノイズキャンセリング IP55 最大25時間 USB-C ATH-CKS50TW2 BK ブラック系",
-      "listing_count": 1,
-      "lowest_price_jpy": 16984,
-      "highest_price_jpy": 16984,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:best-denki_4418525018",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "ベスト電器Yahoo!店",
-        "price_jpy": 16984,
-        "url": "https://store.shopping.yahoo.co.jp/best-denki/4418525018.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:best-denki_4418525018",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "ベスト電器Yahoo!店",
-          "price_jpy": 16984,
-          "url": "https://store.shopping.yahoo.co.jp/best-denki/4418525018.html",
-          "review_rate": 4.78,
-          "review_count": 9
-        }
-      ]
-    },
-    {
       "jan_code": "4969929261113",
       "title": "Bose ワイヤレスイヤホン Quietcomfort Ultra Earbuds 2nd Gen ノイズキャンセリング ブラック",
       "listing_count": 1,
@@ -1387,6 +1360,33 @@
           "url": "https://store.shopping.yahoo.co.jp/yamada-denki/1594419018.html",
           "review_rate": 4.62,
           "review_count": 37
+        }
+      ]
+    },
+    {
+      "jan_code": "4961310162696",
+      "title": "オーディオテクニカ ワイヤレス イヤホン ノイズキャンセリング IP55 最大25時間 USB-C ATH-CKS50TW2 BK ブラック系",
+      "listing_count": 1,
+      "lowest_price_jpy": 16984,
+      "highest_price_jpy": 16984,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:best-denki_4418525018",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "ベスト電器Yahoo!店",
+        "price_jpy": 16984,
+        "url": "https://store.shopping.yahoo.co.jp/best-denki/4418525018.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:best-denki_4418525018",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "ベスト電器Yahoo!店",
+          "price_jpy": 16984,
+          "url": "https://store.shopping.yahoo.co.jp/best-denki/4418525018.html",
+          "review_rate": 4.78,
+          "review_count": 9
         }
       ]
     },
@@ -1607,33 +1607,6 @@
       ]
     },
     {
-      "jan_code": "6975731245539",
-      "title": "期間限定セール！NVMe SSD 1TB 3D NAND TLC ヒートシンク搭載 PCIe Gen 4x4 R:7400MB/s W:6500MB/s 5年保証 PS5 Pro/PS5 Slim/PS5動作確認済み 翌日配達対応",
-      "listing_count": 1,
-      "lowest_price_jpy": 24981,
-      "highest_price_jpy": 24981,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:jnh_re4-p2a001tb-hs",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "嘉年華",
-        "price_jpy": 24981,
-        "url": "https://store.shopping.yahoo.co.jp/jnh/re4-p2a001tb-hs.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:jnh_re4-p2a001tb-hs",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "嘉年華",
-          "price_jpy": 24981,
-          "url": "https://store.shopping.yahoo.co.jp/jnh/re4-p2a001tb-hs.html",
-          "review_rate": 4.57,
-          "review_count": 7
-        }
-      ]
-    },
-    {
       "jan_code": "4549550343206",
       "title": "エレコム 外付けSSD 2TB ポータブルSSD ESD-EWC2000GBK ブラック USB Type-C USB-A 両対応 高速データ転送 USB3.2 Gen2 スライド式 小型 軽量 コンパクト",
       "listing_count": 1,
@@ -1657,6 +1630,33 @@
           "url": "https://store.shopping.yahoo.co.jp/sanreishop/7013-00036a343206.html",
           "review_rate": 0,
           "review_count": 0
+        }
+      ]
+    },
+    {
+      "jan_code": "6975731245539",
+      "title": "期間限定セール！NVMe SSD 1TB 3D NAND TLC ヒートシンク搭載 PCIe Gen 4x4 R:7400MB/s W:6500MB/s 5年保証 PS5 Pro/PS5 Slim/PS5動作確認済み 翌日配達対応",
+      "listing_count": 1,
+      "lowest_price_jpy": 24981,
+      "highest_price_jpy": 24981,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:jnh_re4-p2a001tb-hs",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "嘉年華",
+        "price_jpy": 24981,
+        "url": "https://store.shopping.yahoo.co.jp/jnh/re4-p2a001tb-hs.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:jnh_re4-p2a001tb-hs",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "嘉年華",
+          "price_jpy": 24981,
+          "url": "https://store.shopping.yahoo.co.jp/jnh/re4-p2a001tb-hs.html",
+          "review_rate": 4.57,
+          "review_count": 7
         }
       ]
     },
@@ -1845,7 +1845,7 @@
           "price_jpy": 7520,
           "url": "https://store.shopping.yahoo.co.jp/y-kojima/4902370540734.html",
           "review_rate": 4.83,
-          "review_count": 718
+          "review_count": 719
         }
       ]
     },
@@ -1931,33 +1931,6 @@
       ]
     },
     {
-      "jan_code": "4902370552744",
-      "title": "Nintendo 【Switch 2】 Joy-Con 2 (L) ライトブルー/(R) ライトレッド",
-      "listing_count": 1,
-      "lowest_price_jpy": 9980,
-      "highest_price_jpy": 9980,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:emedama_4902370552744",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "カメラのキタムラヤフー店",
-        "price_jpy": 9980,
-        "url": "https://store.shopping.yahoo.co.jp/emedama/4902370552744.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:emedama_4902370552744",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "カメラのキタムラヤフー店",
-          "price_jpy": 9980,
-          "url": "https://store.shopping.yahoo.co.jp/emedama/4902370552744.html",
-          "review_rate": 4.96,
-          "review_count": 23
-        }
-      ]
-    },
-    {
       "jan_code": "4902370550733",
       "title": "【新品】Nintendo Switch ネオンブルー・ネオンレッド 新モデル 2022年　",
       "listing_count": 1,
@@ -1981,6 +1954,33 @@
           "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370550733.html",
           "review_rate": 4.61,
           "review_count": 18
+        }
+      ]
+    },
+    {
+      "jan_code": "4902370552744",
+      "title": "Nintendo 【Switch 2】 Joy-Con 2 (L) ライトブルー/(R) ライトレッド",
+      "listing_count": 1,
+      "lowest_price_jpy": 9980,
+      "highest_price_jpy": 9980,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:emedama_4902370552744",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "カメラのキタムラヤフー店",
+        "price_jpy": 9980,
+        "url": "https://store.shopping.yahoo.co.jp/emedama/4902370552744.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:emedama_4902370552744",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "カメラのキタムラヤフー店",
+          "price_jpy": 9980,
+          "url": "https://store.shopping.yahoo.co.jp/emedama/4902370552744.html",
+          "review_rate": 4.96,
+          "review_count": 23
         }
       ]
     },
@@ -2012,29 +2012,29 @@
       ]
     },
     {
-      "jan_code": "4902370554595",
-      "title": "【新品】Nintendo Switch 2 ゼルダの伝説 40周年 アニバーサリーエディション 日本語・国内専用 BEE-S-KL6CC",
+      "jan_code": "4902370554922",
+      "title": "Nintendo 【Switch 2】 ゼルダの伝説 時のオカリナ パッケージ版",
       "listing_count": 1,
-      "lowest_price_jpy": 65200,
-      "highest_price_jpy": 65200,
+      "lowest_price_jpy": 8140,
+      "highest_price_jpy": 8140,
       "price_spread_jpy": 0,
       "price_spread_percent": 0.0,
       "best_offer": {
-        "id": "yahoo:densidonya_4902370554595",
+        "id": "yahoo:emedama_4902370554922",
         "merchant": "Yahoo!ショッピング",
-        "shop_name": "電子問屋",
-        "price_jpy": 65200,
-        "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370554595.html"
+        "shop_name": "カメラのキタムラヤフー店",
+        "price_jpy": 8140,
+        "url": "https://store.shopping.yahoo.co.jp/emedama/4902370554922.html"
       },
       "listings": [
         {
-          "id": "yahoo:densidonya_4902370554595",
+          "id": "yahoo:emedama_4902370554922",
           "merchant": "Yahoo!ショッピング",
-          "shop_name": "電子問屋",
-          "price_jpy": 65200,
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370554595.html",
-          "review_rate": 4.44,
-          "review_count": 18
+          "shop_name": "カメラのキタムラヤフー店",
+          "price_jpy": 8140,
+          "url": "https://store.shopping.yahoo.co.jp/emedama/4902370554922.html",
+          "review_rate": 5,
+          "review_count": 3
         }
       ]
     },
@@ -2093,29 +2093,29 @@
       ]
     },
     {
-      "jan_code": "4902370535730",
-      "title": "【即納可能】【新品】Nintendo Switch Proコントローラー【国内正規品】【送料無料※沖縄除く】",
+      "jan_code": "4902370554595",
+      "title": "【新品】Nintendo Switch 2 ゼルダの伝説 40周年 アニバーサリーエディション 日本語・国内専用 BEE-S-KL6CC",
       "listing_count": 1,
-      "lowest_price_jpy": 7578,
-      "highest_price_jpy": 7578,
+      "lowest_price_jpy": 65200,
+      "highest_price_jpy": 65200,
       "price_spread_jpy": 0,
       "price_spread_percent": 0.0,
       "best_offer": {
-        "id": "yahoo:asakusa-mach_4902370535730",
+        "id": "yahoo:densidonya_4902370554595",
         "merchant": "Yahoo!ショッピング",
-        "shop_name": "浅草マッハ",
-        "price_jpy": 7578,
-        "url": "https://store.shopping.yahoo.co.jp/asakusa-mach/4902370535730.html"
+        "shop_name": "電子問屋",
+        "price_jpy": 65200,
+        "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370554595.html"
       },
       "listings": [
         {
-          "id": "yahoo:asakusa-mach_4902370535730",
+          "id": "yahoo:densidonya_4902370554595",
           "merchant": "Yahoo!ショッピング",
-          "shop_name": "浅草マッハ",
-          "price_jpy": 7578,
-          "url": "https://store.shopping.yahoo.co.jp/asakusa-mach/4902370535730.html",
-          "review_rate": 4.5,
-          "review_count": 40
+          "shop_name": "電子問屋",
+          "price_jpy": 65200,
+          "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370554595.html",
+          "review_rate": 4.44,
+          "review_count": 18
         }
       ]
     },
@@ -2282,33 +2282,6 @@
       ]
     },
     {
-      "jan_code": "4967576678353",
-      "title": "炊飯器 5合炊き 一人暮らし用 アイリスオーヤマ 炊飯器 IH式 銘柄炊き 食感硬さ調節 早炊き お手入れ簡単 RC-ISA50 安心延長保証対象",
-      "listing_count": 1,
-      "lowest_price_jpy": 10980,
-      "highest_price_jpy": 10980,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:irisplaza_h516545f",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 10980,
-        "url": "https://store.shopping.yahoo.co.jp/irisplaza/h516545f.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:irisplaza_h516545f",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 10980,
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/h516545f.html",
-          "review_rate": 4.43,
-          "review_count": 58
-        }
-      ]
-    },
-    {
       "jan_code": "4974305227232",
       "title": "象印 IH炊飯器 極め炊き 黒まる厚釜 NW-VJ10-BA ブラック [5.5合炊き] ZOJIRUSHI 日本製 新生活",
       "listing_count": 1,
@@ -2357,35 +2330,8 @@
           "shop_name": "タイガー魔法瓶Yahoo!ショッピング店",
           "price_jpy": 42800,
           "url": "https://store.shopping.yahoo.co.jp/tiger-online/jpv-n180k.html",
-          "review_rate": 4.59,
-          "review_count": 96
-        }
-      ]
-    },
-    {
-      "jan_code": "4573650751289",
-      "title": "炊飯器 5.5合 炊飯メニュー6種 低温調理 蒸し料理 5合炊き炊飯器 炊飯ジャー 5合 5合炊き ホワイト ブラック KnotiaVita マイコン炊飯器 RC-KV10M *",
-      "listing_count": 1,
-      "lowest_price_jpy": 5980,
-      "highest_price_jpy": 5980,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:irisplaza_7356782f",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 5980,
-        "url": "https://store.shopping.yahoo.co.jp/irisplaza/7356782f.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:irisplaza_7356782f",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 5980,
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/7356782f.html",
-          "review_rate": 4.05,
-          "review_count": 22
+          "review_rate": 4.6,
+          "review_count": 97
         }
       ]
     },
@@ -2413,6 +2359,60 @@
           "url": "https://store.shopping.yahoo.co.jp/e-kurashi/op-77578.html",
           "review_rate": 4.42,
           "review_count": 130
+        }
+      ]
+    },
+    {
+      "jan_code": "4967576678353",
+      "title": "炊飯器 5合炊き 一人暮らし用 アイリスオーヤマ 炊飯器 IH式 銘柄炊き 食感硬さ調節 早炊き お手入れ簡単 RC-ISA50 安心延長保証対象",
+      "listing_count": 1,
+      "lowest_price_jpy": 18800,
+      "highest_price_jpy": 18800,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:irisplaza_h516545f",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "アイリスプラザ Yahoo!店",
+        "price_jpy": 18800,
+        "url": "https://store.shopping.yahoo.co.jp/irisplaza/h516545f.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:irisplaza_h516545f",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "アイリスプラザ Yahoo!店",
+          "price_jpy": 18800,
+          "url": "https://store.shopping.yahoo.co.jp/irisplaza/h516545f.html",
+          "review_rate": 4.43,
+          "review_count": 58
+        }
+      ]
+    },
+    {
+      "jan_code": "4573650751289",
+      "title": "炊飯器 5.5合 炊飯メニュー6種 低温調理 蒸し料理 5合炊き炊飯器 炊飯ジャー 5合 5合炊き ホワイト ブラック KnotiaVita マイコン炊飯器 RC-KV10M *",
+      "listing_count": 1,
+      "lowest_price_jpy": 5980,
+      "highest_price_jpy": 5980,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:irisplaza_7356782f",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "アイリスプラザ Yahoo!店",
+        "price_jpy": 5980,
+        "url": "https://store.shopping.yahoo.co.jp/irisplaza/7356782f.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:irisplaza_7356782f",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "アイリスプラザ Yahoo!店",
+          "price_jpy": 5980,
+          "url": "https://store.shopping.yahoo.co.jp/irisplaza/7356782f.html",
+          "review_rate": 4.05,
+          "review_count": 22
         }
       ]
     },
@@ -2525,29 +2525,29 @@
       ]
     },
     {
-      "jan_code": "4967576741286",
-      "title": "炊飯器 3合炊き 一人暮らし ミニ おしゃれ マイコン 炊飯ジャー シンプル 早炊き エコ 節電 マイコン炊飯器 アイリスオーヤマ RC-BMA30 安心延長保証対象【JB】",
+      "jan_code": "4904710441091",
+      "title": "タイガー TIGER 圧力IHジャー炊飯器 ご泡火炊き 5.5合炊き マットブラック JRI-A100KM〈JRIA100-KM〉",
       "listing_count": 1,
-      "lowest_price_jpy": 6780,
-      "highest_price_jpy": 6780,
+      "lowest_price_jpy": 79800,
+      "highest_price_jpy": 79800,
       "price_spread_jpy": 0,
       "price_spread_percent": 0.0,
       "best_offer": {
-        "id": "yahoo:irisplaza_h569926",
+        "id": "yahoo:denkichiweb_4904710441091",
         "merchant": "Yahoo!ショッピング",
-        "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 6780,
-        "url": "https://store.shopping.yahoo.co.jp/irisplaza/h569926.html"
+        "shop_name": "デンキチWeb Yahoo!店",
+        "price_jpy": 79800,
+        "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4904710441091.html"
       },
       "listings": [
         {
-          "id": "yahoo:irisplaza_h569926",
+          "id": "yahoo:denkichiweb_4904710441091",
           "merchant": "Yahoo!ショッピング",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 6780,
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/h569926.html",
-          "review_rate": 4.39,
-          "review_count": 202
+          "shop_name": "デンキチWeb Yahoo!店",
+          "price_jpy": 79800,
+          "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4904710441091.html",
+          "review_rate": 4.5,
+          "review_count": 20
         }
       ]
     },
@@ -2575,33 +2575,6 @@
           "url": "https://store.shopping.yahoo.co.jp/emedama/4974019149837.html",
           "review_rate": 4.68,
           "review_count": 111
-        }
-      ]
-    },
-    {
-      "jan_code": "4904710441091",
-      "title": "タイガー TIGER 圧力IHジャー炊飯器 ご泡火炊き 5.5合炊き マットブラック JRI-A100KM〈JRIA100-KM〉",
-      "listing_count": 1,
-      "lowest_price_jpy": 79800,
-      "highest_price_jpy": 79800,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:denkichiweb_4904710441091",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "デンキチWeb Yahoo!店",
-        "price_jpy": 79800,
-        "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4904710441091.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:denkichiweb_4904710441091",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "デンキチWeb Yahoo!店",
-          "price_jpy": 79800,
-          "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4904710441091.html",
-          "review_rate": 4.5,
-          "review_count": 20
         }
       ]
     },
@@ -2656,6 +2629,33 @@
           "url": "https://store.shopping.yahoo.co.jp/tiger-online/jpl-h10nk.html",
           "review_rate": 4.46,
           "review_count": 68
+        }
+      ]
+    },
+    {
+      "jan_code": "4904710450093",
+      "title": "WEB限定 炊飯器 5.5合 5合炊き タイガー 炊きたて 圧力IH 日本製 お手入れ 2点 ブラック ホワイト JRI-N100",
+      "listing_count": 1,
+      "lowest_price_jpy": 59800,
+      "highest_price_jpy": 59800,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:tiger-online_jri-n100",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "タイガー魔法瓶Yahoo!ショッピング店",
+        "price_jpy": 59800,
+        "url": "https://store.shopping.yahoo.co.jp/tiger-online/jri-n100.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:tiger-online_jri-n100",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "タイガー魔法瓶Yahoo!ショッピング店",
+          "price_jpy": 59800,
+          "url": "https://store.shopping.yahoo.co.jp/tiger-online/jri-n100.html",
+          "review_rate": 4.75,
+          "review_count": 44
         }
       ]
     },
@@ -2768,60 +2768,6 @@
       ]
     },
     {
-      "jan_code": "4967576845878",
-      "title": "掃除機 コードレス 軽量 サイクロン 充電式 アイリスオーヤマ スティック掃除機 パワフル吸引 置くだけで充電 SCD-186PS-B * 安心延長保証対象",
-      "listing_count": 1,
-      "lowest_price_jpy": 13800,
-      "highest_price_jpy": 13800,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:irisplaza_207162f",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 13800,
-        "url": "https://store.shopping.yahoo.co.jp/irisplaza/207162f.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:irisplaza_207162f",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 13800,
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/207162f.html",
-          "review_rate": 4.22,
-          "review_count": 103
-        }
-      ]
-    },
-    {
-      "jan_code": "4967576701235",
-      "title": "掃除機 コードレス サイクロン アイリスオーヤマ 2Way ハンディ スティッククリーナー 新生活 一人暮らし SCD-185P 安心延長保証対象",
-      "listing_count": 1,
-      "lowest_price_jpy": 9980,
-      "highest_price_jpy": 9980,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:irisplaza_h574506f",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 9980,
-        "url": "https://store.shopping.yahoo.co.jp/irisplaza/h574506f.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:irisplaza_h574506f",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 9980,
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/h574506f.html",
-          "review_rate": 4.42,
-          "review_count": 846
-        }
-      ]
-    },
-    {
       "jan_code": "4902901902918",
       "title": "掃除機 紙パック式 ランキング1位 日本製 コード式 最強クラス 強力吸引 掃除機 軽量 be-k TC-FRX1 三菱電機サイクロン式とコードレス式 掃除機 と 比較",
       "listing_count": 1,
@@ -2844,7 +2790,7 @@
           "price_jpy": 24970,
           "url": "https://store.shopping.yahoo.co.jp/nickangensuisosui/7397-001.html",
           "review_rate": 4.74,
-          "review_count": 3196
+          "review_count": 3197
         }
       ]
     },
@@ -2870,8 +2816,8 @@
           "shop_name": "Dyson公式Yahoo!ショッピング店",
           "price_jpy": 33880,
           "url": "https://store.shopping.yahoo.co.jp/dyson/631031-01.html",
-          "review_rate": 4.53,
-          "review_count": 58
+          "review_rate": 4.54,
+          "review_count": 59
         }
       ]
     },
@@ -2903,6 +2849,33 @@
       ]
     },
     {
+      "jan_code": "4967576701235",
+      "title": "掃除機 コードレス サイクロン アイリスオーヤマ 2Way ハンディ スティッククリーナー 新生活 一人暮らし SCD-185P 安心延長保証対象",
+      "listing_count": 1,
+      "lowest_price_jpy": 11980,
+      "highest_price_jpy": 11980,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:irisplaza_h574506f",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "アイリスプラザ Yahoo!店",
+        "price_jpy": 11980,
+        "url": "https://store.shopping.yahoo.co.jp/irisplaza/h574506f.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:irisplaza_h574506f",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "アイリスプラザ Yahoo!店",
+          "price_jpy": 11980,
+          "url": "https://store.shopping.yahoo.co.jp/irisplaza/h574506f.html",
+          "review_rate": 4.42,
+          "review_count": 846
+        }
+      ]
+    },
+    {
       "jan_code": "4904530408069",
       "title": "東芝 掃除機 サイクロン キャニスター掃除機 トルネオミニ VC-C7（R） 1台 TOSHIBA",
       "listing_count": 1,
@@ -2930,33 +2903,6 @@
       ]
     },
     {
-      "jan_code": "4967576831123",
-      "title": "掃除機 コードレス 軽量 アイリスオーヤマ ゴミ収集ドック 1.5L サイクロン 充電式 きわまでヘッド スティッククリーナー SCD-124PD-NH * 安心延長保証対象",
-      "listing_count": 1,
-      "lowest_price_jpy": 32800,
-      "highest_price_jpy": 32800,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:irisplaza_212764",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 32800,
-        "url": "https://store.shopping.yahoo.co.jp/irisplaza/212764.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:irisplaza_212764",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 32800,
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/212764.html",
-          "review_rate": 4.38,
-          "review_count": 16
-        }
-      ]
-    },
-    {
       "jan_code": "5025155139349",
       "title": "掃除機 コードレス掃除機 ダイソン 【数量限定/同時購入割引対象】 Dyson V12 Detect Slim Fluffy SV46FF2 サイクロン掃除機",
       "listing_count": 1,
@@ -2980,6 +2926,33 @@
           "url": "https://store.shopping.yahoo.co.jp/dyson/637631-01.html",
           "review_rate": 4.62,
           "review_count": 92
+        }
+      ]
+    },
+    {
+      "jan_code": "4967576845878",
+      "title": "掃除機 コードレス 軽量 サイクロン 充電式 アイリスオーヤマ スティック掃除機 パワフル吸引 置くだけで充電 SCD-186PS-B * 安心延長保証対象",
+      "listing_count": 1,
+      "lowest_price_jpy": 16280,
+      "highest_price_jpy": 16280,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:irisplaza_207162f",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "アイリスプラザ Yahoo!店",
+        "price_jpy": 16280,
+        "url": "https://store.shopping.yahoo.co.jp/irisplaza/207162f.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:irisplaza_207162f",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "アイリスプラザ Yahoo!店",
+          "price_jpy": 16280,
+          "url": "https://store.shopping.yahoo.co.jp/irisplaza/207162f.html",
+          "review_rate": 4.22,
+          "review_count": 103
         }
       ]
     },
@@ -3065,6 +3038,33 @@
       ]
     },
     {
+      "jan_code": "4582397348447",
+      "title": "12/26までP最大12倍 新発売  掃除機 コードレス 自動ゴミ回収ステーション ごみ収集ドッグ 置くだけ充電 軽量 自立 自走式 クリーナー Orage ST17 紙パック",
+      "listing_count": 1,
+      "lowest_price_jpy": 17980,
+      "highest_price_jpy": 17980,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:tvfusion_cleaner-cordless-st17",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "テレビショップ フュージョン",
+        "price_jpy": 17980,
+        "url": "https://store.shopping.yahoo.co.jp/tvfusion/cleaner-cordless-st17.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:tvfusion_cleaner-cordless-st17",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "テレビショップ フュージョン",
+          "price_jpy": 17980,
+          "url": "https://store.shopping.yahoo.co.jp/tvfusion/cleaner-cordless-st17.html",
+          "review_rate": 4.63,
+          "review_count": 41
+        }
+      ]
+    },
+    {
       "jan_code": "4571607694238",
       "title": "ドライヤー 速乾 サロニア SALONIA ヘアドライヤー 大風量 軽量 1200W 2.2m3/m スムースシャインスマートドライヤー マイナスイオン 大風圧 ツヤ髪",
       "listing_count": 1,
@@ -3086,8 +3086,8 @@
           "shop_name": "アンドハビット",
           "price_jpy": 19800,
           "url": "https://store.shopping.yahoo.co.jp/queensshop/sal027.html",
-          "review_rate": 4.54,
-          "review_count": 287
+          "review_rate": 4.55,
+          "review_count": 288
         }
       ]
     },
@@ -3329,8 +3329,8 @@
           "shop_name": "ヤマダデンキ Yahoo!店",
           "price_jpy": 5850,
           "url": "https://store.shopping.yahoo.co.jp/yamada-denki/6791996010.html",
-          "review_rate": 4.71,
-          "review_count": 7
+          "review_rate": 4.5,
+          "review_count": 8
         }
       ]
     },
@@ -3389,6 +3389,33 @@
       ]
     },
     {
+      "jan_code": "4550719162279",
+      "title": "パナソニック Panasonic ヘアードライヤー ナノケア 高浸透ナノイー  シアーベージュ EH-NB70-E",
+      "listing_count": 1,
+      "lowest_price_jpy": 42523,
+      "highest_price_jpy": 42523,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:denkichiweb_4550719162279",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "デンキチWeb Yahoo!店",
+        "price_jpy": 42523,
+        "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4550719162279.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:denkichiweb_4550719162279",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "デンキチWeb Yahoo!店",
+          "price_jpy": 42523,
+          "url": "https://store.shopping.yahoo.co.jp/denkichiweb/4550719162279.html",
+          "review_rate": 0,
+          "review_count": 0
+        }
+      ]
+    },
+    {
       "jan_code": "4987176248053",
       "title": "電動歯ブラシ ブラウン オーラルB 公式ストア PRO1ホワイト替えブラシセット Braun Oral-B 本体 充電式 正規品  プロ1 歯垢除去 歯磨き D305.523.3WT",
       "listing_count": 1,
@@ -3411,7 +3438,7 @@
           "price_jpy": 4732,
           "url": "https://store.shopping.yahoo.co.jp/oralb-braun/pro1wt-p.html",
           "review_rate": 4.54,
-          "review_count": 242
+          "review_count": 243
         }
       ]
     },
@@ -3632,33 +3659,6 @@
       ]
     },
     {
-      "jan_code": "8720689002707",
-      "title": "ソニッケア　電動歯ブラシ フィリップス ダイヤモンドクリーン 9000 [ 音波水流式 / AC100V-240V ] ピンクホワイト　HX9911/81",
-      "listing_count": 1,
-      "lowest_price_jpy": 22800,
-      "highest_price_jpy": 22800,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:y-kojima_8720689002707",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "コジマYahoo!店",
-        "price_jpy": 22800,
-        "url": "https://store.shopping.yahoo.co.jp/y-kojima/8720689002707.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:y-kojima_8720689002707",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "コジマYahoo!店",
-          "price_jpy": 22800,
-          "url": "https://store.shopping.yahoo.co.jp/y-kojima/8720689002707.html",
-          "review_rate": 4.88,
-          "review_count": 16
-        }
-      ]
-    },
-    {
       "jan_code": "4210201438472",
       "title": "ブラウン オーラルB すみずみクリーン マルチアクション 電動歯ブラシ 充電式 回転式 歯石 歯垢除去 ブラック ヘッド付き タイマー式 丸型ブラシ BRAUN Oral-B",
       "listing_count": 1,
@@ -3682,6 +3682,33 @@
           "url": "https://store.shopping.yahoo.co.jp/two-tree/brown-sumizumi.html",
           "review_rate": 4.69,
           "review_count": 48
+        }
+      ]
+    },
+    {
+      "jan_code": "8720689002707",
+      "title": "ソニッケア　電動歯ブラシ フィリップス ダイヤモンドクリーン 9000 [ 音波水流式 / AC100V-240V ] ピンクホワイト　HX9911/81",
+      "listing_count": 1,
+      "lowest_price_jpy": 22800,
+      "highest_price_jpy": 22800,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:y-kojima_8720689002707",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "コジマYahoo!店",
+        "price_jpy": 22800,
+        "url": "https://store.shopping.yahoo.co.jp/y-kojima/8720689002707.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:y-kojima_8720689002707",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "コジマYahoo!店",
+          "price_jpy": 22800,
+          "url": "https://store.shopping.yahoo.co.jp/y-kojima/8720689002707.html",
+          "review_rate": 4.88,
+          "review_count": 16
         }
       ]
     },
@@ -3794,33 +3821,6 @@
       ]
     },
     {
-      "jan_code": "4550719010105",
-      "title": "パナソニック 電動歯ブラシ(ホワイト) Panasonic 音波振動歯ブラシ Doltz PREMIUM(ドルツ プレミアム) EW-DP38-W 返品種別A",
-      "listing_count": 1,
-      "lowest_price_jpy": 26975,
-      "highest_price_jpy": 26975,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:joshin_4550719010105-23-5907",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "Joshin web",
-        "price_jpy": 26975,
-        "url": "https://store.shopping.yahoo.co.jp/joshin/4550719010105-23-5907.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:joshin_4550719010105-23-5907",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "Joshin web",
-          "price_jpy": 26975,
-          "url": "https://store.shopping.yahoo.co.jp/joshin/4550719010105-23-5907.html",
-          "review_rate": 4.47,
-          "review_count": 17
-        }
-      ]
-    },
-    {
       "jan_code": "4514499180656",
       "title": "4L超音波加湿器 おまかせミスト ブルーノ 加湿器 超音波式 大容量 4L 4.0L 加湿量最大300ml/h 連続運転 長時間運転 静音 省エネ タイマー 湿度設定 自動停止",
       "listing_count": 1,
@@ -3851,15 +3851,15 @@
       "jan_code": "4967576812191",
       "title": "加湿器 スチーム式 加熱式 卓上 3L 上から給水 丸洗い 洗える おやすみモード スチーム式加湿器 オヤスミスト アイリスオーヤマ AHM-MHU60A 安心延長保証対象",
       "listing_count": 1,
-      "lowest_price_jpy": 14800,
-      "highest_price_jpy": 14800,
+      "lowest_price_jpy": 17800,
+      "highest_price_jpy": 17800,
       "price_spread_jpy": 0,
       "price_spread_percent": 0.0,
       "best_offer": {
         "id": "yahoo:irisplaza_298878",
         "merchant": "Yahoo!ショッピング",
         "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 14800,
+        "price_jpy": 17800,
         "url": "https://store.shopping.yahoo.co.jp/irisplaza/298878.html"
       },
       "listings": [
@@ -3867,7 +3867,7 @@
           "id": "yahoo:irisplaza_298878",
           "merchant": "Yahoo!ショッピング",
           "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 14800,
+          "price_jpy": 17800,
           "url": "https://store.shopping.yahoo.co.jp/irisplaza/298878.html",
           "review_rate": 4.43,
           "review_count": 251
@@ -3905,15 +3905,15 @@
       "jan_code": "4967576812160",
       "title": "加湿器 スチーム式 加熱式 卓上 2L 上から給水 丸洗い 洗える おやすみモード スチーム式加湿器 オヤスミスト アイリスオーヤマ AHM-MHU40A 安心延長保証対象",
       "listing_count": 1,
-      "lowest_price_jpy": 11800,
-      "highest_price_jpy": 11800,
+      "lowest_price_jpy": 14800,
+      "highest_price_jpy": 14800,
       "price_spread_jpy": 0,
       "price_spread_percent": 0.0,
       "best_offer": {
         "id": "yahoo:irisplaza_211208f",
         "merchant": "Yahoo!ショッピング",
         "shop_name": "アイリスプラザ Yahoo!店",
-        "price_jpy": 11800,
+        "price_jpy": 14800,
         "url": "https://store.shopping.yahoo.co.jp/irisplaza/211208f.html"
       },
       "listings": [
@@ -3921,37 +3921,10 @@
           "id": "yahoo:irisplaza_211208f",
           "merchant": "Yahoo!ショッピング",
           "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 11800,
+          "price_jpy": 14800,
           "url": "https://store.shopping.yahoo.co.jp/irisplaza/211208f.html",
           "review_rate": 4.39,
           "review_count": 92
-        }
-      ]
-    },
-    {
-      "jan_code": "4573606163678",
-      "title": "ランキング1位 日本ブランドTOKAIZ Lite 加湿器 卓上小型 超音波式 300mL/180mL USB Type-C LEDライト 水溶性アロマ 静音約20dB 間欠噴霧 空焚き防止 寝室 車載",
-      "listing_count": 1,
-      "lowest_price_jpy": 1290,
-      "highest_price_jpy": 1290,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:ysmya_80002601",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "TOKAIZ公式ストア",
-        "price_jpy": 1290,
-        "url": "https://store.shopping.yahoo.co.jp/ysmya/80002601.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:ysmya_80002601",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "TOKAIZ公式ストア",
-          "price_jpy": 1290,
-          "url": "https://store.shopping.yahoo.co.jp/ysmya/80002601.html",
-          "review_rate": 4.54,
-          "review_count": 80
         }
       ]
     },
@@ -3979,6 +3952,33 @@
           "url": "https://store.shopping.yahoo.co.jp/hanwha/hg-asl008.html",
           "review_rate": 4.25,
           "review_count": 1494
+        }
+      ]
+    },
+    {
+      "jan_code": "4573606163678",
+      "title": "ランキング1位 日本ブランドTOKAIZ Lite 加湿器 卓上小型 超音波式 300mL/180mL USB Type-C LEDライト 水溶性アロマ 静音約20dB 間欠噴霧 空焚き防止 寝室 車載",
+      "listing_count": 1,
+      "lowest_price_jpy": 1680,
+      "highest_price_jpy": 1680,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:ysmya_80002601",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "TOKAIZ公式ストア",
+        "price_jpy": 1680,
+        "url": "https://store.shopping.yahoo.co.jp/ysmya/80002601.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:ysmya_80002601",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "TOKAIZ公式ストア",
+          "price_jpy": 1680,
+          "url": "https://store.shopping.yahoo.co.jp/ysmya/80002601.html",
+          "review_rate": 4.54,
+          "review_count": 80
         }
       ]
     },
@@ -4118,33 +4118,6 @@
       ]
     },
     {
-      "jan_code": "4550556135856",
-      "title": "加湿空気清浄機 シャープ KC-T50-W プラズマクラスター7000 ホワイト系 SHARP (空清23畳/加湿14畳まで) 加湿器 花粉対策 除菌 脱臭 集じん リビング 新生活",
-      "listing_count": 1,
-      "lowest_price_jpy": 22200,
-      "highest_price_jpy": 22200,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:sake-premoa_2980000205811",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "総合通販PREMOA Yahoo!店",
-        "price_jpy": 22200,
-        "url": "https://store.shopping.yahoo.co.jp/sake-premoa/2980000205811.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:sake-premoa_2980000205811",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "総合通販PREMOA Yahoo!店",
-          "price_jpy": 22200,
-          "url": "https://store.shopping.yahoo.co.jp/sake-premoa/2980000205811.html",
-          "review_rate": 4.62,
-          "review_count": 163
-        }
-      ]
-    },
-    {
       "jan_code": "4904710425459",
       "title": "WEB限定モデル タイガー コーヒーメーカー ADC-N060K ブラック 6杯用 ステンレスサーバー 保温 コンパクト おしゃれ",
       "listing_count": 1,
@@ -4253,33 +4226,6 @@
       ]
     },
     {
-      "jan_code": "4904710450154",
-      "title": "タイガー　TIGER　コーヒーメーカー マットブラック　ADC-G060KM",
-      "listing_count": 1,
-      "lowest_price_jpy": 7050,
-      "highest_price_jpy": 7050,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:y-kojima_4904710450154",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "コジマYahoo!店",
-        "price_jpy": 7050,
-        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4904710450154.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:y-kojima_4904710450154",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "コジマYahoo!店",
-          "price_jpy": 7050,
-          "url": "https://store.shopping.yahoo.co.jp/y-kojima/4904710450154.html",
-          "review_rate": 4.36,
-          "review_count": 28
-        }
-      ]
-    },
-    {
       "jan_code": "4974305231239",
       "title": "象印マホービン EC-TG40-BA ドリップ式コーヒーメーカー 浄水フィルター搭載 ブラック",
       "listing_count": 1,
@@ -4303,6 +4249,33 @@
           "url": "https://store.shopping.yahoo.co.jp/yamada-denki/6614227017.html",
           "review_rate": 4.86,
           "review_count": 14
+        }
+      ]
+    },
+    {
+      "jan_code": "4904710450154",
+      "title": "タイガー　TIGER　コーヒーメーカー マットブラック　ADC-G060KM",
+      "listing_count": 1,
+      "lowest_price_jpy": 7050,
+      "highest_price_jpy": 7050,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:y-kojima_4904710450154",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "コジマYahoo!店",
+        "price_jpy": 7050,
+        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4904710450154.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:y-kojima_4904710450154",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "コジマYahoo!店",
+          "price_jpy": 7050,
+          "url": "https://store.shopping.yahoo.co.jp/y-kojima/4904710450154.html",
+          "review_rate": 4.36,
+          "review_count": 28
         }
       ]
     },
@@ -4361,6 +4334,33 @@
       ]
     },
     {
+      "jan_code": "4983771125386",
+      "title": "コーヒーメーカー コーヒーメーカー一人用 保温 山善 コーヒーメーカー 一人用 ドリップ式 大容量 650ml 5杯用 YCA-502(B) コーヒーマシン",
+      "listing_count": 1,
+      "lowest_price_jpy": 3480,
+      "highest_price_jpy": 3480,
+      "price_spread_jpy": 0,
+      "price_spread_percent": 0.0,
+      "best_offer": {
+        "id": "yahoo:e-kurashi_xm039",
+        "merchant": "Yahoo!ショッピング",
+        "shop_name": "くらしのeショップ",
+        "price_jpy": 3480,
+        "url": "https://store.shopping.yahoo.co.jp/e-kurashi/xm039.html"
+      },
+      "listings": [
+        {
+          "id": "yahoo:e-kurashi_xm039",
+          "merchant": "Yahoo!ショッピング",
+          "shop_name": "くらしのeショップ",
+          "price_jpy": 3480,
+          "url": "https://store.shopping.yahoo.co.jp/e-kurashi/xm039.html",
+          "review_rate": 4.46,
+          "review_count": 377
+        }
+      ]
+    },
+    {
       "jan_code": "3045380018310",
       "title": "ティファール T-fal コーヒーメーカー メゾン ワインレッド/スノーホワイト CM4905JP CM4901JP メゾン メゾンシリーズ 送料無料",
       "listing_count": 1,
@@ -4411,33 +4411,6 @@
           "url": "https://store.shopping.yahoo.co.jp/delonghi/0132105036.html",
           "review_rate": 4.87,
           "review_count": 15
-        }
-      ]
-    },
-    {
-      "jan_code": "4983771125386",
-      "title": "コーヒーメーカー コーヒーメーカー一人用 保温 山善 コーヒーメーカー 一人用 ドリップ式 大容量 650ml 5杯用 YCA-502(B) コーヒーマシン",
-      "listing_count": 1,
-      "lowest_price_jpy": 3480,
-      "highest_price_jpy": 3480,
-      "price_spread_jpy": 0,
-      "price_spread_percent": 0.0,
-      "best_offer": {
-        "id": "yahoo:e-kurashi_xm039",
-        "merchant": "Yahoo!ショッピング",
-        "shop_name": "くらしのeショップ",
-        "price_jpy": 3480,
-        "url": "https://store.shopping.yahoo.co.jp/e-kurashi/xm039.html"
-      },
-      "listings": [
-        {
-          "id": "yahoo:e-kurashi_xm039",
-          "merchant": "Yahoo!ショッピング",
-          "shop_name": "くらしのeショップ",
-          "price_jpy": 3480,
-          "url": "https://store.shopping.yahoo.co.jp/e-kurashi/xm039.html",
-          "review_rate": 4.46,
-          "review_count": 377
         }
       ]
     }
