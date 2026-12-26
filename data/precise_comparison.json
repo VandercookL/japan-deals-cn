@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "PARTIAL",
-  "source_generated_at": "2026-12-26T13:13:46+00:00",
-  "generated_at": "2026-12-26T13:14:17.063126+00:00",
+  "source_generated_at": "2026-12-26T21:55:10+00:00",
+  "generated_at": "2026-12-26T21:55:38.402537+00:00",
   "request_budget": 12,
   "requests": 12,
   "planned_queries": 12,
@@ -139,18 +139,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:light-hikari_4549995519921",
-          "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "light-hikari",
-          "shop_name": "らいぶshop",
-          "price_jpy": 21500,
-          "jan_code": "4549995519921",
-          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995519921.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:alljapan-online-shop_4549995519921",
           "title": "大特価[保証未開始 未開封新品]AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載AirPods 4 ワイヤレスイヤホン APPLE 純正品",
           "shop_id": "alljapan-online-shop",
@@ -158,6 +146,18 @@
           "price_jpy": 21500,
           "jan_code": "4549995519921",
           "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:light-hikari_4549995519921",
+          "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
+          "shop_id": "light-hikari",
+          "shop_name": "らいぶshop",
+          "price_jpy": 21500,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995519921.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -353,8 +353,8 @@
         "jan",
         "4549995635232"
       ],
-      "total_available": 32,
-      "returned": 32,
+      "total_available": 31,
+      "returned": 31,
       "truncated": false,
       "offers": [
         {
@@ -386,7 +386,7 @@
           "title": "「訳あり品-保証開始済」新品 AirPods Pro 第3世代 MFHP4J/A  未開封・保証期間開始・購入前に商品情報欄をご覧ください。",
           "shop_id": "light-hikari",
           "shop_name": "らいぶshop",
-          "price_jpy": 34350,
+          "price_jpy": 34950,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995635232-yh.html",
           "in_stock": true,
@@ -394,18 +394,6 @@
           "risk_flags": [
             "condition"
           ]
-        },
-        {
-          "id": "yahoo:densidonya_4549995635232-a",
-          "title": "【新品 箱不良・シュリンク破れ品】AirPods Pro 3 MFHP4J/A",
-          "shop_id": "densidonya",
-          "shop_name": "電子問屋",
-          "price_jpy": 34500,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995635232-a.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
         },
         {
           "id": "yahoo:mobax_apple-airpods-pro3-sw",
@@ -441,7 +429,7 @@
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_id": "sokuteikiya",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35617,
+          "price_jpy": 35609,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "in_stock": true,
@@ -453,7 +441,7 @@
           "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
           "shop_id": "live2",
           "shop_name": "らいぶshop2号店",
-          "price_jpy": 35618,
+          "price_jpy": 35610,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "in_stock": true,
@@ -823,6 +811,41 @@
     {
       "key": [
         "jan",
+        "4582397348300"
+      ],
+      "total_available": 2,
+      "returned": 2,
+      "truncated": false,
+      "offers": [
+        {
+          "id": "yahoo:tvfusion_cleaner-cordless-rr35",
+          "title": "初売りセール 2027新モデル 掃除機 コードレス 自動ゴミ回収ステーション ごみ収集ドッグ 置くだけ充電 軽量 自立 自走式 クリーナー Orage RR35 紙パック",
+          "shop_id": "tvfusion",
+          "shop_name": "テレビショップ フュージョン",
+          "price_jpy": 18300,
+          "jan_code": "4582397348300",
+          "url": "https://store.shopping.yahoo.co.jp/tvfusion/cleaner-cordless-rr35.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:nanobig_cleaner-cordless-rr35",
+          "title": "2027年モデル 掃除機 コードレス掃除機 RR35 自動ゴミ回収ステーション 自動ゴミ収集ドック 軽量 人気  自立 自走式 スティック クリーナー サイクロン 紙パック",
+          "shop_id": "nanobig",
+          "shop_name": "ナノビッグ ヤフー店",
+          "price_jpy": 19900,
+          "jan_code": "4582397348300",
+          "url": "https://store.shopping.yahoo.co.jp/nanobig/cleaner-cordless-rr35.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        }
+      ]
+    },
+    {
+      "key": [
+        "jan",
         "4571411213045"
       ],
       "total_available": 1,
@@ -846,6 +869,41 @@
     {
       "key": [
         "jan",
+        "4582397349840"
+      ],
+      "total_available": 2,
+      "returned": 2,
+      "truncated": false,
+      "offers": [
+        {
+          "id": "yahoo:tvfusion_cleaner-cordless-rr11",
+          "title": "初売りセール 2027新モデル 掃除機 コードレス 軽量 充電式 最高性能 人気 1位 自立 自走式 サイクロン式 クリーナー 布団 強力吸引 Orage RR11",
+          "shop_id": "tvfusion",
+          "shop_name": "テレビショップ フュージョン",
+          "price_jpy": 11600,
+          "jan_code": "4582397349840",
+          "url": "https://store.shopping.yahoo.co.jp/tvfusion/cleaner-cordless-rr11.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:nanobig_cleaner-cordless-rr11",
+          "title": "2027年新モデル Orage RR11 掃除機 コードレス コードレス掃除機 人気 自立 自走式 サイクロン式 クリーナー 強力吸引 充電式 軽量 ハンディ掃除機 スティック",
+          "shop_id": "nanobig",
+          "shop_name": "ナノビッグ ヤフー店",
+          "price_jpy": 12500,
+          "jan_code": "4582397349840",
+          "url": "https://store.shopping.yahoo.co.jp/nanobig/cleaner-cordless-rr11.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        }
+      ]
+    },
+    {
+      "key": [
+        "jan",
         "4968929222599"
       ],
       "total_available": 1,
@@ -860,304 +918,6 @@
           "price_jpy": 5500,
           "jan_code": "4968929222599",
           "url": "https://store.shopping.yahoo.co.jp/jblstore/wave-beam2.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        }
-      ]
-    },
-    {
-      "key": [
-        "jan",
-        "4974019149837"
-      ],
-      "total_available": 11,
-      "returned": 11,
-      "truncated": false,
-      "offers": [
-        {
-          "id": "yahoo:emedama_4974019149837",
-          "title": "シャープ ジャー炊飯器 KS-CF05B-B ブラック系 [0.5~3合炊き] SHARP メーカー公認店 新生活 プレゼント ギフト　",
-          "shop_id": "emedama",
-          "shop_name": "カメラのキタムラヤフー店",
-          "price_jpy": 7580,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/emedama/4974019149837.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:daily-online_20251116160123-01440",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "daily-online",
-          "shop_name": "石田百貨",
-          "price_jpy": 8338,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/daily-online/20251116160123-01440.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:tenorinta_tr139948c109",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "tenorinta",
-          "shop_name": "てのりんた",
-          "price_jpy": 8427,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/tenorinta/tr139948c109.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:kokomomozu-store_gt90d5ef574c",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "kokomomozu-store",
-          "shop_name": "ココモモーズ",
-          "price_jpy": 8757,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/kokomomozu-store/gt90d5ef574c.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:hoshitomori_hoshimoria91505fbfb",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "hoshitomori",
-          "shop_name": "hoshi to mori shop",
-          "price_jpy": 8916,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/hoshitomori/hoshimoria91505fbfb.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:otogizakka_me3ef1501873",
-          "title": "シャープ 炊飯器 3合 一人暮らし マイコン パン調理機能 ブラック KSCF05BB KS-CF05B-B",
-          "shop_id": "otogizakka",
-          "shop_name": "雑貨屋MelloMellow",
-          "price_jpy": 9479,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/otogizakka/me3ef1501873.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:loloefigo_2720250901233623",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "loloefigo",
-          "shop_name": "Loloefigo",
-          "price_jpy": 9695,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/loloefigo/2720250901233623.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:gourd-store_b082nwx2gq",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "gourd-store",
-          "shop_name": "gourdストア",
-          "price_jpy": 10540,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/gourd-store/b082nwx2gq.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:jo-5butya_b082nwx2gq",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "jo-5butya",
-          "shop_name": "PASSIONEヤフー店",
-          "price_jpy": 10928,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/jo-5butya/b082nwx2gq.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:hidacurt_b082nwx2gq",
-          "title": "シャープ 炊飯器 KS-CF05B-B 3合 一人暮らし マイコン パン調理機能 ブラック",
-          "shop_id": "hidacurt",
-          "shop_name": "HIdaCURT Yahoo!ショッピング店",
-          "price_jpy": 11001,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/hidacurt/b082nwx2gq.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:youplan_100009139852",
-          "title": "シャープ 炊飯器 KS-CF05B-B [ブラック系]",
-          "shop_id": "youplan",
-          "shop_name": "ユープラン",
-          "price_jpy": 15510,
-          "jan_code": "4974019149837",
-          "url": "https://store.shopping.yahoo.co.jp/youplan/100009139852.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        }
-      ]
-    },
-    {
-      "key": [
-        "jan",
-        "4967576406321"
-      ],
-      "total_available": 12,
-      "returned": 12,
-      "truncated": false,
-      "offers": [
-        {
-          "id": "yahoo:irisplaza_7137656f",
-          "title": "加湿器 小型 卓上 超音波式 卓上加湿器 おしゃれ ハイブリッド式 加熱式 アロマ アイリスオーヤマ 大容量 PH-UH35 安心延長保証対象",
-          "shop_id": "irisplaza",
-          "shop_name": "アイリスプラザ Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/irisplaza/7137656f.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sukusuku_m7137656",
-          "title": "加湿器  おしゃれ  アロマ  卓上  オフィス  ハイブリッド式  一人暮らし  加湿  乾燥  ハイブリッド加湿器  PH-UH35  アイリスオーヤマ(D)  新生活",
-          "shop_id": "sukusuku",
-          "shop_name": "収納宅配館 Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/sukusuku/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:takuhaibin_m7137656",
-          "title": "加湿器 ハイブリッド式 4.5L アイリスオーヤマ アロマ 卓上 大容量 タイマー タイマー おしゃれ PH-UH35-W",
-          "shop_id": "takuhaibin",
-          "shop_name": "ラクチーナ Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/takuhaibin/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:insdenki-y_p7137656",
-          "title": "加湿器 スチーム式 超音波式 ハイブリッド式 おしゃれ 小型 アロマ 大容量 省エネ 節電 4.5L アイリスオーヤマ PH-UH35-W おすすめ",
-          "shop_id": "insdenki-y",
-          "shop_name": "ウエノ電器 Yahoo!店",
-          "price_jpy": 5980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/insdenki-y/p7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:komenokura_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "komenokura",
-          "shop_name": "食福堂",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/komenokura/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:unidy-y_m7137656",
-          "title": "加湿器 おしゃれ ハイブリッド アロマ ハイブリッド式 アイリスオーヤマ コンパクト 卓上 大容量 一人暮らし 加湿 PH-UH35",
-          "shop_id": "unidy-y",
-          "shop_name": "ゆにでのこづち Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/unidy-y/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:sofort_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "sofort",
-          "shop_name": "家具インテリア館Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/sofort/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:petkan_m7137656",
-          "title": "加湿器 卓上 4.5L 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "petkan",
-          "shop_name": "メガストア Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/petkan/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:kodawari-y_m7137656",
-          "title": "加湿器 卓上 卓上加湿器 ハイブリッド式 ハイブリッド加湿器 4.5L アイリスオーヤマ アロマディフューザー アロマ タイマー PH-UH35-W",
-          "shop_id": "kodawari-y",
-          "shop_name": "暮らし健康ネット館 Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/kodawari-y/m7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:bestexcel_p7137656",
-          "title": "加湿器 スチーム式 超音波式 ハイブリッド式 おしゃれ 小型 アロマ 大容量 省エネ 節電 4.5L アイリスオーヤマ PH-UH35-W おすすめ",
-          "shop_id": "bestexcel",
-          "shop_name": "快適ホームライフ Yahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/bestexcel/p7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:insair-y_p7137656",
-          "title": "加湿器 ハイブリッド式 4.5L アイリスオーヤマ アロマ 卓上 大容量 タイマー タイマー おしゃれ 木目 加湿 PH-UH35-W アイリスオーヤマ",
-          "shop_id": "insair-y",
-          "shop_name": "照明とエアコン イエプロYahoo!店",
-          "price_jpy": 6980,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/insair-y/p7137656.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:soukai_4967576406321",
-          "title": "ハイブリッド加湿器 ホワイト PH-UH35-W ( 1個 )",
-          "shop_id": "soukai",
-          "shop_name": "爽快ドラッグ",
-          "price_jpy": 7040,
-          "jan_code": "4967576406321",
-          "url": "https://store.shopping.yahoo.co.jp/soukai/4967576406321.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1355,10 +1115,10 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35630,
-      "total_available": 32,
-      "returned": 32,
+      "total_available": 31,
+      "returned": 31,
       "truncated": false,
-      "matched_listing_count": 24,
+      "matched_listing_count": 23,
       "comparison_shop_count": 20,
       "other_shop_lowest_jpy": 12900,
       "lowest_observed_jpy": 12900,
@@ -1383,19 +1143,10 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:densidonya_4549995635232-a",
-          "title": "【新品 箱不良・シュリンク破れ品】AirPods Pro 3 MFHP4J/A",
-          "shop_name": "電子問屋",
-          "price_jpy": 34500,
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995635232-a.html",
-          "jan_code": "4549995635232",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35617,
+          "price_jpy": 35609,
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
@@ -1404,7 +1155,7 @@
           "id": "yahoo:live2_4549995635232",
           "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
           "shop_name": "らいぶshop2号店",
-          "price_jpy": 35618,
+          "price_jpy": 35610,
           "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
@@ -1424,10 +1175,10 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35925,
-      "total_available": 32,
-      "returned": 32,
+      "total_available": 31,
+      "returned": 31,
       "truncated": false,
-      "matched_listing_count": 24,
+      "matched_listing_count": 23,
       "comparison_shop_count": 20,
       "other_shop_lowest_jpy": 12900,
       "lowest_observed_jpy": 12900,
@@ -1452,19 +1203,10 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:densidonya_4549995635232-a",
-          "title": "【新品 箱不良・シュリンク破れ品】AirPods Pro 3 MFHP4J/A",
-          "shop_name": "電子問屋",
-          "price_jpy": 34500,
-          "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995635232-a.html",
-          "jan_code": "4549995635232",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35617,
+          "price_jpy": 35609,
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
@@ -1473,8 +1215,86 @@
           "id": "yahoo:live2_4549995635232",
           "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
           "shop_name": "らいぶshop2号店",
-          "price_jpy": 35618,
+          "price_jpy": 35610,
           "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kaikyou_4549995635232",
+          "title": "【新品未開封・保証未開始】AirPods Pro 3 MFHP4J/A【日曜日以外即日発送】【送料無料】",
+          "shop_name": "モバイル販売",
+          "price_jpy": 35630,
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995635232.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        }
+      ],
+      "own_confirmed": true,
+      "status": "cheaper_found",
+      "excluded": {
+        "risk_or_spec_conflict": 8
+      }
+    },
+    "yahoo:akibasoko_4549995635232": {
+      "id": "yahoo:akibasoko_4549995635232",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4549995635232"
+      ],
+      "candidate_price_jpy": 35800,
+      "total_available": 31,
+      "returned": 31,
+      "truncated": false,
+      "matched_listing_count": 23,
+      "comparison_shop_count": 20,
+      "other_shop_lowest_jpy": 12900,
+      "lowest_observed_jpy": 12900,
+      "cross_shop_advantage_percent": 0,
+      "cheaper_offers": [
+        {
+          "id": "yahoo:serekuto-takagise_a3122",
+          "title": "Apple AirPods Pro 3 アップル エアーポッズ エアーポッツ ノイズキャンセリング ライブ翻訳 心拍センサー 国内正規品 純正 新品 バラ売り A3122(充電ケース)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 12900,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3122.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:serekuto-takagise_a3064",
+          "title": "Apple AirPods Pro 3 アップル エアーポッズ エアーポッツ ノイズキャンセリング ライブ翻訳 心拍センサー 国内正規品 純正 新品 バラ売り A3064(左耳用)",
+          "shop_name": "セレクト高木瀬",
+          "price_jpy": 19800,
+          "url": "https://store.shopping.yahoo.co.jp/serekuto-takagise/a3064.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:sokuteikiya_4549995635232",
+          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 35609,
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:live2_4549995635232",
+          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 35610,
+          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "jan_code": "4549995635232",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kaikyou_4549995635232",
+          "title": "【新品未開封・保証未開始】AirPods Pro 3 MFHP4J/A【日曜日以外即日発送】【送料無料】",
+          "shop_name": "モバイル販売",
+          "price_jpy": 35630,
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         }
@@ -1527,6 +1347,27 @@
       "status": "no_comparable",
       "excluded": {}
     },
+    "yahoo:tvfusion_cleaner-cordless-rr35": {
+      "id": "yahoo:tvfusion_cleaner-cordless-rr35",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4582397348300"
+      ],
+      "candidate_price_jpy": 18300,
+      "total_available": 2,
+      "returned": 2,
+      "truncated": false,
+      "matched_listing_count": 2,
+      "comparison_shop_count": 2,
+      "other_shop_lowest_jpy": 19900,
+      "lowest_observed_jpy": 18300,
+      "cross_shop_advantage_percent": 8.04,
+      "cheaper_offers": [],
+      "own_confirmed": true,
+      "status": "confirmed_advantage",
+      "excluded": {}
+    },
     "yahoo:ankerdirect_a1653": {
       "id": "yahoo:ankerdirect_a1653",
       "query_type": "jan",
@@ -1546,6 +1387,27 @@
       "cheaper_offers": [],
       "own_confirmed": true,
       "status": "no_comparable",
+      "excluded": {}
+    },
+    "yahoo:tvfusion_cleaner-cordless-rr11": {
+      "id": "yahoo:tvfusion_cleaner-cordless-rr11",
+      "query_type": "jan",
+      "query_key": [
+        "jan",
+        "4582397349840"
+      ],
+      "candidate_price_jpy": 11600,
+      "total_available": 2,
+      "returned": 2,
+      "truncated": false,
+      "matched_listing_count": 2,
+      "comparison_shop_count": 2,
+      "other_shop_lowest_jpy": 12500,
+      "lowest_observed_jpy": 11600,
+      "cross_shop_advantage_percent": 7.2,
+      "cheaper_offers": [],
+      "own_confirmed": true,
+      "status": "confirmed_advantage",
       "excluded": {}
     },
     "yahoo:ankerdirect_d1205": {
@@ -1590,48 +1452,6 @@
       "candidate_price_jpy": 8490,
       "status": "query_error",
       "error": "INVALID_HIT"
-    },
-    "yahoo:emedama_4974019149837": {
-      "id": "yahoo:emedama_4974019149837",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4974019149837"
-      ],
-      "candidate_price_jpy": 7580,
-      "total_available": 11,
-      "returned": 11,
-      "truncated": false,
-      "matched_listing_count": 11,
-      "comparison_shop_count": 11,
-      "other_shop_lowest_jpy": 8338,
-      "lowest_observed_jpy": 7580,
-      "cross_shop_advantage_percent": 9.09,
-      "cheaper_offers": [],
-      "own_confirmed": true,
-      "status": "confirmed_advantage",
-      "excluded": {}
-    },
-    "yahoo:irisplaza_7137656f": {
-      "id": "yahoo:irisplaza_7137656f",
-      "query_type": "jan",
-      "query_key": [
-        "jan",
-        "4967576406321"
-      ],
-      "candidate_price_jpy": 5980,
-      "total_available": 12,
-      "returned": 12,
-      "truncated": false,
-      "matched_listing_count": 12,
-      "comparison_shop_count": 12,
-      "other_shop_lowest_jpy": 5980,
-      "lowest_observed_jpy": 5980,
-      "cross_shop_advantage_percent": 0,
-      "cheaper_offers": [],
-      "own_confirmed": true,
-      "status": "insufficient_advantage",
-      "excluded": {}
     }
   },
   "note": "Yahoo新品有库存查询返回范围内的标价；不是全网最低价，未计运费、积分、优惠券；型号匹配仅人工核验。"
