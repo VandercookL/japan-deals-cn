@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "PARTIAL",
-  "source_generated_at": "2026-12-26T21:55:10+00:00",
-  "generated_at": "2026-12-26T21:55:38.402537+00:00",
+  "source_generated_at": "2026-12-27T05:51:24+00:00",
+  "generated_at": "2026-12-27T05:51:54.572253+00:00",
   "request_budget": 12,
   "requests": 12,
   "planned_queries": 12,
@@ -353,8 +353,8 @@
         "jan",
         "4549995635232"
       ],
-      "total_available": 31,
-      "returned": 31,
+      "total_available": 29,
+      "returned": 29,
       "truncated": false,
       "offers": [
         {
@@ -386,7 +386,7 @@
           "title": "「訳あり品-保証開始済」新品 AirPods Pro 第3世代 MFHP4J/A  未開封・保証期間開始・購入前に商品情報欄をご覧ください。",
           "shop_id": "light-hikari",
           "shop_name": "らいぶshop",
-          "price_jpy": 34950,
+          "price_jpy": 35449,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995635232-yh.html",
           "in_stock": true,
@@ -396,54 +396,25 @@
           ]
         },
         {
-          "id": "yahoo:mobax_apple-airpods-pro3-sw",
-          "title": "◆キャンペーン※訳あり【新品未開封品（未使用）】 2025年版　第３世代 AirPods Pro 3　MFHP4J/A　[ホワイト]　ワイヤレスイヤホン Bluetooth対応 マイク付",
-          "shop_id": "mobax",
-          "shop_name": "モバックス",
-          "price_jpy": 35100,
+          "id": "yahoo:live2_4549995635232",
+          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
+          "shop_id": "live2",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 35598,
           "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/mobax/apple-airpods-pro3-sw.html",
+          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "in_stock": true,
           "condition": "new",
-          "risk_flags": [
-            "condition",
-            "extra_sales_condition"
-          ]
-        },
-        {
-          "id": "yahoo:noahshoping_4549995635232-wk",
-          "title": "『新品外箱傷みあり』Apple(アップル)AirPods Pro 第3世代 MFHP4J/A",
-          "shop_id": "noahshoping",
-          "shop_name": "ノア商社Yahoo!店",
-          "price_jpy": 35180,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995635232-wk.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": [
-            "condition"
-          ]
+          "risk_flags": []
         },
         {
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_id": "sokuteikiya",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35609,
+          "price_jpy": 35599,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_id": "live2",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 35610,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -574,18 +545,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:aprice_4549995635232",
-          "title": "APPLE MFHP4J/A AirPods Pro 3 完全ワイヤレスイヤホン",
-          "shop_id": "aprice",
-          "shop_name": "XPRICE Yahoo!店",
-          "price_jpy": 36800,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/aprice/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:densidonya_4549995635232",
           "title": "【新品】AirPods Pro 3 MFHP4J/A",
           "shop_id": "densidonya",
@@ -593,6 +552,18 @@
           "price_jpy": 36800,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:aprice_4549995635232",
+          "title": "APPLE MFHP4J/A AirPods Pro 3 完全ワイヤレスイヤホン",
+          "shop_id": "aprice",
+          "shop_name": "XPRICE Yahoo!店",
+          "price_jpy": 36800,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -1115,8 +1086,8 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35630,
-      "total_available": 31,
-      "returned": 31,
+      "total_available": 29,
+      "returned": 29,
       "truncated": false,
       "matched_listing_count": 23,
       "comparison_shop_count": 20,
@@ -1143,20 +1114,20 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:sokuteikiya_4549995635232",
-          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35609,
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
+          "id": "yahoo:live2_4549995635232",
+          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 35598,
+          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
         {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 35610,
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "id": "yahoo:sokuteikiya_4549995635232",
+          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 35599,
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         }
@@ -1164,7 +1135,7 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 8
+        "risk_or_spec_conflict": 6
       }
     },
     "yahoo:alljapan-online-shop_4549995635232": {
@@ -1175,8 +1146,8 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35925,
-      "total_available": 31,
-      "returned": 31,
+      "total_available": 29,
+      "returned": 29,
       "truncated": false,
       "matched_listing_count": 23,
       "comparison_shop_count": 20,
@@ -1203,20 +1174,20 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:sokuteikiya_4549995635232",
-          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35609,
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
+          "id": "yahoo:live2_4549995635232",
+          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 35598,
+          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
         {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 35610,
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "id": "yahoo:sokuteikiya_4549995635232",
+          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 35599,
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
@@ -1233,7 +1204,7 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 8
+        "risk_or_spec_conflict": 6
       }
     },
     "yahoo:akibasoko_4549995635232": {
@@ -1244,8 +1215,8 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35800,
-      "total_available": 31,
-      "returned": 31,
+      "total_available": 29,
+      "returned": 29,
       "truncated": false,
       "matched_listing_count": 23,
       "comparison_shop_count": 20,
@@ -1272,20 +1243,20 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:sokuteikiya_4549995635232",
-          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
-          "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35609,
-          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
+          "id": "yahoo:live2_4549995635232",
+          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
+          "shop_name": "らいぶshop2号店",
+          "price_jpy": 35598,
+          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
         {
-          "id": "yahoo:live2_4549995635232",
-          "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
-          "shop_name": "らいぶshop2号店",
-          "price_jpy": 35610,
-          "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
+          "id": "yahoo:sokuteikiya_4549995635232",
+          "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
+          "shop_name": "測定の森Yahoo!ショッピング店",
+          "price_jpy": 35599,
+          "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
@@ -1302,7 +1273,7 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 8
+        "risk_or_spec_conflict": 6
       }
     },
     "yahoo:ankerdirect_d1202": {
