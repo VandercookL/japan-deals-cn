@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "PARTIAL",
-  "source_generated_at": "2026-12-27T05:51:24+00:00",
-  "generated_at": "2026-12-27T05:51:54.572253+00:00",
+  "source_generated_at": "2026-12-27T13:25:46+00:00",
+  "generated_at": "2026-12-27T13:26:13.673836+00:00",
   "request_budget": 12,
   "requests": 12,
   "planned_queries": 12,
@@ -139,18 +139,6 @@
           "risk_flags": []
         },
         {
-          "id": "yahoo:alljapan-online-shop_4549995519921",
-          "title": "大特価[保証未開始 未開封新品]AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載AirPods 4 ワイヤレスイヤホン APPLE 純正品",
-          "shop_id": "alljapan-online-shop",
-          "shop_name": "販売一丁目",
-          "price_jpy": 21500,
-          "jan_code": "4549995519921",
-          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519921.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
           "id": "yahoo:light-hikari_4549995519921",
           "title": "Apple AirPods 4 [ノイキャン版] MXP93J/A　未開封・購入前に商品情報欄をご覧ください。",
           "shop_id": "light-hikari",
@@ -158,6 +146,18 @@
           "price_jpy": 21500,
           "jan_code": "4549995519921",
           "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995519921.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:alljapan-online-shop_4549995519921",
+          "title": "大特価[保証未開始 未開封新品]AirPods 第4世代 MXP93J/A アクティブノイズキャンセリング搭載AirPods 4 ワイヤレスイヤホン APPLE 純正品",
+          "shop_id": "alljapan-online-shop",
+          "shop_name": "販売一丁目",
+          "price_jpy": 21500,
+          "jan_code": "4549995519921",
+          "url": "https://store.shopping.yahoo.co.jp/alljapan-online-shop/4549995519921.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -353,8 +353,8 @@
         "jan",
         "4549995635232"
       ],
-      "total_available": 29,
-      "returned": 29,
+      "total_available": 31,
+      "returned": 31,
       "truncated": false,
       "offers": [
         {
@@ -386,7 +386,7 @@
           "title": "「訳あり品-保証開始済」新品 AirPods Pro 第3世代 MFHP4J/A  未開封・保証期間開始・購入前に商品情報欄をご覧ください。",
           "shop_id": "light-hikari",
           "shop_name": "らいぶshop",
-          "price_jpy": 35449,
+          "price_jpy": 35030,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/light-hikari/4549995635232-yh.html",
           "in_stock": true,
@@ -396,11 +396,25 @@
           ]
         },
         {
+          "id": "yahoo:akibasoko_out-4549995635232",
+          "title": "【訳アリ・apple保証サポート登録済】AirPods Pro (第3世代) USB-C(2025) MFHP4J/A/apple",
+          "shop_id": "akibasoko",
+          "shop_name": "アキバ倉庫",
+          "price_jpy": 35180,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/akibasoko/out-4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "extra_sales_condition"
+          ]
+        },
+        {
           "id": "yahoo:live2_4549995635232",
           "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
           "shop_id": "live2",
           "shop_name": "らいぶshop2号店",
-          "price_jpy": 35598,
+          "price_jpy": 35588,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "in_stock": true,
@@ -412,21 +426,9 @@
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_id": "sokuteikiya",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35599,
+          "price_jpy": 35589,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
-          "in_stock": true,
-          "condition": "new",
-          "risk_flags": []
-        },
-        {
-          "id": "yahoo:kaikyou_4549995635232",
-          "title": "【新品未開封・保証未開始】AirPods Pro 3 MFHP4J/A【日曜日以外即日発送】【送料無料】",
-          "shop_id": "kaikyou",
-          "shop_name": "モバイル販売",
-          "price_jpy": 35630,
-          "jan_code": "4549995635232",
-          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -439,6 +441,18 @@
           "price_jpy": 35630,
           "jan_code": "4549995635232",
           "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995635232.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": []
+        },
+        {
+          "id": "yahoo:kaikyou_4549995635232",
+          "title": "【新品未開封・保証未開始】AirPods Pro 3 MFHP4J/A【日曜日以外即日発送】【送料無料】",
+          "shop_id": "kaikyou",
+          "shop_name": "モバイル販売",
+          "price_jpy": 35630,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995635232.html",
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
@@ -579,6 +593,21 @@
           "in_stock": true,
           "condition": "new",
           "risk_flags": []
+        },
+        {
+          "id": "yahoo:panda-mobile_4549995635232-nw",
+          "title": "【土日、祝日も発送】訳あり 新品未開封品【Nランク】国内Appleストア正規品 Apple AirPods Pro 3 第3世代 MFHP4J/A Pro3 4549995635232 ※外箱痛み",
+          "shop_id": "panda-mobile",
+          "shop_name": "panda mobile",
+          "price_jpy": 36822,
+          "jan_code": "4549995635232",
+          "url": "https://store.shopping.yahoo.co.jp/panda-mobile/4549995635232-nw.html",
+          "in_stock": true,
+          "condition": "new",
+          "risk_flags": [
+            "condition",
+            "extra_sales_condition"
+          ]
         },
         {
           "id": "yahoo:recycle-mart_otsuka-038",
@@ -1086,8 +1115,8 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35630,
-      "total_available": 29,
-      "returned": 29,
+      "total_available": 31,
+      "returned": 31,
       "truncated": false,
       "matched_listing_count": 23,
       "comparison_shop_count": 20,
@@ -1117,7 +1146,7 @@
           "id": "yahoo:live2_4549995635232",
           "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
           "shop_name": "らいぶshop2号店",
-          "price_jpy": 35598,
+          "price_jpy": 35588,
           "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
@@ -1126,7 +1155,7 @@
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35599,
+          "price_jpy": 35589,
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
@@ -1135,7 +1164,7 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 6
+        "risk_or_spec_conflict": 8
       }
     },
     "yahoo:alljapan-online-shop_4549995635232": {
@@ -1146,8 +1175,8 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35925,
-      "total_available": 29,
-      "returned": 29,
+      "total_available": 31,
+      "returned": 31,
       "truncated": false,
       "matched_listing_count": 23,
       "comparison_shop_count": 20,
@@ -1177,7 +1206,7 @@
           "id": "yahoo:live2_4549995635232",
           "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
           "shop_name": "らいぶshop2号店",
-          "price_jpy": 35598,
+          "price_jpy": 35588,
           "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
@@ -1186,17 +1215,17 @@
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35599,
+          "price_jpy": 35589,
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
         {
-          "id": "yahoo:kaikyou_4549995635232",
-          "title": "【新品未開封・保証未開始】AirPods Pro 3 MFHP4J/A【日曜日以外即日発送】【送料無料】",
-          "shop_name": "モバイル販売",
+          "id": "yahoo:jcka-mobile2_4549995635232",
+          "title": "★保証未開始 国内正規品 AirPods Pro 3  MFHP4J/A  ワイヤレスイヤホン 新品未開封 本体 2025年発売 第3世代",
+          "shop_name": "ジェーシカモバイル2号店",
           "price_jpy": 35630,
-          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995635232.html",
+          "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         }
@@ -1204,7 +1233,7 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 6
+        "risk_or_spec_conflict": 8
       }
     },
     "yahoo:akibasoko_4549995635232": {
@@ -1215,8 +1244,8 @@
         "4549995635232"
       ],
       "candidate_price_jpy": 35800,
-      "total_available": 29,
-      "returned": 29,
+      "total_available": 31,
+      "returned": 31,
       "truncated": false,
       "matched_listing_count": 23,
       "comparison_shop_count": 20,
@@ -1246,7 +1275,7 @@
           "id": "yahoo:live2_4549995635232",
           "title": "AirPods Pro 第3世代 MFHP4J/A 新品未開封・購入前に商品情報欄をご覧ください。",
           "shop_name": "らいぶshop2号店",
-          "price_jpy": 35598,
+          "price_jpy": 35588,
           "url": "https://store.shopping.yahoo.co.jp/live2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
@@ -1255,17 +1284,17 @@
           "id": "yahoo:sokuteikiya_4549995635232",
           "title": "Apple AirPods Pro 第3世代 MFHP4J/A[ラッピング可] R-LOGI",
           "shop_name": "測定の森Yahoo!ショッピング店",
-          "price_jpy": 35599,
+          "price_jpy": 35589,
           "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         },
         {
-          "id": "yahoo:kaikyou_4549995635232",
-          "title": "【新品未開封・保証未開始】AirPods Pro 3 MFHP4J/A【日曜日以外即日発送】【送料無料】",
-          "shop_name": "モバイル販売",
+          "id": "yahoo:jcka-mobile2_4549995635232",
+          "title": "★保証未開始 国内正規品 AirPods Pro 3  MFHP4J/A  ワイヤレスイヤホン 新品未開封 本体 2025年発売 第3世代",
+          "shop_name": "ジェーシカモバイル2号店",
           "price_jpy": 35630,
-          "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995635232.html",
+          "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995635232.html",
           "jan_code": "4549995635232",
           "risk_flags": []
         }
@@ -1273,7 +1302,7 @@
       "own_confirmed": true,
       "status": "cheaper_found",
       "excluded": {
-        "risk_or_spec_conflict": 6
+        "risk_or_spec_conflict": 8
       }
     },
     "yahoo:ankerdirect_d1202": {
