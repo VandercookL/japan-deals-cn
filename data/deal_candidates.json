@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30T19:37:04+00:00",
+  "generated_at": "2026-12-31T06:31:05+00:00",
   "version": 3,
   "rules": {
     "minimum_drop_percent": 5,
     "good_deal": "非恢复原价、7日完整覆盖、低于7日估算均价至少5%、不同店铺最低价",
     "strong_deal": "好价且降幅及7日均价优势至少10%、比其他店最低价便宜至少5%"
   },
-  "count": 24,
+  "count": 25,
   "strong_candidate_count": 0,
   "good_candidate_count": 0,
-  "price_drop_candidate_count": 24,
+  "price_drop_candidate_count": 25,
   "items": [
     {
       "id": "yahoo:delonghi_0132301091",
@@ -43,12 +43,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 52.44,
-        "coverage_percent": 31.21,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 6580,
         "low_jpy": null,
-        "estimated_average_jpy": 9324.53,
+        "estimated_average_jpy": 9321.76,
         "average_jpy": null
       },
       "history_30d": {
@@ -64,7 +64,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-28T06:44:30+00:00",
       "comparison_shop_count": 1
     },
@@ -100,12 +100,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 52.44,
-        "coverage_percent": 31.21,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 94600,
         "low_jpy": null,
-        "estimated_average_jpy": 123068.06,
+        "estimated_average_jpy": 123039.34,
         "average_jpy": null
       },
       "history_30d": {
@@ -121,7 +121,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-28T06:44:30+00:00",
       "comparison_shop_count": 0
     },
@@ -129,8 +129,8 @@
       "id": "yahoo:takenobu_tajsq08",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 11980,
         "low_jpy": null,
@@ -153,7 +153,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-11-23T07:44:55+00:00",
       "current_price_jpy": 11980,
       "title": "加湿器 タワー型 ハイブリッド 加熱式 10L 大容量 超音波式 AI恒湿 自動湿度 Wi-Fi対応 スマホ操作 UV除菌 5重除菌 上部給水 空気清浄 リモコン付き 静音 省エネ",
@@ -235,7 +235,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-28T22:32:53+00:00",
       "comparison_shop_count": 0
     },
@@ -271,12 +271,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 16980,
         "low_jpy": null,
-        "estimated_average_jpy": 17732.28,
+        "estimated_average_jpy": 17409.36,
         "average_jpy": null
       },
       "history_30d": {
@@ -292,7 +292,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-24T22:59:24+00:00",
       "comparison_shop_count": 0
     },
@@ -328,8 +328,8 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 49800,
         "low_jpy": null,
@@ -349,7 +349,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-08T18:35:49+00:00",
       "comparison_shop_count": 1
     },
@@ -385,8 +385,8 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 999,
         "low_jpy": null,
@@ -406,7 +406,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-04T07:58:15+00:00",
       "comparison_shop_count": 0
     },
@@ -442,12 +442,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 52.44,
-        "coverage_percent": 31.21,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 7580,
         "low_jpy": null,
-        "estimated_average_jpy": 7893.44,
+        "estimated_average_jpy": 7888.86,
         "average_jpy": null
       },
       "history_30d": {
@@ -463,9 +463,66 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-25T06:10:03+00:00",
       "comparison_shop_count": 1
+    },
+    {
+      "id": "yahoo:champnet758_4902370554892",
+      "title": "【新品】SW2 Nintendo Switch Sports Resort（スイッチスポーツリゾート）【送料別。配送方法選択】",
+      "merchant": "Yahoo!ショッピング",
+      "shop_name": "チャンプネット Yahoo!店",
+      "jan_code": "4902370554892",
+      "url": "https://store.shopping.yahoo.co.jp/champnet758/4902370554892.html",
+      "previous_price_jpy": 6980,
+      "current_price_jpy": 6180,
+      "drop_percent": 11.5,
+      "historical_low_jpy": 6000,
+      "historical_high_jpy": 6980,
+      "event_median_price_jpy": 6190.0,
+      "price_change_points": 4,
+      "cross_shop_available": true,
+      "comparison_listing_count": 4,
+      "is_cross_shop_lowest": true,
+      "lowest_cross_shop_price_jpy": 6180,
+      "second_lowest_price_jpy": 6429,
+      "cheaper_than_second_jpy": 249,
+      "cheaper_than_second_percent": 3.9,
+      "status": "降价候选",
+      "reasons": [
+        "较上一变价记录下降11.5%",
+        "恢复原价",
+        "7日覆盖不足，不升级为好价"
+      ],
+      "detected_at": "2026-12-31T06:31:05+00:00",
+      "verified": false,
+      "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
+      "history_7d": {
+        "window_days": 7,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
+        "complete": false,
+        "observed_low_jpy": 6180,
+        "low_jpy": null,
+        "estimated_average_jpy": null,
+        "average_jpy": null
+      },
+      "history_30d": {
+        "window_days": 30,
+        "covered_hours": 28.91,
+        "coverage_percent": 4.02,
+        "complete": false,
+        "observed_low_jpy": 6000,
+        "low_jpy": null,
+        "estimated_average_jpy": 6234.53,
+        "average_jpy": null
+      },
+      "history_classification": "恢复原价",
+      "recovered_price": true,
+      "new_observed_low": false,
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
+      "price_changed_at": "2026-12-31T06:31:05+00:00",
+      "comparison_shop_count": 4
     },
     {
       "id": "yahoo:yamada-denki_6791999011",
@@ -499,12 +556,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 7.19,
-        "coverage_percent": 4.28,
+        "covered_hours": 0.0,
+        "coverage_percent": 0.0,
         "complete": false,
         "observed_low_jpy": 8690,
         "low_jpy": null,
-        "estimated_average_jpy": 8690.0,
+        "estimated_average_jpy": null,
         "average_jpy": null
       },
       "history_30d": {
@@ -520,7 +577,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-12T09:39:37+00:00",
       "comparison_shop_count": 1
     },
@@ -556,8 +613,8 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 8980,
         "low_jpy": null,
@@ -577,7 +634,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-12T09:39:37+00:00",
       "comparison_shop_count": 1
     },
@@ -613,12 +670,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 52.44,
-        "coverage_percent": 31.21,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 62990,
         "low_jpy": null,
-        "estimated_average_jpy": 68794.42,
+        "estimated_average_jpy": 68788.56,
         "average_jpy": null
       },
       "history_30d": {
@@ -634,7 +691,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-28T06:44:30+00:00",
       "comparison_shop_count": 0
     },
@@ -670,12 +727,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 52.44,
-        "coverage_percent": 31.21,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 62990,
         "low_jpy": null,
-        "estimated_average_jpy": 68794.42,
+        "estimated_average_jpy": 68788.56,
         "average_jpy": null
       },
       "history_30d": {
@@ -691,7 +748,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-28T06:44:30+00:00",
       "comparison_shop_count": 0
     },
@@ -727,12 +784,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 9980,
         "low_jpy": null,
-        "estimated_average_jpy": 10230.76,
+        "estimated_average_jpy": 10123.12,
         "average_jpy": null
       },
       "history_30d": {
@@ -748,7 +805,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-24T22:59:24+00:00",
       "comparison_shop_count": 0
     },
@@ -784,12 +841,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 18300,
         "low_jpy": null,
-        "estimated_average_jpy": 19543.01,
+        "estimated_average_jpy": 19480.23,
         "average_jpy": null
       },
       "history_30d": {
@@ -805,7 +862,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-26T21:55:10+00:00",
       "comparison_shop_count": 1
     },
@@ -862,7 +919,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-28T22:32:53+00:00",
       "comparison_shop_count": 1
     },
@@ -898,12 +955,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 11600,
         "low_jpy": null,
-        "estimated_average_jpy": 12265.9,
+        "estimated_average_jpy": 12232.27,
         "average_jpy": null
       },
       "history_30d": {
@@ -919,7 +976,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-26T21:55:10+00:00",
       "comparison_shop_count": 1
     },
@@ -955,8 +1012,8 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 18548,
         "low_jpy": null,
@@ -976,7 +1033,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-20T12:25:28+00:00",
       "comparison_shop_count": 1
     },
@@ -1033,7 +1090,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-19T21:23:40+00:00",
       "comparison_shop_count": 1
     },
@@ -1090,7 +1147,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-26T21:55:10+00:00",
       "comparison_shop_count": 1
     },
@@ -1126,8 +1183,8 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 3080,
         "low_jpy": null,
@@ -1147,7 +1204,7 @@
       "history_classification": "恢复原价",
       "recovered_price": true,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-21T05:45:48+00:00",
       "comparison_shop_count": 1
     },
@@ -1183,8 +1240,8 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 31801,
         "low_jpy": null,
@@ -1204,7 +1261,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-30T06:37:00+00:00",
       "comparison_shop_count": 1
     },
@@ -1240,8 +1297,8 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 37.12,
-        "coverage_percent": 22.09,
+        "covered_hours": 29.93,
+        "coverage_percent": 17.82,
         "complete": false,
         "observed_low_jpy": 31801,
         "low_jpy": null,
@@ -1261,7 +1318,7 @@
       "history_classification": "监测期新低",
       "recovered_price": false,
       "new_observed_low": true,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-30T19:37:04+00:00",
       "comparison_shop_count": 1
     },
@@ -1318,7 +1375,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-29T07:14:40+00:00",
       "comparison_shop_count": 1
     },
@@ -1354,12 +1411,12 @@
       "note": "自动筛选，尚未人工验证；不含运费、积分及优惠券",
       "history_7d": {
         "window_days": 7,
-        "covered_hours": 59.63,
-        "coverage_percent": 35.49,
+        "covered_hours": 52.14,
+        "coverage_percent": 31.03,
         "complete": false,
         "observed_low_jpy": 35710,
         "low_jpy": null,
-        "estimated_average_jpy": 36221.55,
+        "estimated_average_jpy": 36001.97,
         "average_jpy": null
       },
       "history_30d": {
@@ -1375,7 +1432,7 @@
       "history_classification": "数据不足",
       "recovered_price": false,
       "new_observed_low": false,
-      "last_seen_at": "2026-12-30T19:37:04+00:00",
+      "last_seen_at": "2026-12-31T06:31:05+00:00",
       "price_changed_at": "2026-12-24T22:59:24+00:00",
       "comparison_shop_count": 1
     }
